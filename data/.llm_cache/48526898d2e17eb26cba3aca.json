@@ -1,0 +1,19 @@
+{
+ "summary": "Waiting for promised payment of ₹1,27,000 due on 15 Dec 2026.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1038"
+   ],
+   "why": "Rakeshji paid ₹50,000 on 25 Nov and confirmed on 28 Nov that he will clear the remaining ₹1,27,000 by 15 Dec. Since this promise date is still in the future, we should not disturb him with reminders today.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-16",
+   "owner_note": "Rakeshji committed to clear the balance ₹1,27,000 by 15 Dec; verify bank credits on 16 Dec before following up."
+  }
+ ]
+}

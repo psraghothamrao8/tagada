@@ -37,7 +37,7 @@ def prefetch(biz: dict, extra_texts: list[str], only: str | None = None) -> None
             ledger.classify_intent(t)
 
 
-def run(extra_messages: dict | None = None) -> dict:
+def run(extra_messages: dict | None = None, save: bool = True) -> dict:
     t0 = time.perf_counter()
     trace: list = []
     biz = ledger.load_business()
@@ -83,7 +83,7 @@ def run(extra_messages: dict | None = None) -> dict:
                   "seconds": round(time.perf_counter() - t0, 1)},
         "generated_at": dt.datetime.now().isoformat(timespec="seconds"),
     }
-    if not extra_messages:
+    if save and not extra_messages:
         STATE.write_text(json.dumps(out, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
     return out
 

@@ -1,0 +1,19 @@
+{
+ "summary": "Respond to Mehta Traders' 200-pc shortage claim on invoice 1035 with dispatch records, propose joint verification, and request release of undisputed balance of ₹1,27,440.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "resolve_dispute",
+   "invoices": [
+    "KPC/26-27/1035"
+   ],
+   "why": "On 2026-10-29, Jigneshbhai reported 200 pcs short on invoice 1035 (disputed amount ₹14,160) and asked for a credit note. Our dispatch records show 2,000 pieces were sent across 40 sealed boxes under LR 55260, so we provide this evidence, offer a check, and ask for the undisputed ₹1,27,440.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "જિગ્નેશભાઈ, નમસ્તે. ઇનવોઇસ 1035 માટે અમારા ડિસ્પેચ રેકોર્ડ (LR 55260) મુજબ 40 સીલબંધ બોક્સમાં 2,000 નંગ મોકલેલા હતા. આપની ટીમ સાથે બોક્સ અને પેકિંગ સ્લિપનું વેરિફિકેશન કરી લઈએ જેથી શોર્ટિંગ ઉકેલાઈ જાય. ત્યાં સુધી વિનંતી છે કે બિનવિવાદાસ્પદ રકમ ₹1,27,440 રિલીઝ કરાવી આપશો જી.",
+   "english": "Jigneshbhai, namaste. For invoice 1035, as per our dispatch record (LR 55260), 2,000 pieces were sent in 40 sealed boxes. Let us do a verification of the boxes and packing slips with your team so the shortage is resolved. Meanwhile, request you to kindly release the undisputed amount of ₹1,27,440 ji.",
+   "next_check": "2026-12-10",
+   "owner_note": "Shortage was raised 47 days post-delivery; if Jigneshbhai insists on credit note without verification, owner should call to review transporter LR and box condition before issuing any adjustment."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "summary": "Buyer promised payment for invoice KPC/26-27/1055 by 2026-12-12, but new PO pushes exposure to ₹2,59,600 over the ₹2,00,000 credit limit, requiring hold on dispatch until part payment.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "hold_dispatch",
+   "invoices": [
+    "KPC/26-27/1055"
+   ],
+   "why": "The new order of ₹94,400 pushes total exposure to ₹2,59,600, exceeding the credit limit of ₹2,00,000. The buyer needs delivery by 10th December, so we warmly request a part payment to bring exposure within limits before dispatch.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "सत श्री अकाल गुरप्रीत जी। नया ऑर्डर तैयार करवा रहे हैं, लेकिन कुल बकाया ₹2,00,000 की क्रेडिट लिमिट से बढ़कर ₹2,59,600 हो रहा है। 10 तारीख को समय पर माल डिस्पैच करने के लिए क्या थोड़ा पार्ट पेमेंट हो पाएगा? ताकि गाड़ी निकालने में कोई परेशानी न आए।",
+   "english": "Sat Sri Akal Gurpreet ji. We are getting the new order ready, but the total balance exceeds our credit limit of ₹2,00,000, reaching ₹2,59,600. Could you please arrange a small part payment so that we can dispatch the material on time by the 10th without any hitch?",
+   "next_check": "2026-12-10",
+   "owner_note": "Hold dispatch of PO SAE/PO/023 until at least ₹60,000 is received to bring exposure under the ₹2,00,000 credit limit."
+  },
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1055"
+   ],
+   "why": "On 2026-12-04, Gurpreet ji promised to clear the pending bill next week (by 2026-12-12). Since that promise date is still in the future, we send no separate payment reminder for this invoice.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-13",
+   "owner_note": "Check bank statement on 13th December for receipt of ₹1,65,200 as promised."
+  }
+ ]
+}

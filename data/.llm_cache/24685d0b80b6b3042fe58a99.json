@@ -1,0 +1,19 @@
+{
+ "summary": "Sharma Engineering Works promised the remaining balance of 1,27,000 by 15 December; since the promise date is ahead, we are waiting for that date.",
+ "risk": "low",
+ "actions": [
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1038"
+   ],
+   "why": "Rakeshji confirmed during our last chat on 28 November that the remaining balance of 1,27,000 will be cleared by 15 December. As today is 7 December, the promise date is still ahead, so we are waiting as per his word.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-16",
+   "owner_note": "Buyer has an active future promise for 15 December. Follow up if payment is not reflected by 16 December."
+  }
+ ]
+}

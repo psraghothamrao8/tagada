@@ -1,0 +1,32 @@
+{
+ "summary": "Waiting for promised RTGS today for invoice 1041 while clarifying debit note PAA/DN/118 with our inspection records and requesting release of the undisputed ₹2,28,920.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "resolve_dispute",
+   "invoices": [
+    "KPC/26-27/1041"
+   ],
+   "why": "Buyer raised debit note PAA/DN/118 on 2026-10-10 for 120 rejected parts citing oversize OD 25.05 mm against spec 25.00 +/- 0.02 mm. Our final inspection records for lot L-1041-B show OD 24.98-25.01 mm on 50 samples with our gauge calibrated on 15-09-2026. We propose a joint inspection for the rejected parts and request release of the undisputed balance of ₹2,28,920.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "नमस्कार संदीपजी. इनव्हॉइस 1041 वरील DN/118 बाबत: आमच्या तपासणीत (15-09 रोजी कॅलिब्रेट केलेल्या गेजवर) लॉट L-1041-B चे OD 24.98 ते 25.01 mm म्हणजेच स्पेकनुसार आढळले होते. आपण प्रत्यक्ष एकत्र येऊन या 120 पार्टची तपासणी करूया. तोपर्यंत कृपया वाद नसलेली ₹2,28,920 रक्कम रिलीज करावी ही विनंती. - अनिल कुलकर्णी",
+   "english": "Namaskar Sandeepji. Regarding DN/118 on invoice 1041: in our inspection (on our gauge calibrated on 15-09), lot L-1041-B showed OD 24.98 to 25.01 mm, within specification. Let us do a joint inspection together for these 120 parts. In the meantime, please release the undisputed amount of ₹2,28,920. - Anil Kulkarni",
+   "next_check": "2026-12-08",
+   "owner_note": "Debit note PAA/DN/118 for ₹7,080 is under review; our lot inspection passed. Proposed joint check and asked for undisputed balance ₹2,28,920."
+  },
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1041"
+   ],
+   "why": "On 2026-11-20, Sandeep Patil promised to make an RTGS payment on Monday, 7th December 2026 ('सोमवार ७ डिसेंबरला RTGS करतो, नक्की'). As the promise is due today, no reminder is sent for that payment, and we will verify bank credit tomorrow.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-08",
+   "owner_note": "Sandeepji committed to RTGS payment today (07-12-2026); check bank statement this evening."
+  }
+ ]
+}

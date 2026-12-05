@@ -1,0 +1,32 @@
+{
+ "summary": "Requesting payment for overdue invoice KPC/26-27/1055 before dispatching new order, as total exposure exceeds the credit limit.",
+ "risk": "low",
+ "actions": [
+  {
+   "action": "hold_dispatch",
+   "invoices": [
+    "KPC/26-27/1055"
+   ],
+   "why": "The new order of ₹94,400 pushes the total exposure to ₹2,59,600, which exceeds the ₹2,00,000 credit limit. Although the buyer promised payment by next week, the goods are needed by the 10th, requiring an earlier settlement to stay within limits.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "सत श्री अकाल गुरप्रीत जी। आपका नया ऑर्डर SAE/PO/023 तैयार है। आपने अगले हफ्ते पेमेंट का वादा किया है, पर नया माल भेजने से बैलेंस लिमिट ₹2,00,000 से ऊपर जा रही है। अगर आप ₹1,65,200 वाला बिल अभी क्लियर कर दें, तो हम 10 तारीख तक माल भेज पाएंगे। सहयोग के लिए शुक्रिया जी।",
+   "english": "Sat Sri Akal Gurpreet ji. Your new order SAE/PO/023 is ready. You promised payment next week, but sending new goods will push the balance over the ₹2,00,000 limit. If you could clear the ₹1,65,200 bill now, we can dispatch the goods by the 10th. Thank you for your cooperation ji.",
+   "next_check": "2026-12-10",
+   "owner_note": "Exposure will reach 2.59L against 2L limit; dispatch held pending payment of the overdue invoice."
+  },
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1055"
+   ],
+   "why": "The buyer promised on 2026-12-04 to clear the bill next week (approx 2026-12-12).",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-13",
+   "owner_note": "Buyer promised payment by Dec 12th; merged with dispatch hold request."
+  }
+ ]
+}

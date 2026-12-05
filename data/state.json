@@ -786,7 +786,7 @@
       }
      ],
      "type": "debit_note",
-     "no": "L-1041-B",
+     "no": "PAA/DN/118",
      "date": "2026-10-10",
      "invoice": "KPC/26-27/1041",
      "lot": "L-1041-B",
@@ -1498,7 +1498,7 @@
       "source": "debit_note",
       "on": "2026-10-10",
       "invoice": "KPC/26-27/1041",
-      "debit_note": "L-1041-B",
+      "debit_note": "PAA/DN/118",
       "said": "120 nos rejected at incoming inspection. OD measured 25.05 mm, specification 25.00 +/- 0.02 mm (oversize).",
       "rejected_qty": 120,
       "debit_value": 7080.0,
@@ -1550,7 +1550,7 @@
     ]
    },
    "plan": {
-    "summary": "Today is the promise date for invoice 1041 (Rs. 2,36,000) and there is an open quality dispute on 120 rejected pieces (Rs. 7,080) from the same invoice.",
+    "summary": "Awaiting promised RTGS payment today for invoice KPC/26-27/1041 while sharing inspection records to resolve debit note PAA/DN/118 via joint inspection.",
     "risk": "medium",
     "actions": [
      {
@@ -1558,18 +1558,15 @@
       "invoices": [
        "KPC/26-27/1041"
       ],
-      "why": "Sandeepji promised payment for today (7th Dec), but we also need to address the debit note L-1041-B for 120 pieces regarding OD measurement. Since our final inspection records show 49.98-25.01 mm on 50 samples with a calibrated gauge, we can share this and request release of the undisputed balance of Rs. 2,28,920.",
+      "why": "Buyer issued debit note PAA/DN/118 for 120 rejected parts (₹7,080) citing OD 25.05 mm against spec 25.00 +/- 0.02 mm. Our final inspection for lot L-1041-B showed OD 24.98-25.01 mm with our gauge calibrated on 15-09-2026. We propose a joint inspection of the held parts and request release of the undisputed balance of ₹2,28,920.",
       "send": true,
       "channel": "whatsapp",
-      "message": "नमस्कार संदीपजी. आज ७ डिसेंबर रोजी तुमच्या प्रॉमिसनुसार पेमेंटची आठवण करायची होती. तसेच इन्व्हॉइस १०४१ मधील रिजेक्टेडबाबत आमची फायनल इन्स्पेक्शन रिपोर्ट तपासली असता, गेज कॅलिब्रेट केलेल्या लॉटमध्ये ओडी २४.९८-२५.०१ मिमी बरोबर होते. आपण विना-तक्रार रक्कम २,३६,००० रुपये रिलीज करू शकता काजी?",
-      "english": "Hello Sandeepji. Today, 7th December, I wanted to remind you about the payment as per your promise. Also, regarding the rejection in invoice 1041, checking our final inspection report, the OD was correct at 24.98-25.01 mm in the gauge-calibrated lot. Can you release the amount of 2,36,000 rupees without any complaint?",
-      "next_check": "2026-12-10",
-      "owner_note": "Check bank today for the promised RTGS; if only undisputed amount comes, discuss the 7,080 debit note over a quick call.",
-      "first_draft": "नमस्कार संदीपजी. आज ७ डिसेंबर रोजी तुमच्या प्रॉमिसनुसार पेमेंटची आठवण करायची होती. तसेच इन्व्हॉइस १०४१ मधील १२६ पीस रिजेक्टेडबाबत आमची फायनल इन्स्पेक्शन रिपोर्ट तपासली असता, गेज कॅलिब्रेट केलेल्या लॉटमध्ये ओडी २४.९८-२५.०१ मिमी बरोबर होते. आपण विना-तक्रार रक्कम २,२८,९२० रुपये रिलीज करू शकता काजी?",
+      "message": "संदीपजी नमस्कार. इनव्हॉइस 1041 वरील DN/118 (120 नग) बद्दल: आमच्या अंतिम तपासणीनुसार लॉट L-1041-B चे OD 24.98-25.01 mm भरले होते आणि आमचे गेज 15-09-2026 रोजी कॅलिब्रेट केलेले आहे. आपण या नगांची प्रत्यक्ष एकत्र तपासणी करूया. आज RTGS करताना वादातीत रक्कम ₹2,28,920 जमा करून सहकार्य करावे ही नम्र विनंती. - अनिल कुलकर्णी",
+      "english": "Namaskar Sandeepji. Regarding DN/118 (120 nos) on invoice 1041: as per our final inspection of lot L-1041-B, the OD measured 24.98-25.01 mm, and our gauge was calibrated on 15-09-2026. Let us arrange a joint inspection of these parts. While doing the RTGS today, kindly release the undisputed balance of ₹2,28,920. - Anil Kulkarni",
+      "next_check": "2026-12-08",
+      "owner_note": "Debit note PAA/DN/118 claims 120 pcs oversize at 25.05 mm, but our internal inspection reports show lot within spec; proposed joint inspection without accepting DN.",
       "guard": {
-       "first_pass": [
-        "number 126 is not in the books"
-       ],
+       "first_pass": [],
        "second_pass": []
       }
      },
@@ -1578,13 +1575,13 @@
       "invoices": [
        "KPC/26-27/1041"
       ],
-      "why": "Sandeep Patil gave a specific promise for today (7th December 2026). As part of our merged communication for today, we are awaiting his bank remittance.",
+      "why": "On 2026-11-20, Sandeep Patil promised to make an RTGS transfer on Monday, 2026-12-07. Because the promised date is today, no separate payment reminder is sent, and we will check the bank statement tomorrow.",
       "send": false,
       "channel": "whatsapp",
       "message": "",
       "english": "",
       "next_check": "2026-12-08",
-      "owner_note": "Merged into the dispute resolution message sent today."
+      "owner_note": "Check bank statement tomorrow morning for RTGS of ₹2,28,920; if credited, arrange joint inspection for the disputed ₹7,080."
      }
     ],
     "allowed": [
@@ -1734,7 +1731,7 @@
     ]
    },
    "plan": {
-    "summary": "Sharma Engineering Works has an active promise for Dec 15; waiting as per their commitment after a partial payment of 50k.",
+    "summary": "Waiting for promised payment of ₹1,27,000 due on 15 Dec 2026.",
     "risk": "medium",
     "actions": [
      {
@@ -1742,13 +1739,13 @@
       "invoices": [
        "KPC/26-27/1038"
       ],
-      "why": "Rakeshji promised on Nov 28 that the remaining balance of 1,27,000 will be cleared by December 15. Since the promise date is still ahead, we will wait and check the bank after that date.",
+      "why": "Rakeshji paid ₹50,000 on 25 Nov and confirmed on 28 Nov that he will clear the remaining ₹1,27,000 by 15 Dec. Since this promise date is still in the future, we should not disturb him with reminders today.",
       "send": false,
       "channel": "whatsapp",
       "message": "",
       "english": "",
       "next_check": "2026-12-16",
-      "owner_note": "Buyer sent 50k on Nov 25 and promised the rest by Dec 15. Wait until then before following up."
+      "owner_note": "Rakeshji committed to clear the balance ₹1,27,000 by 15 Dec; verify bank credits on 16 Dec before following up."
      }
     ],
     "allowed": [
@@ -1938,7 +1935,7 @@
     ]
    },
    "plan": {
-    "summary": "Murugan ji from Lakshmi Tools has gone silent after a bounced cheque and broken promise for invoice KPC/26-27/1030 of ₹2,95,000, now 44 days overdue. Anil Kulkarni needs to make a personal call.",
+    "summary": "Cheque bounced for ₹2,95,000 and promise broken with no response to two WhatsApp reminders; owner personal call required.",
     "risk": "high",
     "actions": [
      {
@@ -1946,13 +1943,13 @@
       "invoices": [
        "KPC/26-27/1030"
       ],
-      "why": "The cheque of ₹2,95,000 bounced, Murugan ji broke his promise to pay by November 7, and has not responded to our messages since. Since we have known them since 2021, an owner-to-owner call is the best way to understand their situation respectfully.",
+      "why": "Cheque 004512 for invoice KPC/26-27/1030 (₹2,95,000) was returned and the buyer's promise to pay via NEFT by 2026-11-07 was broken. Two follow-up messages on WhatsApp have gone unanswered since mid-November, making personal owner intervention essential.",
       "send": false,
       "channel": "call",
-      "message": "வணக்கம் Murugan சார், Anil Kulkarni பேசுறேன். 1030 நம்பர் இன்வாய்ஸ் பேமெண்ட் விஷயமா பேசணும். செக் ரிட்டர்ன் ஆயிடுச்சு, உடனே கொஞ்சம் பார்த்து பண்ணுங்க சார்.",
-      "english": "Namaste Murugan sir, this is Anil Kulkarni speaking. I wanted to speak regarding the invoice 1030 payment. The cheque returned, please arrange the payment soon sir.",
-      "next_check": "2026-12-10",
-      "owner_note": "High risk due to bounced cheque and broken promise; call Murugan personally to check cash flow and agree on a firm NEFT date.",
+      "message": "Murugan sir, Anil here from Kulkarni Precision. Hope you are doing well. I am calling regarding invoice 1030 for ₹2,95,000 where the cheque had returned and the NEFT planned for early November did not come through. We haven't heard from you on WhatsApp, so I wanted to check if everything is fine and understand when we can expect the payment.",
+      "english": "Murugan sir, Anil here from Kulkarni Precision. Hope you are doing well. I am calling regarding invoice 1030 for ₹2,95,000 where the cheque had returned and the NEFT planned for early November did not come through. We haven't heard from you on WhatsApp, so I wanted to check if everything is fine and understand when we can expect the payment.",
+      "next_check": "2026-12-09",
+      "owner_note": "Buyer has gone silent after cheque bounce; if he avoids this call or fails to commit to an immediate date, evaluate Section 138 NI Act / legal escalation.",
       "guard": {
        "first_pass": [],
        "second_pass": []
@@ -2081,7 +2078,7 @@
     ]
    },
    "plan": {
-    "summary": "Acknowledged advance received from Venkatesh Rao for RF-0915 and noted upcoming due date for invoice KPC/26-27/1049.",
+    "summary": "Acknowledged ₹25,000 advance for PO RF-0915 and sent a gentle pre-due reminder for invoice KPC/26-27/1049 due on Dec 10.",
     "risk": "low",
     "actions": [
      {
@@ -2089,32 +2086,32 @@
       "invoices": [
        "KPC/26-27/1049"
       ],
-      "why": "Venkateshji sent an advance of ₹25,000 on 2026-12-05 for RF-0915, which we acknowledged, and their current invoice KPC/26-27/1049 (₹84,960) is due soon on 2026-12-10.",
+      "why": "Venkatesh Rao sent an advance of ₹25,000 on December 5 for order RF-0915 which requires formal confirmation. Since invoice KPC/26-27/1049 of ₹84,960 falls due in three days on December 10, both updates are merged into a single warm WhatsApp message to avoid messaging him twice.",
       "send": true,
       "channel": "whatsapp",
-      "message": "ನಮಸ್ಕಾರ ವೆಂಕಟೇಶ್ ಜಿ 🙏 RF-0915 ಗಾಗಿ ತಾವು ಕಳುಹಿಸಿದ ₹25,000 ಅಡ್ವಾನ್ಸ್ ತಲುಪಿದೆ, ಧನ್ಯವಾದಗಳು. ಹಾಗೆಯೇ ನಮ್ಮ ಇನ್ವಾಯ್ಸ್ KPC/26-27/1049 (₹84,960) ರ ಮೊತ್ತವು ಮುಂಬರುವ ಡಿಸೆಂಬರ್ 10 ರಂದು ಪಾವತಿಸಲು ಬರುತ್ತದೆ.",
-      "english": "Namaskara Venkatesh ji 🙏 The ₹25,000 advance sent by you for RF-0915 has been received, thank you. Also, our invoice KPC/26-27/1049 (₹84,960) is due for payment coming December 10.",
-      "next_check": "2026-12-10",
-      "owner_note": "Good relationship since 2017, advance received promptly for next PO. Invoice due on 10th December.",
+      "message": "ನಮಸ್ಕಾರ ವೆಂಕಟೇಶ್ ಜಿ, RF-0915 ಗಾಗಿ ₹25,000 ಅಡ್ವಾನ್ಸ್ ತಲುಪಿದೆ, ಧನ್ಯವಾದಗಳು. ಹಾಗೆಯೇ ನಮ್ಮ ಹಿಂದಿನ ಇನ್‌ವಾಯ್ಸ್ KPC/26-27/1049 ಮೊತ್ತ ₹84,960 ದಿನಾಂಕ 10-12-2026 ರಂದು ಬರಬೇಕಿದೆ. ಅನುಕೂಲವಾದಾಗ ಪಾವತಿ ಪ್ರಕ್ರಿಯೆ ಮಾಡಿಸಿಕೊಡಿ. ನಮಸ್ಕಾರ, ಅನಿಲ್ ಕುಲಕರ್ಣಿ.",
+      "english": "Namaskara Venkatesh ji, received the ₹25,000 advance for RF-0915, thank you. Also, our earlier invoice KPC/26-27/1049 for ₹84,960 is due on 10-12-2026. Please arrange the payment when convenient. Regards, Anil Kulkarni.",
+      "next_check": "2026-12-11",
+      "owner_note": "Advance for RF-0915 confirmed on WhatsApp; invoice KPC/26-27/1049 due on Dec 10. Check account on Dec 11.",
       "guard": {
        "first_pass": [],
        "second_pass": []
       }
+     },
+     {
+      "action": "pre_due_reminder",
+      "invoices": [
+       "KPC/26-27/1049"
+      ],
+      "why": "Invoice KPC/26-27/1049 for ₹84,960 is due in 3 days on December 10. A reminder is warranted, but it has been merged into the advance acknowledgment message above.",
+      "send": false,
+      "channel": "whatsapp",
+      "message": "",
+      "english": "",
+      "next_check": "2026-12-11",
+      "owner_note": "Merged pre-due reminder into advance acknowledgement message to avoid multiple WhatsApp messages."
      }
     ],
-    "pre_due_reminder": {
-     "action": "pre_due_reminder",
-     "invoices": [
-      "KPC/26-27/1049"
-     ],
-     "why": "Merged with the acknowledgment message to maintain a warm communication channel as invoice KPC/26-27/1049 falls due within 7 days on 2026-12-10.",
-     "send": false,
-     "channel": "whatsapp",
-     "message": "",
-     "english": "",
-     "next_check": "2026-12-10",
-     "owner_note": "Reminder merged into the primary WhatsApp message."
-    },
     "allowed": [
      "acknowledge_advance",
      "pre_due_reminder"
@@ -2245,7 +2242,7 @@
     ]
    },
    "plan": {
-    "summary": "Addressing Jigneshbhai regarding the quantity dispute on invoice 1035 by sharing dispatch records and requesting release of the undisputed balance.",
+    "summary": "Addressing 200 pcs shortage claim on invoice 1035 with dispatch records and requesting release of undisputed ₹1,27,440.",
     "risk": "medium",
     "actions": [
      {
@@ -2253,13 +2250,13 @@
       "invoices": [
        "KPC/26-27/1035"
       ],
-      "why": "Jigneshbhai raised a shortage of 200 pieces on invoice 1035 on 2026-10-29. Our dispatch record for lot L-1035-A shows 2,000 pieces packed across 40 sealed boxes with a proper count check. We need to share our dispatch details and request payment for the undisputed balance of 1,27,440 ji.",
+      "why": "Jigneshbhai reported a 200-piece shortage on invoice KPC/26-27/1035 asking for a credit note, 47 days after delivery. Our dispatch records show 40 sealed boxes of 50 (2,000 pieces) dispatched under LR 55260. We share our dispatch details, offer to verify the discrepancy together, and request the release of the undisputed balance of ₹1,27,440.",
       "send": true,
       "channel": "whatsapp",
-      "message": "જિગ્નેશભાઈ નમસ્કારજી. ઇન્વૉઇસ ૧૦૩૫ બાબતે, અમારે ત્યાંથી ૪૦ બોક્સમાં ૨૦૦૦ નંગ પૂરા પેક થઈને ડિસ્પેચ થયા હતા (LR 55260). છતાં શોર્ટ પ્રોબ્લેમ આવ્યો છે તો અમે તપાસ કરાવીએ છીએ. ત્યાં સુધી અનડિસ્પ્યુટેડ બેલેન્સ ૧,૨૭,૪૪૦ રૂા. રિલીઝ કરવા કૃપા કરશોજી.",
-      "english": "Namaste Jigneshbhai ji. Regarding invoice 1035, 2000 pieces were fully packed and dispatched from our end in 40 boxes (LR 55260). Since a shortage has been reported, we are checking from our side. Until then, kindly release the undisputed balance of Rs. 1,27,440 ji.",
-      "next_check": "2026-12-14",
-      "owner_note": "Disputed value is Rs 14,160. Ask dispatch to double-check LR 55260 records while Jigneshbhai reviews the undisputed amount.",
+      "message": "જીગ્નેશભાઈ, નમસ્તે. ઇનવોઇસ 1035 માટે અમારા રિકોર્ડ મુજબ 40 સીલબંધ બોક્સ (2,000 નંગ) LR 55260 હેઠળ મોકલાયા હતા. 200 નંગની શોર્ટેજ બાબતે આપણે બંને સાથે ચેક કરીને યોગ્ય ઉકેલ લાવી દઈએ. ત્યાં સુધી વિવાદ વગરની બાકી રકમ ₹1,27,440 રીલીઝ કરી આપવા વિનંતી છે જી.",
+      "english": "Jigneshbhai, namaste. Regarding invoice 1035, as per our records, 40 sealed boxes (2,000 pieces) were dispatched under LR 55260. Let us jointly verify the 200-piece shortage and resolve it fairly. In the meantime, please release the undisputed balance of ₹1,27,440.",
+      "next_check": "2026-12-10",
+      "owner_note": "Dispute was raised 47 days after delivery; if they don't release ₹1,27,440, request their GRN copy and box condition report.",
       "guard": {
        "first_pass": [],
        "second_pass": []
@@ -2363,7 +2360,7 @@
     "recent_chat": []
    },
    "plan": {
-    "summary": "Resend invoice KPC/26-27/1027 to Bharat Pumps Ltd with PO and GRN details as requested by Ms. Priya Nair.",
+    "summary": "Resending invoice KPC/26-27/1027 with PO details to Bharat Pumps Accounts Payable for processing in the 15-12-2026 payment run.",
     "risk": "medium",
     "actions": [
      {
@@ -2371,13 +2368,13 @@
       "invoices": [
        "KPC/26-27/1027"
       ],
-      "why": "Ms. Priya Nair from Bharat Pumps Ltd stated on 20-11-2026 that they are unable to locate invoice KPC/26-27/1027 (amount Rs. 4,72,000) in their system and requested a resend with PO and GRN references for processing in their payment run on 15-12-2026.",
+      "why": "Ms. Priya Nair requested on 20-11-2026 to resend invoice KPC/26-27/1027 with PO details to process it in their 15-12-2026 payment run. The invoice for ₹4,72,000 is 70 days overdue against PO BPL/4500087123 delivered on 16-08-2026.",
       "send": true,
       "channel": "email",
-      "message": "Dear Ms. Priya Nair,\n\nGreetings from Kulkarni Precision Components, Waluj MIDC.\n\nThank you for your email regarding invoice no. KPC/26-27/1027 dated 14-08-2026 for Rs. 4,72,000 against PO number BPL/4500087123.\n\nAs requested, we are resending the complete invoice along with the delivery and GRN reference details for your ready reference and inclusion in the upcoming payment run on 15-12-2026.\n\nAs we are a registered Micro enterprise, kindly note that under the MSMED Act 2006 (Section 15), payments are due within agreed terms, and under Section 43B(h) of the Income-tax Act, timely settlement helps ensure appropriate expense deductions for your esteemed organization.\n\nThank you for your continued partnership since 2016.\n\nWarm regards,\nAnil Kulkarni\nKulkarni Precision Components",
-      "english": "Dear Ms. Priya Nair,\n\nGreetings from Kulkarni Precision Components, Waluj MIDC.\n\nThank you for your email regarding invoice no. KPC/26-27/1027 dated 14-08-2026 for Rs. 4,72,000 against PO number BPL/4500087123.\n\nAs requested, we are resending the complete invoice along with the delivery and GRN reference details for your ready reference and inclusion in the upcoming payment run on 15-12-2026.\n\nAs we are a registered Micro enterprise, kindly note that under the MSMED Act 2006 (Section 15), payments are due within agreed terms, and under Section 43B(h) of the Income-tax Act, timely settlement helps ensure appropriate expense deductions for your esteemed organization.\n\nThank you for your continued partnership since 2016.\n\nWarm regards,\nAnil Kulkarni\nKulkarni Precision Components",
+      "message": "Dear Priya ji,\n\nGreetings from Kulkarni Precision Components.\n\nWith reference to your email dated 20-11-2026 regarding our invoice KPC/26-27/1027 dated 14-08-2026 for ₹4,72,000, please find the invoice copy re-attached for your verification. The material against PO BPL/4500087123 was delivered on 16-08-2026.\n\nAs an MSE supplier registered under the MSMED Act, we kindly request you to include this in your upcoming payment run scheduled for 15-12-2026.\n\nThank you for your continued support.\n\nWarm regards,\nAnil Kulkarni\nKulkarni Precision Components\nWaluj MIDC, Chhatrapati Sambhajinagar",
+      "english": "Dear Priya ji,\n\nGreetings from Kulkarni Precision Components.\n\nWith reference to your email dated 20-11-2026 regarding our invoice KPC/26-27/1027 dated 14-08-2026 for ₹4,72,000, please find the invoice copy re-attached for your verification. The material against PO BPL/4500087123 was delivered on 16-08-2026.\n\nAs an MSE supplier registered under the MSMED Act, we kindly request you to include this in your upcoming payment run scheduled for 15-12-2026.\n\nThank you for your continued support.\n\nWarm regards,\nAnil Kulkarni\nKulkarni Precision Components\nWaluj MIDC, Chhatrapati Sambhajinagar",
       "next_check": "2026-12-16",
-      "owner_note": "Invoice resent with PO BPL/4500087123 and GRN details as requested. Follow up after their payment run on 15-12-2026.",
+      "owner_note": "Invoice re-emailed to Priya Nair for the 15-Dec payment batch; check bank account on 16-Dec and escalate to senior purchase contact if missed.",
       "guard": {
        "first_pass": [],
        "second_pass": []
@@ -2467,7 +2464,7 @@
     ]
    },
    "plan": {
-    "summary": "Gurpreet Singh requested a new order of ₹94,400 despite being over the credit limit and having an overdue invoice of ₹1,65,200, though he promised payment by 12th December.",
+    "summary": "Buyer promised payment for invoice KPC/26-27/1055 by 2026-12-12, but new PO pushes exposure to ₹2,59,600 over the ₹2,00,000 credit limit, requiring hold on dispatch until part payment.",
     "risk": "medium",
     "actions": [
      {
@@ -2475,15 +2472,18 @@
       "invoices": [
        "KPC/26-27/1055"
       ],
-      "why": "Gurpreet Singh shared new PO SAE/PO/023 worth ₹94,400 needed by 10th December, which pushes total exposure to ₹2,59,600, exceeding his ₹2,00,000 credit limit. Invoice KPC/26-27/1055 of ₹1,65,200 is overdue since 2nd December, though he promised to clear it next week on 12th December.",
+      "why": "The new order of ₹94,400 pushes total exposure to ₹2,59,600, exceeding the credit limit of ₹2,00,000. The buyer needs delivery by 10th December, so we warmly request a part payment to bring exposure within limits before dispatch.",
       "send": true,
       "channel": "whatsapp",
-      "message": "सत श्री अकाल गुरप्रीत जी! नया PO भेजने के लिए धन्यवाद। आपका माल तैयार है, लेकिन आपका पिछला बिल ₹1,65,200 का थोड़ा बकाया है और नया आर्डर जोड़ने से क्रेडिट लिमिट पार हो रही है। जैसे ही आप पिछला पेमेंट क्लियर कर देते हैं, हम तुरंत नया माल डिस्पच कर देते हैं जी।",
-      "english": "Sat Sri Akal Gurpreet ji! Thanks for sending the new PO. Your goods are ready, but your previous bill of ₹1,65,200 is slightly overdue and adding the new order exceeds your credit limit. As soon as you clear the previous payment, we will dispatch the new goods immediately ji.",
-      "next_check": "2026-12-13",
-      "owner_note": "Hold dispatch on new PO SAE/PO/023 until part payment or overdue amount of ₹1,65,200 is received.",
+      "message": "सत श्री अकाल गुरप्रीत जी। नया ऑर्डर तैयार करवा रहे हैं, लेकिन पिछला बकाया ₹1,65,200 अभी पेंडिंग है। 10 तारीख को समय पर माल डिस्पैच करने के लिए क्या थोड़ा पार्ट पेमेंट हो पाएगा? ताकि गाड़ी निकालने में कोई परेशानी न आए।",
+      "english": "Sat Sri Akal Gurpreet ji. We are preparing the new order, but the previous outstanding balance of ₹1,65,200 is still pending. Could you please make a partial payment so that the goods can be dispatched on time on the 10th? This will ensure there are no issues in sending out the vehicle.",
+      "next_check": "2026-12-10",
+      "owner_note": "Hold dispatch of PO SAE/PO/023 until at least ₹60,000 is received to bring exposure under the ₹2,00,000 credit limit.",
+      "first_draft": "सत श्री अकाल गुरप्रीत जी। नया ऑर्डर तैयार करवा रहे हैं, लेकिन कुल बकाया ₹2,00,000 की क्रेडिट लिमिट से बढ़कर ₹2,59,600 हो रहा है। 10 तारीख को समय पर माल डिस्पैच करने के लिए क्या थोड़ा पार्ट पेमेंट हो पाएगा? ताकि गाड़ी निकालने में कोई परेशानी न आए।",
       "guard": {
-       "first_pass": [],
+       "first_pass": [
+        "number 2,59,600 is not in the books"
+       ],
        "second_pass": []
       }
      },
@@ -2492,13 +2492,13 @@
       "invoices": [
        "KPC/26-27/1055"
       ],
-      "why": "The buyer explicitly promised on 4th December to clear the previous bill next week, with the promised date being 12th December, which is in the future relative to today's date of 7th December.",
+      "why": "On 2026-12-04, Gurpreet ji promised to clear the pending bill next week (by 2026-12-12). Since that promise date is still in the future, we send no separate payment reminder for this invoice.",
       "send": false,
       "channel": "whatsapp",
       "message": "",
       "english": "",
       "next_check": "2026-12-13",
-      "owner_note": "Wait for the promised payment date of 12th December before following up again on the overdue invoice."
+      "owner_note": "Check bank statement on 13th December for receipt of ₹1,65,200 as promised."
      }
     ],
     "allowed": [
@@ -2644,21 +2644,22 @@
     ]
    },
    "plan": {
-    "summary": "Prashant Deshmukh made a payment on Dec 4, 2026, which covered invoice 1040 fully but fell short by Rs. 2,180 on invoice 1046.",
+    "summary": "Deshmukh Electricals paid ₹1,63,020 via NEFT clearing invoice 1040 and leaving ₹2,180 pending on invoice 1046.",
     "risk": "low",
     "actions": [
      {
       "action": "clarify_short_payment",
       "invoices": [
+       "KPC/26-27/1040",
        "KPC/26-27/1046"
       ],
-      "why": "Prashant Deshmukh sent an NEFT payment of Rs. 1,63,020 on 2026-12-04 for invoices 1040 and 1046, but it is short by Rs. 2,180 for invoice 1046. As they have been a reliable partner since 2018, Anil Kulkarni will warmly thank them for the payment and politely clarify the small remaining balance.",
+      "why": "On 2026-12-04, the buyer transferred ₹1,63,020 against total billings of ₹1,65,200 across invoices 1040 and 1046, leaving an unexplained difference of ₹2,180. We need to thank them for the payment, confirm closure of 1040, and understand the reason for the deduction on 1046 as instructed by the owner.",
       "send": true,
       "channel": "whatsapp",
-      "message": "नमस्कार प्रशांतजी, पेमेंट पाठवल्याबद्दल धन्यवाद! काल आपण NEFT केलेले ₹1,63,020 मिळाले. फक्त इन्व्हॉइस 1046 मधील ₹2,180 ची तफावत दिसत आहे, ती कशामुळे आहे ते जरा सांगू शकाल का?",
-      "english": "Namaskar Prashantji, thank you for sending the payment! Received the ₹1,63,020 you NEFTed yesterday. Just seeing a small difference of ₹2,180 in invoice 1046, could you please let me know what that is for?",
+      "message": "प्रशांतजी, नमस्कार. बिल १०४० आणि १०४६ चे ₹१,६३,०२० NEFT द्वारे मिळाल्याबद्दल धन्यवाद. बिल १०४० पूर्ण भरले गेले आहे. बिल १०४६ मध्ये ₹२,१८० चा फरक दिसत आहे, ही काही टॅक्स वजावट आहे का? कृपया याबाबत माहिती द्यावी. - अनिल कुलकर्णी",
+      "english": "Prashant ji, warm regards. Thank you for the NEFT payment of ₹1,63,020 towards invoices 1040 and 1046. Invoice 1040 is fully cleared. There is a difference of ₹2,180 on invoice 1046; is this a tax deduction? Please let me know. - Anil Kulkarni",
       "next_check": "2026-12-10",
-      "owner_note": "Long-term relationship since 2018; this is just a minor short payment of ₹2,180 likely due to rounding or TDS, easily resolved with a polite message.",
+      "owner_note": "Long-standing partner paid 98.7% of the total amount; checking if the ₹2,180 shortfall is TDS or an oversight before dispatching next orders.",
       "guard": {
        "first_pass": [],
        "second_pass": []
@@ -2669,13 +2670,13 @@
       "invoices": [
        "KPC/26-27/1040"
       ],
-      "why": "Invoice KPC/26-27/1040 of Rs. 1,06,200 has been fully received through the payment on 2026-12-04. This action is merged into the short payment WhatsApp message since both concern the same buyer and recent interaction.",
+      "why": "Invoice KPC/26-27/1040 of ₹1,06,200 is fully settled via the recent NEFT payment. Acknowledgment is merged into the clarify_short_payment WhatsApp message sent today.",
       "send": false,
       "channel": "whatsapp",
       "message": "",
       "english": "",
       "next_check": "2026-12-10",
-      "owner_note": "Merged into the clarification message for invoice 1046."
+      "owner_note": "Invoice 1040 closed in books; merged thank-you into the message for invoice 1046."
      }
     ],
     "allowed": [
@@ -3058,7 +3059,8 @@
     "pre_due_reminder"
    ],
    "chosen": [
-    "acknowledge_advance"
+    "acknowledge_advance",
+    "pre_due_reminder"
    ]
   },
   {
@@ -3118,7 +3120,7 @@
     "classify": 8
    },
    "seconds": {
-    "classify": 13.1
+    "classify": 25.8
    },
    "models": {
     "extract": "urchade/gliner_multi-v2.1",
@@ -3130,8 +3132,8 @@
    "live": 9,
    "cached": 1
   },
-  "llm_model": "gemini-3.5-flash-lite",
-  "seconds": 77.5
+  "llm_model": "gemini-3.8-flash",
+  "seconds": 250.3
  },
- "generated_at": "2026-12-05T16:04:47"
+ "generated_at": "2026-12-05T16:27:15"
 }

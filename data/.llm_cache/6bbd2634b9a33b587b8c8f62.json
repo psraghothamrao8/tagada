@@ -1,0 +1,32 @@
+{
+ "summary": "Prashant Deshmukh made a short payment of Rs. 2,180 against invoice KPC/26-27/1046 on Dec 4; need to thank for the bulk payment and gently clarify the small balance.",
+ "risk": "low",
+ "actions": [
+  {
+   "action": "clarify_short_payment",
+   "invoices": [
+    "KPC/26-27/1046"
+   ],
+   "why": "Prashant Deshmukh sent NEFT for Rs. 1,63,020 on Dec 4 covering both invoices, but invoice 1046 of Rs. 59,000 had 56,820 paid, leaving a small short balance of Rs. 2,180. Since they have a long relationship since 2018, we warmly thank them for the remittance and politely ask about the minor difference.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "नमस्कार प्रशांतजी, पेमेंट पाठवल्याबद्दल धन्यवाद! 4 डिसेंबर रोजी मिळालेल्या NEFT मध्ये 1040 चे पूर्ण पेमेंट आले आहे, आणि 1046 मधून 2,180 रुपये कमी आले आहेत. काही तांत्रिक कारण किंवा कपात आहे काजी? कृपया सांगावे म्हणजे मला हिशोब पूर्ण करता येईल.",
+   "english": "Hello Prashant-ji, thank you for sending the payment! In the NEFT received on Dec 4, invoice 1040 is fully paid, and invoice 1046 is short by Rs. 2,180. Is there any technical reason or deduction? Please let me know so I can close the account.",
+   "next_check": "2026-12-10",
+   "owner_note": "Small short payment of Rs. 2,180 on invoice 1046; usually gets cleared easily with a polite message."
+  },
+  {
+   "action": "thank_and_close",
+   "invoices": [
+    "KPC/26-27/1040"
+   ],
+   "why": "Invoice KPC/26-27/1040 for Rs. 1,06,200 is fully paid as part of the Dec 4 NEFT transfer, so we confirm it is closed.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-10",
+   "owner_note": "Merged into the clarify_short_payment message above since both invoices were part of the same transaction on Dec 4."
+  }
+ ]
+}

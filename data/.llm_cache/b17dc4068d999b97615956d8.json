@@ -1,0 +1,19 @@
+{
+ "summary": "Cheque bounced for ₹2,95,000 and promise broken with no response to two WhatsApp reminders; owner personal call required.",
+ "risk": "high",
+ "actions": [
+  {
+   "action": "owner_call",
+   "invoices": [
+    "KPC/26-27/1030"
+   ],
+   "why": "Cheque 004512 for invoice KPC/26-27/1030 (₹2,95,000) was returned and the buyer's promise to pay via NEFT by 2026-11-07 was broken. Two follow-up messages on WhatsApp have gone unanswered since mid-November, making personal owner intervention essential.",
+   "send": false,
+   "channel": "call",
+   "message": "Murugan sir, Anil here from Kulkarni Precision. Hope you are doing well. I am calling regarding invoice 1030 for ₹2,95,000 where the cheque had returned and the NEFT planned for early November did not come through. We haven't heard from you on WhatsApp, so I wanted to check if everything is fine and understand when we can expect the payment.",
+   "english": "Murugan sir, Anil here from Kulkarni Precision. Hope you are doing well. I am calling regarding invoice 1030 for ₹2,95,000 where the cheque had returned and the NEFT planned for early November did not come through. We haven't heard from you on WhatsApp, so I wanted to check if everything is fine and understand when we can expect the payment.",
+   "next_check": "2026-12-09",
+   "owner_note": "Buyer has gone silent after cheque bounce; if he avoids this call or fails to commit to an immediate date, evaluate Section 138 NI Act / legal escalation."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "summary": "Awaiting promised RTGS payment today for invoice KPC/26-27/1041 while sharing inspection records to resolve debit note PAA/DN/118 via joint inspection.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "resolve_dispute",
+   "invoices": [
+    "KPC/26-27/1041"
+   ],
+   "why": "Buyer issued debit note PAA/DN/118 for 120 rejected parts (₹7,080) citing OD 25.05 mm against spec 25.00 +/- 0.02 mm. Our final inspection for lot L-1041-B showed OD 24.98-25.01 mm with our gauge calibrated on 15-09-2026. We propose a joint inspection of the held parts and request release of the undisputed balance of ₹2,28,920.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "संदीपजी नमस्कार. इनव्हॉइस 1041 वरील DN/118 (120 नग) बद्दल: आमच्या अंतिम तपासणीनुसार लॉट L-1041-B चे OD 24.98-25.01 mm भरले होते आणि आमचे गेज 15-09-2026 रोजी कॅलिब्रेट केलेले आहे. आपण या नगांची प्रत्यक्ष एकत्र तपासणी करूया. आज RTGS करताना वादातीत रक्कम ₹2,28,920 जमा करून सहकार्य करावे ही नम्र विनंती. - अनिल कुलकर्णी",
+   "english": "Namaskar Sandeepji. Regarding DN/118 (120 nos) on invoice 1041: as per our final inspection of lot L-1041-B, the OD measured 24.98-25.01 mm, and our gauge was calibrated on 15-09-2026. Let us arrange a joint inspection of these parts. While doing the RTGS today, kindly release the undisputed balance of ₹2,28,920. - Anil Kulkarni",
+   "next_check": "2026-12-08",
+   "owner_note": "Debit note PAA/DN/118 claims 120 pcs oversize at 25.05 mm, but our internal inspection reports show lot within spec; proposed joint inspection without accepting DN."
+  },
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1041"
+   ],
+   "why": "On 2026-11-20, Sandeep Patil promised to make an RTGS transfer on Monday, 2026-12-07. Because the promised date is today, no separate payment reminder is sent, and we will check the bank statement tomorrow.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-08",
+   "owner_note": "Check bank statement tomorrow morning for RTGS of ₹2,28,920; if credited, arrange joint inspection for the disputed ₹7,080."
+  }
+ ]
+}

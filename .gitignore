@@ -4,3 +4,4 @@ docs/img/_*.png
 __pycache__/
 .env
 _*.py
+docs/video/_*/

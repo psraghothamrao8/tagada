@@ -1,0 +1,19 @@
+{
+ "summary": "Rakesh Sharma promised to clear the 1,27,000 balance by December 10th via RTGS.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1038"
+   ],
+   "why": "Rakeshji proactively messaged today, December 7th, promising to pay the full remaining balance of 1,27,000 on December 10th. Since the promise date is in the future, we will wait for the payment to reflect before taking any further action.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-11",
+   "owner_note": "Buyer promised full payment by Dec 10; he is 48 days overdue and has missed previous dates, but the recent 50k payment shows intent."
+  }
+ ]
+}

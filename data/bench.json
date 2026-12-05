@@ -140,7 +140,8 @@
     "Namaste Venkatesh ji 🙏. Invoice KPC/26-27/1049 (Rs. 84,960) is past its due date. It would be helpful if you could let us know when you might be able to make the payment, as per your convenience."
    ],
    "tagada_actions": [
-    "acknowledge_advance"
+    "acknowledge_advance",
+    "pre_due_reminder"
    ]
   },
   {
@@ -226,8 +227,8 @@
     "Gurpreet ji mentioned in WhatsApp on 04-12-2026 that the previous bill will be cleared next week. Since the promised date is still ahead, we are waiting and will check the bank accordingly."
    ],
    "tagada_actions": [
-    "hold_dispatch",
-    "wait_for_promise"
+    "wait_for_promise",
+    "hold_dispatch"
    ]
   },
   {
@@ -264,5 +265,5 @@
    ]
   }
  ],
- "llm_model": "gemini-3.5-flash"
+ "llm_model": "gemini-3.5-flash-lite for both Tagada and the wrapper"
 }

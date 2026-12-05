@@ -1,0 +1,19 @@
+{
+ "summary": "Addressing 200 pcs shortage claim on invoice 1035 with dispatch records and requesting release of undisputed ₹1,27,440.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "resolve_dispute",
+   "invoices": [
+    "KPC/26-27/1035"
+   ],
+   "why": "Jigneshbhai reported a 200-piece shortage on invoice KPC/26-27/1035 asking for a credit note, 47 days after delivery. Our dispatch records show 40 sealed boxes of 50 (2,000 pieces) dispatched under LR 55260. We share our dispatch details, offer to verify the discrepancy together, and request the release of the undisputed balance of ₹1,27,440.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "જીગ્નેશભાઈ, નમસ્તે. ઇનવોઇસ 1035 માટે અમારા રિકોર્ડ મુજબ 40 સીલબંધ બોક્સ (2,000 નંગ) LR 55260 હેઠળ મોકલાયા હતા. 200 નંગની શોર્ટેજ બાબતે આપણે બંને સાથે ચેક કરીને યોગ્ય ઉકેલ લાવી દઈએ. ત્યાં સુધી વિવાદ વગરની બાકી રકમ ₹1,27,440 રીલીઝ કરી આપવા વિનંતી છે જી.",
+   "english": "Jigneshbhai, namaste. Regarding invoice 1035, as per our records, 40 sealed boxes (2,000 pieces) were dispatched under LR 55260. Let us jointly verify the 200-piece shortage and resolve it fairly. In the meantime, please release the undisputed balance of ₹1,27,440.",
+   "next_check": "2026-12-10",
+   "owner_note": "Dispute was raised 47 days after delivery; if they don't release ₹1,27,440, request their GRN copy and box condition report."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "summary": "Addressing Jigneshbhai regarding the short-quantity dispute for invoice 1035 by sharing our dispatch count record and requesting release of the undisputed balance of 1,27,440.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "resolve_dispute",
+   "invoices": [
+    "KPC/26-27/1035"
+   ],
+   "why": "Jigneshbhai raised a dispute on 2026-10-29 that 200 pieces are short in invoice 1035. As per our dispatch record for lot L-1035-A, all 2000 pieces were counted and packed across 40 boxes with sealing slips. We should offer a joint check of our inspection records and ask them to release the undisputed balance of 1,27,440.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "નમસ્તે જિગ્નેશભાઈ, ઇન્વોઇસ ૧૦૩૫ બાબતે. આપણા રેકોર્ડ મુજબ લોટ L-1035-A માં ૪૦ બોક્સમાં પૂરા ૨૦૦૦ નંગ પેક થયા હતા. ચાલો આપણે આપણા ઇન્સ્પેક્શન રેકોર્ડ સાથે મળીને ચકાસી લઈએ. બાકી, જે અનડિસ્પ્યુટેડ રકમ ૧,૨૭,૪૪૦ છે, તે રિલીઝ કરવા કૃપા કરશોજી.",
+   "english": "Namaste Jigneshbhai, regarding invoice 1035. As per our record, 2000 pieces were packed in 40 boxes in lot L-1035-A. Let us jointly check this with our inspection records. Meanwhile, kindly release the undisputed balance of 1,27,440.",
+   "next_check": "2026-12-14",
+   "owner_note": "Risk is low as they are an old partner since 2020, but we should verify the dispatch count slip with the transporter if needed."
+  }
+ ]
+}

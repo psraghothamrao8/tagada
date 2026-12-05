@@ -1,0 +1,19 @@
+{
+ "summary": "Buyer proactively committed today to clear the remaining balance of ₹1,27,000 via RTGS on 10th December; waiting for the payment.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1038"
+   ],
+   "why": "Rakesh Sharma messaged today committing to pay the full outstanding balance of ₹1,27,000 on 10th December via RTGS. Since an active promise is in place for a future date, we must not send reminders and will verify the bank account after the date passes.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-11",
+   "owner_note": "Buyer advanced his earlier 15th Dec commitment to 10th Dec for ₹1,27,000; check bank credit on 11th morning before taking any follow-up action."
+  }
+ ]
+}

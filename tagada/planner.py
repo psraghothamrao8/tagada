@@ -98,6 +98,9 @@ def buyer_facts(biz: dict, b: dict, invoices: list, pos: list, emails: list, cha
                 d["our_dispatch_record"] = {k: inv["qc"][k] for k in ("lot", "dispatched_qty", "boxes", "count_check", "lr_no", "pod_date")}
             d["source"] = "whatsapp"
             disputes.append(d)
+    live = [p for p in promises if p["state"] in ("future", "due_today")]
+    for p in live[:-1]:
+        p["state"] = "superseded"
     for inv in mine:
         for dn in inv.get("debit_notes", []):
             d = {"source": "debit_note", "on": dn["date"], "invoice": inv["no"], "debit_note": dn.get("no"),
@@ -216,7 +219,8 @@ def allowed_numbers(f: dict, biz: dict) -> set[float]:
             if d:
                 nums |= {float(x) for x in d.split("-")}
     nums |= {float(x) for x in biz["as_of"].split("-")}
-    nums |= {float(f["buyer"]["credit_limit"]), float(f["buyer"]["since"]), float(f["buyer"]["terms_days"])}
+    nums |= {float(f["buyer"]["credit_limit"]), float(f["buyer"]["since"]), float(f["buyer"]["terms_days"]),
+             float(f.get("exposure_if_dispatched") or 0)}
     for i in f["invoices"]:
         nums |= {float(x) for x in re.findall(r"\d+", i.get("po") or "")}
     open_bal = [i["balance"] for i in f["invoices"] if i["balance"] > 1]

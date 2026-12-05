@@ -1,0 +1,19 @@
+{
+ "summary": "Murugan sir of Lakshmi Tools has a broken promise and a bounced cheque on invoice KPC/26-27/1030 (₹2,95,000) overdue by 44 days, and has gone silent on WhatsApp since late October. Anil Kulkarni ji will make a personal phone call today.",
+ "risk": "high",
+ "actions": [
+  {
+   "action": "owner_call",
+   "invoices": [
+    "KPC/26-27/1030"
+   ],
+   "why": "The cheque (004512) for invoice KPC/26-27/1030 of ₹2,95,000 bounced, and Murugan sir's promise on 27-10-2026 to pay next week was broken. He has not responded to our messages on 10-11 and 24-11, so Anil ji should call him directly to understand the situation warmly.",
+   "send": false,
+   "channel": "call",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-10",
+   "owner_note": "Risk is high due to bounced cheque and silent treatment since October; call Murugan ji to check business health and request NEFT transfer for the ₹2,95,000 balance."
+  }
+ ]
+}

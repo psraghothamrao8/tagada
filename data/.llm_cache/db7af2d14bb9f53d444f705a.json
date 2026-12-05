@@ -1,0 +1,21 @@
+[
+ {
+  "summary": "Resend invoice KPC/26-27/1027 to Bharat Pumps Ltd along with a gentle formal reminder regarding MSMED and Income Tax provisions.",
+  "risk": "medium",
+  "actions": [
+   {
+    "action": "resend_documents",
+    "invoices": [
+     "KPC/26-27/1027"
+    ],
+    "why": "Ms. Priya Nair from Bharat Pumps stated in her email on 20-11-2026 that they are unable to locate invoice KPC/26-27/1027 and requested a resend with PO and GRN references for processing in their payment run on 15-12-2026. As an MSME, we need to share the documents formally to ensure the payment is processed.",
+    "send": true,
+    "channel": "email",
+    "message": "Dear Ms. Priya Nair,\n\nGreetings from Kulkarni Precision Components, Waluj MIDC.\n\nThank you for your email dated 20-11-2026 regarding invoice KPC/26-27/1027. As requested, we are resending the invoice along with the purchase order reference BPL/4500087123 and delivery details for your ready reference.\n\nInvoice No: KPC/26-27/1027\nDate: 14-08-2026\nPO Number: BPL/4500087123\nDelivered On: 16-08-2026\nAmount: Rs. 4,72,000.00\n\nSince this invoice is past the 45-day MSMED Act limit, we kindly request you to include this in your upcoming payment run on 15-12-2026. Please also note that under Section 43B(h) of the Income-tax Act, timely settlement of MSME dues is necessary for your expense deductions.\n\nWarm regards,\nAnil Kulkarni\nKulkarni Precision Components, Waluj MIDC, Chhatrapati Sambhajinagar",
+    "english": "Dear Ms. Priya Nair,\n\nGreetings from Kulkarni Precision Components, Waluj MIDC.\n\nThank you for your email dated 20-11-2026 regarding invoice KPC/26-27/1027. As requested, we are resending the invoice along with the purchase order reference BPL/4500087123 and delivery details for your ready reference.\n\nInvoice No: KPC/26-27/1027\nDate: 14-08-2026\nPO Number: BPL/4500087123\nDelivered On: 16-08-2026\nAmount: Rs. 4,72,000.00\n\nSince this invoice is past the 45-day MSMED Act limit, we kindly request you to include this in your upcoming payment run on 15-12-2026. Please also note that under Section 43B(h) of the Income-tax Act, timely settlement of MSME dues is necessary for your expense deductions.\n\nWarm regards,\nAnil Kulkarni\nKulkarni Precision Components, Waluj MIDC, Chhatrapati Sambhajinagar",
+    "next_check": "2026-12-16",
+    "owner_note": "Invoice was misplaced by their accounts team; re-sent with PO reference as requested, targeting their 15-12-2026 payment run."
+   }
+  ]
+ }
+]

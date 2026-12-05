@@ -21,8 +21,8 @@ CAPTION_JS = """
   let el = document.getElementById('__cap');
   if (!el) {
     el = document.createElement('div'); el.id='__cap';
-    el.style.cssText='position:fixed;left:50%;bottom:34px;transform:translateX(-50%);max-width:1500px;'+
-      'background:rgba(31,26,23,.92);color:#fff;font:600 30px/1.35 Inter,"Noto Sans Devanagari",sans-serif;'+
+    el.style.cssText='position:fixed;left:50%;bottom:34px;transform:translateX(-50%);max-width:1150px;'+
+      'background:rgba(31,26,23,.92);color:#fff;font:600 22px/1.35 Inter,"Noto Sans Devanagari",sans-serif;'+
       'padding:16px 28px;border-radius:14px;z-index:99999;box-shadow:0 10px 40px rgba(0,0,0,.3);text-align:center';
     document.body.appendChild(el);
   }
@@ -55,6 +55,8 @@ def main():
 
         pg.goto(BASE, wait_until="networkidle")
         pg.wait_for_selector(".act", timeout=120000)
+        pg.evaluate("document.documentElement.style.zoom='1.35'")
+        to = lambda sel: pg.evaluate(f"(document.querySelector({sel!r})||document.body).scrollIntoView({{behavior:'smooth', block:'start'}})")
         card("Tagada", "The polite, persistent receivables agent for Indian MSMEs.<br><br>"
              "Every small manufacturer chases payments by hand: WhatsApp in four languages, UPI narrations, "
              "promises remembered from memory. Tagada reads that paper and plans the follow-up.")
@@ -66,7 +68,7 @@ def main():
         hold(7)
         cap("When the evidence is weak, it asks instead of guessing: a weak UPI match, a lump-sum payment that came in ₹2,180 short.")
         hold(7)
-        pg.evaluate("window.scrollTo({top: 820, behavior: 'smooth'})")
+        pg.evaluate("document.querySelectorAll('#panel .card')[1].scrollIntoView({behavior:'smooth', block:'start'})")
         cap("Lakshmi Tools: cheque bounced, promise broken, two messages unanswered. Tagada says: you should call, and writes a Tamil call script.")
         hold(8)
         cap("Legal options stay in a private note for the owner. Nothing threatening ever goes to a buyer.")
@@ -75,21 +77,23 @@ def main():
         pg.evaluate("pick('patil')"); hold(1)
         cap("Patil Auto promised RTGS today, in Marathi. So no reminder today. But a debit note rejects 120 bushes for oversize OD.")
         hold(8)
-        pg.evaluate("window.scrollTo({top: 300, behavior: 'smooth'})")
+        pg.evaluate("document.querySelector('#panel .act').scrollIntoView({behavior:'smooth', block:'start'})")
         cap("Tagada matched the lot to our own final-inspection log (24.98 to 25.01 mm, calibrated gauge) and checked the 15-day objection clock.")
         hold(8)
         cap("Its draft offers a joint check of the held parts and asks only for the undisputed ₹2,28,920. Every number is checked against the books.")
         hold(8)
 
         pg.evaluate("pick('mehta')"); hold(1)
+        pg.evaluate("document.querySelector('#panel .act').scrollIntoView({behavior:'smooth', block:'center'})")
         cap("Mehta Traders claims 200 pieces short, in Gujarati, 47 days after delivery. Our dispatch log shows 40 sealed boxes of 50.")
         hold(8)
         pg.evaluate("pick('singh')"); hold(1)
+        pg.evaluate("document.querySelector('#panel .act').scrollIntoView({behavior:'smooth', block:'center'})")
         cap("Singh Agro sent an urgent new PO, but it would take them over their credit limit. Tagada asks warmly for the old bill first and tells dispatch to hold.")
         hold(8)
 
         pg.evaluate("pick('sharma')"); hold(1)
-        pg.evaluate("window.scrollTo({top: document.body.scrollHeight, behavior: 'smooth'})")
+        pg.evaluate("document.querySelector('.chat').scrollIntoView({behavior:'smooth', block:'start'})")
         cap("A buyer replies, in any language. Tagada reads it with small models, updates the promise book and re-plans.")
         hold(3)
         pg.fill("#reply", REPLY)
@@ -97,14 +101,14 @@ def main():
         pg.click("#rb")
         pg.wait_for_function("!document.getElementById('rb') || !document.getElementById('rb').disabled", timeout=600000)
         hold(1)
-        pg.evaluate("window.scrollTo({top: 0, behavior: 'smooth'})")
+        pg.evaluate("document.querySelector('#panel .card').scrollIntoView({behavior:'smooth', block:'start'})")
         cap("New promise recorded. The plan changed on its own: wait until the new date, no nagging.")
         hold(8)
 
         pg.evaluate("pick('how')"); hold(1)
         cap("Small models on the Superlinked Inference Engine do the reading on a CPU: GLiNER extracts, GLiClass classifies intent and tone, a multilingual reranker matches bank lines.")
         hold(9)
-        pg.evaluate("document.querySelectorAll('.card')[1].scrollIntoView({behavior:'smooth'})")
+        pg.evaluate("[...document.querySelectorAll('#panel .card')].find(c=>c.innerText.includes('Why not just ask')).scrollIntoView({behavior:'smooth', block:'start'})")
         cap("Same paper, same menu, given to a plain LLM wrapper. Tagada handled every buyer right; the wrapper nudged a buyer it shouldn't and got balances wrong.")
         hold(9)
         cap("")
@@ -116,7 +120,7 @@ def main():
     raw = next(vids.glob("*.webm"))
     out = HERE / "tagada_demo.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-f", "lavfi", "-i",
-                    "anullsrc=r=48000:cl=stereo", "-shortest", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+                    "anullsrc=r=48000:cl=stereo", "-shortest", "-c:v", "libx264", "-preset", "slow", "-crf", "30", "-tune", "stillimage",
                     "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", str(out)],
                    check=True)
     print("saved", out)

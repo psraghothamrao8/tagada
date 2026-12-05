@@ -1,0 +1,33 @@
+{
+ "summary": "Deshmukh Electricals paid ₹1,63,020 via NEFT clearing invoice 1040 and leaving ₹2,180 pending on invoice 1046.",
+ "risk": "low",
+ "actions": [
+  {
+   "action": "clarify_short_payment",
+   "invoices": [
+    "KPC/26-27/1040",
+    "KPC/26-27/1046"
+   ],
+   "why": "On 2026-12-04, the buyer transferred ₹1,63,020 against total billings of ₹1,65,200 across invoices 1040 and 1046, leaving an unexplained difference of ₹2,180. We need to thank them for the payment, confirm closure of 1040, and understand the reason for the deduction on 1046 as instructed by the owner.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "प्रशांतजी, नमस्कार. बिल १०४० आणि १०४६ चे ₹१,६३,०२० NEFT द्वारे मिळाल्याबद्दल धन्यवाद. बिल १०४० पूर्ण भरले गेले आहे. बिल १०४६ मध्ये ₹२,१८० चा फरक दिसत आहे, ही काही टॅक्स वजावट आहे का? कृपया याबाबत माहिती द्यावी. - अनिल कुलकर्णी",
+   "english": "Prashant ji, warm regards. Thank you for the NEFT payment of ₹1,63,020 towards invoices 1040 and 1046. Invoice 1040 is fully cleared. There is a difference of ₹2,180 on invoice 1046; is this a tax deduction? Please let me know. - Anil Kulkarni",
+   "next_check": "2026-12-10",
+   "owner_note": "Long-standing partner paid 98.7% of the total amount; checking if the ₹2,180 shortfall is TDS or an oversight before dispatching next orders."
+  },
+  {
+   "action": "thank_and_close",
+   "invoices": [
+    "KPC/26-27/1040"
+   ],
+   "why": "Invoice KPC/26-27/1040 of ₹1,06,200 is fully settled via the recent NEFT payment. Acknowledgment is merged into the clarify_short_payment WhatsApp message sent today.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-10",
+   "owner_note": "Invoice 1040 closed in books; merged thank-you into the message for invoice 1046."
+  }
+ ]
+}

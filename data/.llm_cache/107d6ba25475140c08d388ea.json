@@ -1,0 +1,19 @@
+{
+ "summary": "Cheque bounced and buyer silent for over a month after broken promise on ₹2,95,000; owner call recommended.",
+ "risk": "high",
+ "actions": [
+  {
+   "action": "owner_call",
+   "invoices": [
+    "KPC/26-27/1030"
+   ],
+   "why": "Invoice KPC/26-27/1030 for ₹2,95,000 is overdue by 44 days following a bounced cheque in late October. Murugan ji promised NEFT by November 7 but failed to pay, and has not replied to our subsequent messages on November 10 and 24. A direct owner-to-owner call is needed to check on him and secure a clear payment date.",
+   "send": false,
+   "channel": "call",
+   "message": "வணக்கம் முருகன் சார், அனில் குல்கர்னி பேசுகிறேன். நலமா இருக்கீங்களா? நம்ம இன்வாய்ஸ் ₹2,95,000 செக் ரிட்டர்ன் ஆன பிறகு பேச முடியல. போன மாசம் NEFT பண்றதா சொல்லியிருந்தீங்க, மெசேஜுக்கும் பதில் இல்ல. தொழில்ல ஏதாவது சிரமமா சார்? பேமெண்ட் எப்போ எதிர்பார்க்கலாம்னு சொன்னீங்கன்னா உதவியா இருக்கும்.",
+   "english": "Hello Murugan sir, Anil Kulkarni speaking. Hope you are doing well. We couldn't connect after the cheque returned for our invoice of ₹2,95,000. You mentioned sending NEFT last month, but we haven't heard back from our messages. Any difficulty at your end, sir? It would help us plan if you could let us know when to expect the payment.",
+   "next_check": "2026-12-09",
+   "owner_note": "Buyer has gone silent after cheque bounce; if he does not commit or answer the call, evaluate issuing a formal notice under Section 138 of the NI Act."
+  }
+ ]
+}

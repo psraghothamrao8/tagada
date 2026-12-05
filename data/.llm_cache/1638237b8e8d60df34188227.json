@@ -1,0 +1,19 @@
+{
+ "summary": "Resending invoice KPC/26-27/1027 with PO details to Bharat Pumps Accounts Payable for processing in the 15-12-2026 payment run.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "resend_documents",
+   "invoices": [
+    "KPC/26-27/1027"
+   ],
+   "why": "Ms. Priya Nair requested on 20-11-2026 to resend invoice KPC/26-27/1027 with PO details to process it in their 15-12-2026 payment run. The invoice for ₹4,72,000 is 70 days overdue against PO BPL/4500087123 delivered on 16-08-2026.",
+   "send": true,
+   "channel": "email",
+   "message": "Dear Priya ji,\n\nGreetings from Kulkarni Precision Components.\n\nWith reference to your email dated 20-11-2026 regarding our invoice KPC/26-27/1027 dated 14-08-2026 for ₹4,72,000, please find the invoice copy re-attached for your verification. The material against PO BPL/4500087123 was delivered on 16-08-2026.\n\nAs an MSE supplier registered under the MSMED Act, we kindly request you to include this in your upcoming payment run scheduled for 15-12-2026.\n\nThank you for your continued support.\n\nWarm regards,\nAnil Kulkarni\nKulkarni Precision Components\nWaluj MIDC, Chhatrapati Sambhajinagar",
+   "english": "Dear Priya ji,\n\nGreetings from Kulkarni Precision Components.\n\nWith reference to your email dated 20-11-2026 regarding our invoice KPC/26-27/1027 dated 14-08-2026 for ₹4,72,000, please find the invoice copy re-attached for your verification. The material against PO BPL/4500087123 was delivered on 16-08-2026.\n\nAs an MSE supplier registered under the MSMED Act, we kindly request you to include this in your upcoming payment run scheduled for 15-12-2026.\n\nThank you for your continued support.\n\nWarm regards,\nAnil Kulkarni\nKulkarni Precision Components\nWaluj MIDC, Chhatrapati Sambhajinagar",
+   "next_check": "2026-12-16",
+   "owner_note": "Invoice re-emailed to Priya Nair for the 15-Dec payment batch; check bank account on 16-Dec and escalate to senior purchase contact if missed."
+  }
+ ]
+}

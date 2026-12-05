@@ -82,8 +82,13 @@ def score(bid: str, actions: list, f: dict, biz: dict, known: set) -> dict:
             "ok": not (missed or harmful or bad_numbers or tone)}
 
 
-def run() -> dict:
-    state = json.loads(agent.STATE.read_text(encoding="utf-8"))
+def run(model: str | None = None) -> dict:
+    """Score Tagada and the wrapper on the SAME model: Tagada's day is re-planned with it (not saved)."""
+    if model:
+        llm.MODELS[:] = [model]
+        state = json.loads(json.dumps(agent.run(save=False), default=str))
+    else:
+        state = json.loads(agent.STATE.read_text(encoding="utf-8"))
     biz = ledger.load_business()
     known = {i["no"][-4:] for i in state["invoices"]}
     rows = []
@@ -110,13 +115,15 @@ def run() -> dict:
             "tone_flags": sum(len(r[who]["tone"]) for r in rows),
             "wrong_balances": sum(len(r[who]["balance_errors"]) for r in rows),
         }
-    out = {"buyers": len(rows), "summary": summary, "rows": rows, "llm_model": llm.MODEL}
+    out = {"buyers": len(rows), "summary": summary, "rows": rows,
+           "llm_model": (model or llm.MODEL) + " for both Tagada and the wrapper"}
     (ledger.DATA / "bench.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     return out
 
 
 if __name__ == "__main__":
-    o = run()
+    import sys
+    o = run(sys.argv[1] if len(sys.argv) > 1 else None)
     print(json.dumps(o["summary"], indent=1))
     for r in o["rows"]:
         print(r["buyer"], "| tagada", r["tagada"], "| wrapper", r["wrapper_actions"], r["wrapper"])

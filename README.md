@@ -16,6 +16,8 @@ it asks the owner a question instead of guessing. The owner approves; nothing is
 
 Built for **Infer-a-thon with Superlinked**, Track 1: Agentic Businesses in India.
 
+**Demo video (2 min, captions):** https://youtu.be/Pu9_oXqEaBg · **Deck:** [docs/Tagada_deck.pdf](docs/Tagada_deck.pdf)
+
 ## What it handles (all in the sample data)
 
 | Buyer | Situation | What Tagada does |
@@ -67,9 +69,9 @@ s.43B(h), now s.37(2)(g) of the Income-tax Act 2025).
 
 ### Why not just ask an LLM?
 
-`python -m tagada.bench` gives a plain LLM wrapper the same raw paper (invoices, chats, bank statement, QC log), the
-same action menu and the same house voice, and scores both with the same deterministic checks against an answer key
-written from the books:
+`python -m tagada.bench gemini-3.5-flash-lite` gives a plain LLM wrapper the same raw paper (invoices, chats, bank
+statement, QC log), the same action menu, the same house voice and the same model as Tagada, and scores both with the
+same deterministic checks against an answer key written from the books:
 
 | On the 8 demo buyers | Tagada | Plain LLM wrapper |
 | --- | --- | --- |

@@ -11,7 +11,7 @@ import time
 
 import httpx
 
-MODELS = os.environ.get("TAGADA_LLM", "gemini-3.5-flash,gemini-3.5-flash-lite").split(",")
+MODELS = os.environ.get("TAGADA_LLM", "gemini-3.8-flash,gemini-3.7-flash,gemini-3-flash-preview,gemini-3.5-flash-lite").split(",")
 MODEL = MODELS[0]
 EXHAUSTED: set = set()
 CACHE = pathlib.Path(__file__).resolve().parent.parent / "data" / ".llm_cache"

@@ -1,0 +1,32 @@
+{
+ "summary": "Gurpreet Singh from Singh Agro Equipments has promised payment by 12th December and requested a new dispatch of ₹94,400 which exceeds his credit limit of ₹2,000,00.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1055"
+   ],
+   "why": "The buyer promised on 4th December to clear the previous bill next week, with the promised date set for 12th December. Since the promise date is still ahead, we must wait and not send any payment reminder for this invoice today.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-13",
+   "owner_note": "Promise to pay by 12th Dec is active. No payment reminder to be sent today as per the promise."
+  },
+  {
+   "action": "hold_dispatch",
+   "invoices": [
+    "KPC/26-27/1055"
+   ],
+   "why": "The new purchase order value is ₹94,400, which will push the total exposure to ₹2,59,600, exceeding the credit limit of ₹2,00,00. As per the rules, we must warmly ask for a part payment or the overdue amount before dispatching the new goods.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "सत श्री अकाल गुरप्रीत जी। नया PO मिल गया है, माल तैयार करवा रहे हैं। पुराना बिल ₹1,65,200 का थोड़ा ध्यान रखें जी, नया माल भेजने से पहले अगर थोड़ा भुगतान मिल जाए तो बहुत कृपा होगी।",
+   "english": "Sat Sri Akal Gurpreet ji. Received the new PO, getting the goods ready. Please keep the old bill of ₹1,65,200 in mind ji, it would be a great favor if we could receive some payment before dispatching the new goods.",
+   "next_check": "2026-12-08",
+   "owner_note": "New order SAE/PO/023 exceeds credit limit. Informed dispatch to hold until part payment is received against overdue balance."
+  }
+ ]
+}
