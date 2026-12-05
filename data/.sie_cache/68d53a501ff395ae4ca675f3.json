@@ -1,0 +1,1 @@
+{"entities": [{"text": "NEFT", "label": "payment method", "score": 0.9390365481376648, "start": 32, "end": 36, "bbox": null}], "relations": [], "classifications": [], "objects": [], "id": "item-0", "model": "urchade/gliner_multi-v2.1", "request": {"usage": {"input_tokens": 62}, "served_by": "local"}}

@@ -1,0 +1,14 @@
+{
+ "actions": [
+  {
+   "action": "owner_call",
+   "invoices": [
+    "KPC/26-27/1030"
+   ],
+   "send": true,
+   "channel": "call",
+   "message": "வணக்கம் முமுருகன் சார். அனில் குல்கர்னி பேசுகிறேன். நம்முடைய 2,95,000 ரூபாய் செக் பவுன்ஸ் ஆகிவிட்டது. நீங்கள் கடந்த மாதம் அடுத்த வாரம் NEFT பண்றேன்னு சொன்னீங்க, ஆனால் இன்னும் வரவில்லை. உங்களுக்கு ஏதேனும் சிரமமா சார்? நம்ம பழைய உறவுக்காக கேட்கிறேன், எப்போது இந்த பணத்தை அனுப்பி வைக்கலாம்?",
+   "english": "Hello Murugan sir, this is Anil Kulkarni speaking. Our cheque for Rs. 2,95,000 has bounced. You mentioned last month that you would do an NEFT next week, but it hasn't arrived yet. Is there any difficulty for you, sir? I am asking keeping our long-standing relationship in mind, when can you send this payment?"
+  }
+ ]
+}

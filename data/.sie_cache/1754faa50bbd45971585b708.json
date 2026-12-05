@@ -1,0 +1,1 @@
+{"entities": [{"text": "1035", "label": "money amount", "score": 0.3859759271144867, "start": 9, "end": 13, "bbox": null}], "relations": [], "classifications": [], "objects": [], "id": "item-0", "model": "urchade/gliner_multi-v2.1", "request": {"usage": {"input_tokens": 94}, "served_by": "local"}}

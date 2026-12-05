@@ -1,0 +1,19 @@
+{
+ "summary": "Jignesh Mehta reported a 200-piece shortage on invoice 1035 and asked for a credit note; we need to resolve this dispute before collecting payment.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "resolve_dispute",
+   "invoices": [
+    "KPC/26-27/1035"
+   ],
+   "why": "Invoice KPC/26-27/1035 of ₹1,41,600 is 43 days overdue, and Jigneshbhai stated on 2026-10-29 that 200 pieces were short as per their GRN and asked for a credit note first. We must check our dispatch records and GRN to resolve this shortage before proceeding with payment collection.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "જિનેશભાઈ નમસ્કારજી. ઇન્વોઇસ ૧૦૩૫ માં ૨૦૦ નંગ શોર્ટ હોવા વિશે તમે જણાવ્યું તે ધ્યાને છે. અનિલભાઈએ ફેક્ટરીમાં ડિસ્પેચ અને જી.આર.એન. તપાસવા માટે કહ્યું છે, જેથી આપણે આનો ઝડપથી નિકાલ કરી શકીએ. કૃપા કરીને જી.આર.એન. ની કોપી વોટ્સએપ પર મોકલી આપશોજી?",
+   "english": "Namaste Jigneshbhai. We noted your point about the shortage of 200 pieces in invoice 1035. Anilbhai has asked to check the dispatch and GRN at the factory so we can resolve this quickly. Could you please share a copy of the GRN on WhatsApp?",
+   "next_check": "2026-12-10",
+   "owner_note": "Check factory dispatch records for invoice 1035 to verify the quantity packed against the 200-piece short claim."
+  }
+ ]
+}

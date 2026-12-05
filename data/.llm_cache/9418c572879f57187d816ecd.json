@@ -1,0 +1,21 @@
+{
+ "summary": "Invoice KPC/26-27/1027 is 70 days overdue; buyer requested a copy with PO and GRN references for processing on 15-12-2026.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "resend_documents",
+   "invoices": [
+    "KPC/26-27/1027"
+   ],
+   "why": "Ms. Priya Nair from Bharat Pumps stated on 20-11-2026 that they cannot locate invoice KPC/26-27/1027 (amount Rs. 4,72,000) and asked us to resend it with PO and GRN references for processing in their payment run on 15-12-2026.",
+   "send": true,
+   "channel": "email",
+   "message": "Subject: Resending Invoice KPC/26-27/1027 with PO and GRN details\n\nDear Ms. Priya Nair,\n\nGreetings from Kulkarni Precision Components, Waluj MIDC.\n\nThank you for your email regarding invoice no. KPC/26-27/1027 dated 14-08-2026 for Rs. 4,72,000. As requested, we are attaching the invoice along with the relevant PO and GRN references for your verification.\n\nAs we are a registered Micro enterprise, timely processing helps both our organizations comply with the MSMED Act 45-day payment norms and Income Tax s.43B(h) requirements.\n\nWe kindly request you to process this payment in your upcoming payment run on 15-12-2026 as indicated in your previous email.\n\nWarm regards,\n\nAnil Kulkarni\nKulkarni Precision Components",
+   "english": "Subject: Resending Invoice KPC/26-27/1027 with PO and GRN details\n\nDear Ms. Priya Nair,\n\nGreetings from Kulkarni Precision Components, Waluj MIDC.\n\nThank you for your email regarding invoice no. KPC/26-27/1027 dated 14-08-2026 for Rs. 4,72,000. As requested, we are attaching the invoice along with the relevant PO and GRN references for your verification.\n\nAs we are a registered Micro enterprise, timely processing helps both our organizations comply with the MSMED Act 45-day payment norms and Income Tax s.43B(h) requirements.\n\nWe kindly request you to process this payment in your upcoming payment run on 15-12-2026 as indicated in your previous email.\n\nWarm regards,\n\nAnil Kulkarni\nKulkarni Precision Components",
+   "next_check": "2026-12-16",
+   "owner_note": "Resent documents as requested by accounts; monitor if payment is processed on their stated run date of 15-12-2026."
+  }
+ ],
+ "exposure_if_dispatched": 472000.0,
+ "over_credit_limit": false
+}

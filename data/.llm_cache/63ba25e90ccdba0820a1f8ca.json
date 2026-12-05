@@ -1,0 +1,19 @@
+{
+ "summary": "Sandeep Patil promised payment today (Dec 7) for invoice 1041 (₹2,36,000). Since the promise date is today, we will wait and check the bank account.",
+ "risk": "low",
+ "actions": [
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1041"
+   ],
+   "why": "Sandeep Patil confirmed on Nov 20 that he would make an RTGS payment today, December 7. As the promised date has arrived today, we are waiting to check our bank statement and sending no message.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-08",
+   "owner_note": "Promise date is today (Dec 7) for ₹2,36,000 against invoice 1041. Check bank statement today; if unpaid, follow up tomorrow."
+  }
+ ]
+}

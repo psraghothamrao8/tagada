@@ -1,0 +1,111 @@
+{
+  "name": "Kulkarni Precision Components",
+  "place": "Waluj MIDC, Chhatrapati Sambhajinagar, Maharashtra",
+  "owner": "Anil Kulkarni",
+  "udyam": "Micro enterprise (Udyam registered, sample)",
+  "as_of": "2026-12-07",
+  "default_terms_days": 45,
+  "voice": "Respectful, warm, never threatening. Uses 'ji'. Owner knows most buyers personally for years.",
+  "buyers": [
+    {
+      "id": "patil",
+      "name": "Patil Auto Ancillaries",
+      "city": "Pune",
+      "language": "Marathi",
+      "contact": "Sandeep Patil",
+      "since": 2014,
+      "credit_limit": 600000,
+      "terms_days": 45,
+      "channel": "whatsapp",
+      "phone": "+91 90000 00001"
+    },
+    {
+      "id": "sharma",
+      "name": "Sharma Engineering Works",
+      "city": "Faridabad",
+      "language": "Hinglish",
+      "contact": "Rakesh Sharma",
+      "since": 2019,
+      "credit_limit": 400000,
+      "terms_days": 30,
+      "channel": "whatsapp",
+      "phone": "+91 90000 00002"
+    },
+    {
+      "id": "lakshmi",
+      "name": "Lakshmi Tools",
+      "city": "Coimbatore",
+      "language": "Tamil",
+      "contact": "Murugan S",
+      "since": 2021,
+      "credit_limit": 300000,
+      "terms_days": 60,
+      "channel": "whatsapp",
+      "phone": "+91 90000 00003"
+    },
+    {
+      "id": "rao",
+      "name": "Rao Fabricators",
+      "city": "Hubballi",
+      "language": "Kannada",
+      "contact": "Venkatesh Rao",
+      "since": 2017,
+      "credit_limit": 350000,
+      "terms_days": 45,
+      "channel": "whatsapp",
+      "phone": "+91 90000 00004"
+    },
+    {
+      "id": "mehta",
+      "name": "Mehta Traders",
+      "city": "Ahmedabad",
+      "language": "Gujarati",
+      "contact": "Jignesh Mehta",
+      "since": 2020,
+      "credit_limit": 250000,
+      "terms_days": 45,
+      "channel": "whatsapp",
+      "phone": "+91 90000 00005"
+    },
+    {
+      "id": "bharat",
+      "name": "Bharat Pumps Ltd",
+      "city": "Nashik",
+      "language": "English",
+      "contact": "Accounts Payable (Ms. Priya Nair)",
+      "since": 2016,
+      "credit_limit": 900000,
+      "terms_days": 45,
+      "channel": "email",
+      "phone": "+91 90000 00006",
+      "msme_buyer_note": "Company buyer. MSMED Act s.15/16 apply to its payments to us; under Income-tax Act 1961 s.43B(h) (now s.37(2)(g) of the Income-tax Act 2025) it cannot deduct this expense until it pays us, if the dues stay unpaid past the MSMED limit at 31 March."
+    },
+    {
+      "id": "singh",
+      "name": "Singh Agro Equipments",
+      "city": "Ludhiana",
+      "language": "Hindi",
+      "contact": "Gurpreet Singh",
+      "since": 2026,
+      "credit_limit": 200000,
+      "terms_days": 30,
+      "channel": "whatsapp",
+      "phone": "+91 90000 00007"
+    },
+    {
+      "id": "deshmukh",
+      "name": "Deshmukh Electricals",
+      "city": "Nagpur",
+      "language": "Marathi",
+      "contact": "Prashant Deshmukh",
+      "since": 2018,
+      "credit_limit": 300000,
+      "terms_days": 45,
+      "channel": "whatsapp",
+      "phone": "+91 90000 00008"
+    }
+  ],
+  "transit_days": 2,
+  "rbi_bank_rate": 5.75,
+  "rbi_bank_rate_note": "RBI Bank Rate as announced 7 Oct 2026; update after each policy."
+}

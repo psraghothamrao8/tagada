@@ -1,0 +1,21 @@
+[
+ {
+  "summary": "Received full payment of Rs. 1,06,200 for invoice KPC/26-27/1040 from Deshmukh Electricals; sending a thank you message.",
+  "risk": "low",
+  "actions": [
+   {
+    "action": "thank_and_close",
+    "invoices": [
+     "KPC/26-27/1040"
+    ],
+    "why": "Prashantji informed us on 2026-12-04 that NEFT for invoice KPC/26-27/1040 amounting to Rs. 1,06,200 has been done. The amount is fully received and the invoice is now settled, so we are sending a warm thank you.",
+    "send": true,
+    "channel": "whatsapp",
+    "message": "नमस्कार प्रशांतजी, अनिलजींकडे पेमेंट मिळाल्याचे मिळाले. इनव्हॉइस KPC/26-27/1040 (रु. १,०६,२००) पूर्णपणे जमा झाले आहे. सहकार्याबद्दल धन्यवादजी!",
+    "english": "Namaskar Prashantji, received the payment confirmation at Anilji's end. Invoice KPC/26-27/1040 (Rs. 1,06,200) is fully credited. Thank you for your cooperation ji!",
+    "next_check": "2026-12-14",
+    "owner_note": "Payment received successfully. Deshmukh Electricals account is clear; pending new PO of Rs. 94,400 can be processed for dispatch."
+   }
+  ]
+ }
+]

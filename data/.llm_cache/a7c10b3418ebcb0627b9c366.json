@@ -1,0 +1,32 @@
+{
+ "summary": "Gurpreet Singh sent a new PO of ₹94,400 while invoice KPC/26-27/1055 of ₹1,65,200 is overdue, bringing total exposure to ₹2,59,600 against a ₹2,00,000 credit limit. He promised to clear the bill by December 12. Hold dispatch for the new order and warmly request clearance of the overdue amount first.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1055"
+   ],
+   "why": "Gurpreet ji explicitly promised on December 4 to clear the previous bill by December 12, which is a future date. Since we are within his promised window, we will wait for his payment and check the bank after December 12.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-13",
+   "owner_note": "Buyer promised payment by Dec 12; no message needed today for the overdue invoice as we are respecting his timeline."
+  },
+  {
+   "action": "hold_dispatch",
+   "invoices": [
+    "KPC/26-27/1055"
+   ],
+   "why": "The new purchase order of ₹94,400 pushes the total exposure to ₹2,59,600, exceeding the ₹2,00,000 credit limit. We will warmly ask for the overdue payment or part payment before dispatching the new goods.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "सत श्री अकाल Gurpreet ji। नया PO मिल गया है, माल तैयार है। पिछला बिल ₹1,65,200 का थोड़ा पुराना हो गया है जी। आपसे निवेदन है कि पुराना भुगतान क्लियर करवा दें, ताकि नया माल तुरंत डिस्पatch कर सकें।",
+   "english": "Sat Sri Akal Gurpreet ji. Received the new PO, goods are ready. The previous bill of ₹1,65,200 is a bit delayed ji. Requesting you to kindly clear the old payment so we can dispatch the new goods immediately.",
+   "next_check": "2026-12-13",
+   "owner_note": "Exposure is ₹2,59,600 against ₹2,00,000 limit. Hold dispatch until overdue payment is received or Anil ji speaks with him."
+  }
+ ]
+}

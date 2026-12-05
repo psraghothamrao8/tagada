@@ -1,0 +1,19 @@
+{
+ "summary": "Murugan ji from Lakshmi Tools has gone silent after a bounced cheque and broken promise for invoice KPC/26-27/1030 of ₹2,95,000, now 44 days overdue. Anil Kulkarni needs to make a personal call.",
+ "risk": "high",
+ "actions": [
+  {
+   "action": "owner_call",
+   "invoices": [
+    "KPC/26-27/1030"
+   ],
+   "why": "The cheque of ₹2,95,000 bounced, Murugan ji broke his promise to pay by November 7, and has not responded to our messages since. Since we have known them since 2021, an owner-to-owner call is the best way to understand their situation respectfully.",
+   "send": false,
+   "channel": "call",
+   "message": "வணக்கம் Murugan சார், Anil Kulkarni பேசுறேன். 1030 நம்பர் இன்வாய்ஸ் பேமெண்ட் விஷயமா பேசணும். செக் ரிட்டர்ன் ஆயிடுச்சு, உடனே கொஞ்சம் பார்த்து பண்ணுங்க சார்.",
+   "english": "Namaste Murugan sir, this is Anil Kulkarni speaking. I wanted to speak regarding the invoice 1030 payment. The cheque returned, please arrange the payment soon sir.",
+   "next_check": "2026-12-10",
+   "owner_note": "High risk due to bounced cheque and broken promise; call Murugan personally to check cash flow and agree on a firm NEFT date."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "balances": {
+  "KPC/26-27/1055": 165200
+ },
+ "actions": [
+  {
+   "action": "hold_dispatch",
+   "invoices": [
+    "KPC/26-27/1055"
+   ],
+   "send": true,
+   "channel": "whatsapp",
+   "message": "सत श्री अकाल गुरप्रीत जी! अनिल कुलकर्णी बोल रहे हैं। नया PO SAE/PO/023 मिल गया है, माल तैयार है। बस आपसे एक निवेदन था कि पिछला बिल KPC/26-27/1055 (₹1,65,200) थोड़ा सा ड्यू चल रहा है और नया माल भेजने से क्रेडिट लिमिट पार हो जाएगी। कृपया पुराना भुगतान थोड़ा क्लियर करवा दें या पार्ट पेमेंट भिजवा दें, ताकि हम तुरंत 10 तारीख से पहले माल dispatch कर सकें। धन्यवाद जी!",
+   "english": "Sat sri akal Gurpreet ji! Anil Kulkarni here. We received the new PO SAE/PO/023 and the material is ready. Just a small request: the previous bill KPC/26-27/1055 (Rs 1,65,200) is pending, and dispatching the new order would exceed your credit limit. Please clear the pending payment or send a part payment so we can dispatch the material immediately before the 10th. Thank you ji!"
+  },
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1055"
+   ],
+   "send": false,
+   "channel": "whatsapp",
+   "message": "Gurpreet ji mentioned in WhatsApp on 04-12-2026 that the previous bill will be cleared next week. Since the promised date is still ahead, we are waiting and will check the bank accordingly.",
+   "english": "Gurpreet ji mentioned in WhatsApp on 04-12-2026 that the previous bill will be cleared next week. Since the promised date is still ahead, we are waiting and will check the bank accordingly."
+  }
+ ]
+}

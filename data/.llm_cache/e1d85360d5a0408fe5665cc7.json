@@ -1,0 +1,19 @@
+{
+ "summary": "Rakesh Sharma promised the balance payment by 15 December 2026; waiting for the promise date.",
+ "risk": "low",
+ "actions": [
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1038"
+   ],
+   "why": "Rakeshji made a promise on 2026-11-28 to clear the remaining balance by 2026-12-15. As the promise date is still ahead, we will wait and check our bank account after that date.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-16",
+   "owner_note": "Buyer paid 50k on 25 Nov and promised remaining balance by 15 Dec. Low risk, maintain warm relation."
+  }
+ ]
+}

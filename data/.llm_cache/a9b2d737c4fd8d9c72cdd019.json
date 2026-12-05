@@ -1,0 +1,14 @@
+{
+ "actions": [
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1038"
+   ],
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": ""
+  }
+ ]
+}

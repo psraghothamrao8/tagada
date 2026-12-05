@@ -1,0 +1,14 @@
+{
+ "actions": [
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1041"
+   ],
+   "send": false,
+   "channel": "whatsapp",
+   "message": "नमस्कार संदीपजी. आज ७ डिसेंबर रोजी आपण पेमेंट करण्याचे आश्वासन दिले होते. बँक स्टेटमेंटची वाट पाहत आहोतजी.",
+   "english": "Namaskar Sandeepji. You had promised the payment today, 7th December. We are awaiting the bank statement update ji."
+  }
+ ]
+}

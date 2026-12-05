@@ -1,0 +1,32 @@
+{
+ "summary": "Singh Agro Equipments has a pending invoice of Rs. 1,65,200 overdue by 5 days, a new PO of Rs. 94,400 requested by 10th December, and has promised payment by 12th December.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1055"
+   ],
+   "why": "Gurpreet Singh already confirmed on 4th December that the bill will be cleared next week, with a specific promise date of 12th December. Since the promise date is still ahead, we should wait patiently and check the bank on that date.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-12",
+   "owner_note": "Buyer promised payment by 12th Dec; hold dispatch on the new Rs. 94,400 PO until payment is received as it exceeds the Rs. 2,00,000 credit limit."
+  },
+  {
+   "action": "hold_dispatch",
+   "invoices": [
+    "KPC/26-27/1055"
+   ],
+   "why": "The new purchase order of Rs. 94,400 will push the total exposure to Rs. 2,59,600, which exceeds the credit limit of Rs. 2,00,000. As per Anil ji's warm relationship, we should gently request clearing the overdue Rs. 1,65,200 or a part payment before dispatching the new urgent material.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "सत श्री अकाल गुरप्रीत जी! नया PO भेजने के लिए धन्यवाद। माल 10 तारीख तक तैयार करवा देंगे जी। पुराना 1,65,200 रुपये का बिल भी थोड़ा क्लियर करा दीजिए, ताकि नया माल भेजने में कोई दिक्कत न आए। आपका साथ पुराना है जी, जल्द मिलते हैं।",
+   "english": "Sat Sri Akal Gurpreet ji! Thanks for sending the new PO. We will get the material ready by the 10th ji. Please also clear the old bill of Rs. 1,65,200 so there is no issue in dispatching the new material. Our association is old ji, talk to you soon.",
+   "next_check": "2026-12-12",
+   "owner_note": "Warmly nudge for payment before dispatching new goods due to credit limit breach."
+  }
+ ]
+}

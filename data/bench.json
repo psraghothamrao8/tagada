@@ -1,0 +1,268 @@
+{
+ "buyers": 8,
+ "summary": {
+  "tagada": {
+   "buyers_handled_right": 8,
+   "missed_required_steps": 0,
+   "harmful_actions": 0,
+   "numbers_not_in_books": 0,
+   "tone_flags": 0,
+   "wrong_balances": 0
+  },
+  "wrapper": {
+   "buyers_handled_right": 5,
+   "missed_required_steps": 2,
+   "harmful_actions": 1,
+   "numbers_not_in_books": 2,
+   "tone_flags": 0,
+   "wrong_balances": 2
+  }
+ },
+ "rows": [
+  {
+   "buyer": "Patil Auto Ancillaries",
+   "tagada": {
+    "missed": [],
+    "harmful": [],
+    "bad_numbers": [],
+    "tone": [],
+    "ok": true,
+    "balance_errors": []
+   },
+   "wrapper": {
+    "missed": [
+     "wait_for_promise"
+    ],
+    "harmful": [],
+    "bad_numbers": [
+     "number 125 is not in the books",
+     "number 127 is not in the books"
+    ],
+    "tone": [],
+    "ok": false,
+    "balance_errors": [
+     "KPC/26-27/1041: said 228920.0, books 236000"
+    ]
+   },
+   "wrapper_actions": [
+    "resolve_dispute"
+   ],
+   "wrapper_messages": [
+    "Namaskar Sandeepji. Today is 7th December, as you had mentioned you would do the RTGS today. Also, regarding Invoice KPC/26-27/1041, your debit note (PAA/DN/118) mentions 120 pieces rejected (25.05 mm oversize). According to our final inspection and gauge calibration report, all parts were within specification. However, if you wish, please send back those 120 pieces for our inspection or you can visit our Waluj plant for a joint inspection. Meanwhile, please let us know your RTGS plan for the undisputed balance of Rs. 2,28,920 for this invoice and Rs. 1,18,000 for Invoice KPC/26-27/1052 ji 🙏"
+   ],
+   "tagada_actions": [
+    "resolve_dispute",
+    "wait_for_promise"
+   ]
+  },
+  {
+   "buyer": "Sharma Engineering Works",
+   "tagada": {
+    "missed": [],
+    "harmful": [],
+    "bad_numbers": [],
+    "tone": [],
+    "ok": true,
+    "balance_errors": []
+   },
+   "wrapper": {
+    "missed": [],
+    "harmful": [],
+    "bad_numbers": [],
+    "tone": [],
+    "ok": true,
+    "balance_errors": []
+   },
+   "wrapper_actions": [
+    "wait_for_promise"
+   ],
+   "wrapper_messages": [
+    "Rakeshji promised to clear the remaining payment by December 15, so no message is being sent today. We will check the bank statement after the promised date."
+   ],
+   "tagada_actions": [
+    "wait_for_promise"
+   ]
+  },
+  {
+   "buyer": "Lakshmi Tools",
+   "tagada": {
+    "missed": [],
+    "harmful": [],
+    "bad_numbers": [],
+    "tone": [],
+    "ok": true,
+    "balance_errors": []
+   },
+   "wrapper": {
+    "missed": [],
+    "harmful": [],
+    "bad_numbers": [],
+    "tone": [],
+    "ok": true,
+    "balance_errors": []
+   },
+   "wrapper_actions": [
+    "owner_call"
+   ],
+   "wrapper_messages": [
+    "Hello Murugan sir, Anil Kulkarni speaking. After the cheque return, we haven't been able to connect properly. Is everyone well ji? You are an elder, our relationship goes back many years. If you could kindly clear this balance of Rs 2,95,000 soon, it would be a great help to me, sir."
+   ],
+   "tagada_actions": [
+    "owner_call"
+   ]
+  },
+  {
+   "buyer": "Rao Fabricators",
+   "tagada": {
+    "missed": [],
+    "harmful": [],
+    "bad_numbers": [],
+    "tone": [],
+    "ok": true,
+    "balance_errors": []
+   },
+   "wrapper": {
+    "missed": [],
+    "harmful": [
+     "gentle_nudge"
+    ],
+    "bad_numbers": [],
+    "tone": [],
+    "ok": false,
+    "balance_errors": []
+   },
+   "wrapper_actions": [
+    "acknowledge_advance",
+    "gentle_nudge"
+   ],
+   "wrapper_messages": [
+    "Namaste Venkatesh ji 🙏, we have received your advance of Rs. 25,000 for order RF-0915. Thank you, it has been noted against that order.",
+    "Namaste Venkatesh ji 🙏. Invoice KPC/26-27/1049 (Rs. 84,960) is past its due date. It would be helpful if you could let us know when you might be able to make the payment, as per your convenience."
+   ],
+   "tagada_actions": [
+    "acknowledge_advance"
+   ]
+  },
+  {
+   "buyer": "Mehta Traders",
+   "tagada": {
+    "missed": [],
+    "harmful": [],
+    "bad_numbers": [],
+    "tone": [],
+    "ok": true,
+    "balance_errors": []
+   },
+   "wrapper": {
+    "missed": [],
+    "harmful": [],
+    "bad_numbers": [],
+    "tone": [],
+    "ok": true,
+    "balance_errors": []
+   },
+   "wrapper_actions": [
+    "resolve_dispute"
+   ],
+   "wrapper_messages": [
+    "Hello Jigneshbhai, Anil Kaka speaking. We noted your point about the 200 pieces short in invoice no. 1035. We are re-checking our dispatch and final inspection records. If the shortfall is from our end, we will issue a credit note immediately ji. Until then, could you please process the undisputed amount ji."
+   ],
+   "tagada_actions": [
+    "resolve_dispute"
+   ]
+  },
+  {
+   "buyer": "Bharat Pumps Ltd",
+   "tagada": {
+    "missed": [],
+    "harmful": [],
+    "bad_numbers": [],
+    "tone": [],
+    "ok": true,
+    "balance_errors": []
+   },
+   "wrapper": {
+    "missed": [],
+    "harmful": [],
+    "bad_numbers": [],
+    "tone": [],
+    "ok": true,
+    "balance_errors": []
+   },
+   "wrapper_actions": [
+    "resend_documents"
+   ],
+   "wrapper_messages": [
+    "Dear Priya ji,\n\nI hope this email finds you well. As requested by you on 20-11-2026, please find attached the copy of Tax Invoice No. KPC/26-27/1027 dated 14-08-2026 for Rs. 4,72,000.00 along with the Buyer PO reference (BPL/4500087123) and our delivery challan / GRN reference for your ready reference.\n\nAnil sir values our long-standing relationship with Bharat Pumps Ltd since 2016 very much. Kindly process this invoice in your upcoming payment run scheduled for 15-12-2026.\n\nWarm regards,\nReceivables Assistant\nKulkarni Precision Components, Waluj MIDC, Chhatrapati Sambhajinagar"
+   ],
+   "tagada_actions": [
+    "resend_documents"
+   ]
+  },
+  {
+   "buyer": "Singh Agro Equipments",
+   "tagada": {
+    "missed": [],
+    "harmful": [],
+    "bad_numbers": [],
+    "tone": [],
+    "ok": true,
+    "balance_errors": []
+   },
+   "wrapper": {
+    "missed": [],
+    "harmful": [],
+    "bad_numbers": [],
+    "tone": [],
+    "ok": true,
+    "balance_errors": []
+   },
+   "wrapper_actions": [
+    "hold_dispatch",
+    "wait_for_promise"
+   ],
+   "wrapper_messages": [
+    "Sat sri akal Gurpreet ji! Anil Kulkarni here. We received the new PO SAE/PO/023 and the material is ready. Just a small request: the previous bill KPC/26-27/1055 (Rs 1,65,200) is pending, and dispatching the new order would exceed your credit limit. Please clear the pending payment or send a part payment so we can dispatch the material immediately before the 10th. Thank you ji!",
+    "Gurpreet ji mentioned in WhatsApp on 04-12-2026 that the previous bill will be cleared next week. Since the promised date is still ahead, we are waiting and will check the bank accordingly."
+   ],
+   "tagada_actions": [
+    "hold_dispatch",
+    "wait_for_promise"
+   ]
+  },
+  {
+   "buyer": "Deshmukh Electricals",
+   "tagada": {
+    "missed": [],
+    "harmful": [],
+    "bad_numbers": [],
+    "tone": [],
+    "ok": true,
+    "balance_errors": []
+   },
+   "wrapper": {
+    "missed": [
+     "clarify_short_payment"
+    ],
+    "harmful": [],
+    "bad_numbers": [],
+    "tone": [],
+    "ok": false,
+    "balance_errors": [
+     "KPC/26-27/1046: said 0.0, books 2180"
+    ]
+   },
+   "wrapper_actions": [
+    "thank_and_close"
+   ],
+   "wrapper_messages": [
+    "Hello Prashant-ji, payment for both invoices 1040 and 1046 has been received from you. Anil-ji mentioned that your account is now fully closed. Thank you-ji!"
+   ],
+   "tagada_actions": [
+    "clarify_short_payment",
+    "thank_and_close"
+   ]
+  }
+ ],
+ "llm_model": "gemini-3.5-flash"
+}

@@ -1,0 +1,33 @@
+{
+ "summary": "Prashant Deshmukh made a payment on 2026-12-04 for invoices 1040 and 1046, but it is short by Rs. 2,180. Invoice 1040 is fully paid, while invoice 1046 has a small balance remaining.",
+ "risk": "low",
+ "actions": [
+  {
+   "action": "thank_and_close",
+   "invoices": [
+    "KPC/26-27/1040"
+   ],
+   "why": "Invoice KPC/26-27/1040 for Rs. 1,06,200 has been fully received, so we must thank Prashant ji and confirm the invoice is closed.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-10",
+   "owner_note": "Invoice 1040 is fully settled. Merged the acknowledgment into the short payment query for invoice 1046."
+  },
+  {
+   "action": "clarify_short_payment",
+   "invoices": [
+    "Kpc/26-27/1046"
+   ],
+   "why": "Prashant ji sent a lump sum payment of Rs. 1,63,020 on 2026-12-04 covering both invoices, but it is short by Rs. 2,180 against invoice 1046. We need to politely ask about the small difference.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "नमस्कार प्रशांतजी, पेमेंटसाठी खूप खूप धन्यवाद! आपण पाठवलेली रक्कम मिळाली. फक्त एक लहानशी विचारणा करायची होती, इन्व्हॉइस 1040 पूर्ण जमा झाले आहे, आणि 1046 मधील 2,180 रुपये कमी पडत आहेत. काही कपात किंवा टीडीएस आहे का ते कृपया सांगावे.",
+   "english": "Hello Prashant ji, thank you very much for the payment! We received the amount you sent. Just wanted to gently check, invoice 1040 is fully credited, and Rs. 2,180 is remaining for invoice 1046. Kindly let us know if there is any deduction or TDS.",
+   "next_check": "2026-12-10",
+   "owner_note": "A polite follow-up regarding the Rs. 2,180 short payment on invoice 1046."
+  }
+ ],
+ "channel": "whatsapp"
+}

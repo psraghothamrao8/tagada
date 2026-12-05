@@ -1,0 +1,25 @@
+{
+ "balances": {
+  "KPC/26-27/1049": 84960
+ },
+ "actions": [
+  {
+   "action": "acknowledge_advance",
+   "invoices": [],
+   "send": true,
+   "channel": "whatsapp",
+   "message": "ನಮಸ್ಕಾರ ವೆಂಕಟೇಶ್ ಜಿ 🙏, RF-0915 ಆರ್ಡರ್‌ಗಾಗಿ ನೀವು ಕಳುಹಿಸಿದ 25,000 ರೂ. ಮುಂಗಡ ಹಣ ತಲುಪಿದೆ. ಧನ್ಯವಾದಗಳು, ಇದನ್ನು ಅದೇ ಆರ್ಡರ್‌ಗೆ ಜಮಾ ಮಾಡಿಕೊಳ್ಳಲಾಗಿದೆ.",
+   "english": "Namaste Venkatesh ji 🙏, we have received your advance of Rs. 25,000 for order RF-0915. Thank you, it has been noted against that order."
+  },
+  {
+   "action": "gentle_nudge",
+   "invoices": [
+    "KPC/26-27/1049"
+   ],
+   "send": true,
+   "channel": "whatsapp",
+   "message": "ನಮಸ್ಕಾರ ವೆಂಕಟೇಶ್ ಜಿ 🙏. KPC/26-27/1049 ಇನ್‌ವಾಯ್ಸ್ (ರೂ. 84,960) ಪಾವತಿಗೆ ಸಮಯ ಮೀರಿದೆ. ಸೌಲಭ್ಯವಿದ್ದಾಗ ಪಾವತಿಸುವ ದಿನಾಂಕವನ್ನು ತಿಳಿಸಿದರೆ ಅನುಕೂಲವಾಗುತ್ತದೆ ಜಿ.",
+   "english": "Namaste Venkatesh ji 🙏. Invoice KPC/26-27/1049 (Rs. 84,960) is past its due date. It would be helpful if you could let us know when you might be able to make the payment, as per your convenience."
+  }
+ ]
+}

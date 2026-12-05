@@ -1,0 +1,17 @@
+{
+ "balances": {
+  "KPC/26-27/1030": 295000
+ },
+ "actions": [
+  {
+   "action": "owner_call",
+   "invoices": [
+    "KPC/26-27/1030"
+   ],
+   "send": true,
+   "channel": "call",
+   "message": "வணக்கம் முருகன் சார். அனில் குல்கர்னி பேசுறேன். செக் ரிட்டன் ஆனதுக்கு அப்புறம் உங்ககிட்ட இருந்து சரியா பேச முடியல. எல்லாரும் சௌக்கியமாஜி? பெரிய மனுஷன் நீங்க, நம்ம உறவு ரொம்ப வருஷமா இருக்கு. இந்த 2,95,000 ரூபா பாக்கியை சீக்கிரம் முடிச்சுவிட்டீங்கன்னா எனக்கு ரொம்ப உதவியா இருக்கும் சார்.",
+   "english": "Hello Murugan sir, Anil Kulkarni speaking. After the cheque return, we haven't been able to connect properly. Is everyone well ji? You are an elder, our relationship goes back many years. If you could kindly clear this balance of Rs 2,95,000 soon, it would be a great help to me, sir."
+  }
+ ]
+}

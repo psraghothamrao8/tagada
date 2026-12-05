@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Tagada deck</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Tamil&family=Noto+Sans+Gujarati&family=Noto+Sans+Kannada&display=swap" rel="stylesheet">
+<style>
+@page{size:1280px 720px;margin:0}
+:root{--cloth:#8f1d21;--paper:#fbf6ec;--ink:#1f1a17;--muted:#6f655c;--gold:#d4a24c;--line:#e6dccb}
+*{box-sizing:border-box}body{margin:0;font:20px/1.45 Inter,"Noto Sans Devanagari","Noto Sans Tamil","Noto Sans Gujarati","Noto Sans Kannada",sans-serif;color:var(--ink)}
+.s{width:1280px;height:720px;padding:64px 80px;background:var(--paper);position:relative;page-break-after:always;overflow:hidden}
+.s:after{content:attr(data-n);position:absolute;right:40px;bottom:28px;color:var(--muted);font-size:14px}
+.s.red{background:var(--cloth);color:#fff}.s.red .k{color:var(--gold)}
+h1{font:700 76px/1.05 Fraunces,serif;margin:0 0 18px}h2{font:700 44px/1.1 Fraunces,serif;margin:0 0 26px}
+.k{font:600 15px Inter;letter-spacing:2px;text-transform:uppercase;color:var(--cloth);margin-bottom:14px}
+.lead{font-size:26px;max-width:960px}.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.box b{display:block;font:600 22px Fraunces,serif;margin-bottom:6px}
+.big{font:700 64px Fraunces,serif;color:var(--cloth);line-height:1}
+ul{margin:0;padding-left:22px}li{margin:6px 0}
+table{border-collapse:collapse;width:100%;font-size:17px}td,th{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--muted);font-weight:500}
+img.shot{width:100%;border-radius:12px;border:1px solid var(--line);box-shadow:0 8px 30px rgba(0,0,0,.08)}
+.flow{display:flex;gap:12px;align-items:stretch;margin-top:10px}.flow .box{flex:1;font-size:17px}.arrow{align-self:center;font-size:30px;color:var(--cloth)}
+.src{position:absolute;left:80px;bottom:28px;font-size:12px;color:var(--muted)}
+</style></head><body>
+
+<section class="s red" data-n="1">
+  <div class="k">AIMM 2026 · AI for Manufacturing and Mankind · MVP Stage</div>
+  <h1>Tagada</h1>
+  <div class="lead">The polite, persistent receivables agent for Indian MSME manufacturers.<br>It reads WhatsApp, invoices and the bank statement in the buyer's language, and tells the owner every morning whom to follow up, how, and why.</div>
+  <p style="margin-top:60px;font-size:20px">P S Raghotham Rao · AI engineer, Bengaluru<br><span style="opacity:.8">Working prototype · open source · runs on a CPU laptop</span></p>
+</section>
+
+<section class="s" data-n="2">
+  <div class="k">The problem</div>
+  <h2>A small factory's cash sits in other people's ledgers</h2>
+  <div class="grid">
+    <div>
+      <div class="big">₹7 to 8 lakh crore</div>
+      <p class="muted">estimated delayed payments owed to Indian MSMEs (GAME, March 2024; MSME white paper, Feb 2026)</p>
+      <ul>
+        <li>The owner chases money from memory, across WhatsApp, phone and email, in Marathi, Hindi, Tamil, Gujarati and English.</li>
+        <li>Bank narrations like <i>"UPI/SHARMAENGG/part pmt"</i> are matched to invoices by hand.</li>
+        <li>Promises ("सोमवारला RTGS करतो") are forgotten; disputes get chased like debts and damage relationships.</li>
+        <li>New orders are dispatched to buyers already over their credit limit.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <b>What it costs a micro manufacturer</b>
+      <ul>
+        <li>Working capital borrowed at high interest to cover buyers' delays.</li>
+        <li>Rights under the MSMED Act 2006 (payment in 45 days, interest at 3x the bank rate) and Income Tax s.43B(h) are rarely used, because asking feels risky.</li>
+        <li>Hours of the owner's day, every day.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="s" data-n="3">
+  <div class="k">The solution</div>
+  <h2>A morning queue, not another dashboard</h2>
+  <p class="lead" style="font-size:22px">Tagada rebuilds the books from the paper the owner already has, then proposes the right next step for every buyer. The owner approves; nothing is sent automatically.</p>
+  <table>
+    <tr><th>Situation (from the demo business)</th><th>What Tagada proposes</th></tr>
+    <tr><td>Buyer promised RTGS today, in Marathi</td><td>Wait. No reminder on the promised day; check the bank tonight.</td></tr>
+    <tr><td>Part payment by UPI after a broken promise, Hinglish</td><td>Thank, state the exact balance, lock the new date in writing.</td></tr>
+    <tr><td>Post-dated cheque bounced, buyer silent, Tamil</td><td>Owner should call personally: a Tamil call script; legal options stay private.</td></tr>
+    <tr><td>"200 નંગ ઓછા આવ્યા છે" (goods short), Gujarati</td><td>Stop chasing that amount, propose a credit note, ask for the GRN.</td></tr>
+    <tr><td>Large buyer's AP cannot find the invoice, 70+ days</td><td>Formal email resending with PO and GRN refs, soft MSMED Act reminder.</td></tr>
+    <tr><td>Urgent new PO would cross the credit limit</td><td>Warm ask to clear the overdue bill first; tell dispatch to hold.</td></tr>
+  </table>
+</section>
+
+<section class="s" data-n="4">
+  <div class="k">Working prototype</div>
+  <h2>The owner's screen</h2>
+  <img class="shot" src="shot_queue.png" style="max-height:520px;object-fit:cover;object-position:top">
+</section>
+
+<section class="s" data-n="5">
+  <div class="k">How it works</div>
+  <h2>Small models read. Rules decide what is allowed. An LLM writes.</h2>
+  <div class="flow">
+    <div class="box"><b>Read</b>Invoices, POs, emails, WhatsApp exports, bank CSV. Small multilingual models extract amounts, dates, invoice and PO numbers, classify each message's intent, and match bank narrations to invoices.</div>
+    <div class="arrow">→</div>
+    <div class="box"><b>Books</b>Code rebuilds the ledger: balances, part payments, bounced cheques, advances, credit exposure, and a promise book (future, due, kept, broken).</div>
+    <div class="arrow">→</div>
+    <div class="box"><b>Decide</b>A rules engine removes forbidden actions. The LLM picks among the rest and drafts in the buyer's language and script.</div>
+    <div class="arrow">→</div>
+    <div class="box"><b>Guard</b>Every number must exist in the books, every invoice must be real, and the tone must read polite, or the draft is rewritten or held for the owner.</div>
+  </div>
+  <p class="muted" style="margin-top:24px;font-size:17px">Small models run on the open-source Superlinked Inference Engine on an ordinary CPU laptop: GLiNER-multi (extraction), GLiClass-multilang (intent and tone), Jina multilingual reranker (matching). One day for the demo business: about 100 small-model reads and 9 LLM calls.</p>
+</section>
+
+<section class="s" data-n="6">
+  <div class="k">Why it is different</div>
+  <h2>Built for how Indian B2B credit actually works</h2>
+  <div class="g3">
+    <div class="box"><b>Relationship-aware</b>Never threatens. Waits on a promise, separates disputes from debts, and escalates to the owner's own phone call, not to a legal notice.</div>
+    <div class="box"><b>Speaks the buyer's language</b>Reads and writes Marathi, Hindi, Hinglish, Tamil, Kannada and Gujarati in native script, with an English gloss for the owner.</div>
+    <div class="box"><b>Knows MSME law</b>Flags invoices past 45 days (MSMED Act s.15/16) and uses s.43B(h) softly, only with company accounts teams.</div>
+    <div class="box"><b>Protects dispatch</b>Checks credit exposure the moment a new PO arrives.</div>
+    <div class="box"><b>Cheap and private</b>Reading runs on a CPU in the factory office; only short summaries go to the LLM, which can be swapped for a local one.</div>
+    <div class="box"><b>No new habits</b>Works from exports the owner already has; messages open in WhatsApp prefilled.</div>
+  </div>
+</section>
+
+<section class="s" data-n="7">
+  <div class="k">Customers and model</div>
+  <h2>Who pays, and how it reaches them</h2>
+  <div class="grid">
+    <div class="box"><b>Target customers</b><ul>
+      <li>Micro and small manufacturers selling on credit to other businesses: auto components, engineering, fabrication, packaging, pumps.</li>
+      <li>First cluster: Waluj, Shendra and Chikalthana MIDC in Chhatrapati Sambhajinagar.</li>
+      <li>Later: their CAs and accountants, who handle receivables for many units.</li></ul></div>
+    <div class="box"><b>Model</b><ul>
+      <li>Subscription per business, priced below one day of a clerk's salary per month.</li>
+      <li>Distribution through industry associations, CA firms and accounting-software partners.</li>
+      <li>Value is measurable: days sales outstanding before and after.</li></ul></div>
+  </div>
+</section>
+
+<section class="s red" data-n="8">
+  <div class="k">Next 90 days</div>
+  <h2 style="color:#fff">From prototype to pilot</h2>
+  <ul style="font-size:22px">
+    <li>Pilot with 5 to 10 manufacturing units through MAGIC: real (consented) WhatsApp and bank exports.</li>
+    <li>Import from Tally and Busy; WhatsApp Business API for approved sends; voice follow-up in Marathi.</li>
+    <li>MSME Samadhaan application draft for invoices the owner chooses to escalate.</li>
+  </ul>
+  <p style="margin-top:40px;font-size:20px">Asking MAGIC for: virtual incubation, introductions to pilot units, and mentoring on go-to-market.</p>
+  <p style="opacity:.85;font-size:16px">Code: github.com/psraghothamrao8/tagada</p>
+</section>
+</body></html>

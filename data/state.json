@@ -1,0 +1,3137 @@
+{
+ "business": {
+  "name": "Kulkarni Precision Components",
+  "place": "Waluj MIDC, Chhatrapati Sambhajinagar, Maharashtra",
+  "owner": "Anil Kulkarni",
+  "as_of": "2026-12-07"
+ },
+ "totals": {
+  "receivable": 1641940,
+  "overdue": 1438980,
+  "over_45_days": 1438980,
+  "msmed_interest": 31426,
+  "invoices_open": 9
+ },
+ "invoices": [
+  {
+   "file": "inv_1027_bharat.txt",
+   "buyer": "bharat",
+   "spans": [
+    {
+     "label": "invoice number",
+     "text": "KPC/26-27/1027",
+     "score": 0.579
+    },
+    {
+     "label": "invoice date",
+     "text": "Invoice Date",
+     "score": 0.684
+    },
+    {
+     "label": "invoice date",
+     "text": "14-08-2026",
+     "score": 0.842
+    },
+    {
+     "label": "buyer company",
+     "text": "Bharat Pumps Ltd",
+     "score": 0.89
+    },
+    {
+     "label": "invoice number",
+     "text": "BPL/4500087123",
+     "score": 0.517
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Taxable Value",
+     "score": 0.382
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 4,00,000.00",
+     "score": 0.778
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 72,000.00",
+     "score": 0.76
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 4,72,000.00",
+     "score": 0.812
+    },
+    {
+     "label": "payment terms",
+     "text": "Payment Terms",
+     "score": 0.672
+    },
+    {
+     "label": "payment terms",
+     "text": "inv_1027_bharat.txt0",
+     "score": 0.43
+    }
+   ],
+   "rate": 80.0,
+   "type": "invoice",
+   "no": "KPC/26-27/1027",
+   "date": "2026-08-14",
+   "total": 472000.0,
+   "terms_days": 45,
+   "terms_text": "inv_1027_bharat.txt0",
+   "po": "BPL/4500087123",
+   "pdc": false,
+   "fallbacks": [],
+   "received": 0.0,
+   "written_off": 0.0,
+   "bounced": false,
+   "history": [],
+   "debit_notes": [],
+   "qc": {
+    "invoice": "KPC/26-27/1027",
+    "lot": "L-1027-A",
+    "item": "Impeller shaft sleeves",
+    "dispatched_qty": "5000",
+    "boxes": "50",
+    "count_check": "5000 counted by weight and box tally",
+    "final_inspection": "ID 18.00-18.02 mm all 32 samples OK",
+    "spec": "ID 18.00 +0.02",
+    "lr_no": "LR 55120",
+    "pod_date": "2026-08-16"
+   },
+   "due": "2026-09-28",
+   "balance": 472000.0,
+   "days_overdue": 70,
+   "days_since_invoice": 115,
+   "status": "overdue",
+   "delivered": "2026-08-16",
+   "msmed_due": "2026-09-30",
+   "msmed_interest": 15312,
+   "msmed_days_late": 68,
+   "msmed_rate_pct": 17.25
+  },
+  {
+   "file": "inv_1030_lakshmi.txt",
+   "buyer": "lakshmi",
+   "spans": [
+    {
+     "label": "invoice number",
+     "text": "KPC/26-27/1030",
+     "score": 0.573
+    },
+    {
+     "label": "invoice date",
+     "text": "Invoice Date",
+     "score": 0.665
+    },
+    {
+     "label": "invoice date",
+     "text": "25-08-2026",
+     "score": 0.8
+    },
+    {
+     "label": "buyer company",
+     "text": "Lakshmi Tools",
+     "score": 0.773
+    },
+    {
+     "label": "invoice number",
+     "text": "LT/PO/221",
+     "score": 0.57
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 2,50,000.00",
+     "score": 0.745
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 45,000.00",
+     "score": 0.73
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 2,95,000.00",
+     "score": 0.809
+    },
+    {
+     "label": "payment terms",
+     "text": "Payment Terms",
+     "score": 0.727
+    },
+    {
+     "label": "payment terms",
+     "text": "inv_1030_lakshmi.txt0",
+     "score": 0.401
+    }
+   ],
+   "rate": 10.0,
+   "type": "invoice",
+   "no": "KPC/26-27/1030",
+   "date": "2026-08-25",
+   "total": 295000.0,
+   "terms_days": 60,
+   "terms_text": "inv_1030_lakshmi.txt0",
+   "po": "LT/PO/221",
+   "pdc": false,
+   "fallbacks": [],
+   "received": 0.0,
+   "written_off": 0.0,
+   "bounced": true,
+   "history": [
+    {
+     "id": "bank0",
+     "date": "2026-10-24",
+     "narration": "CHQ DEP 004512 LAKSHMI TOOLS",
+     "credit": 295000.0,
+     "debit": 0.0,
+     "kind": "cheque_deposit",
+     "invoice": "KPC/26-27/1030",
+     "buyer": "lakshmi",
+     "match_score": 0.62
+    },
+    {
+     "id": "bank1",
+     "date": "2026-10-26",
+     "narration": "CHQ RTN 004512 LAKSHMI TOOLS FUNDS INSUFFICIENT",
+     "credit": 0.0,
+     "debit": 295000.0,
+     "kind": "cheque_return",
+     "invoice": "KPC/26-27/1030",
+     "buyer": "lakshmi",
+     "match_score": 0.42
+    }
+   ],
+   "debit_notes": [],
+   "qc": {
+    "invoice": "KPC/26-27/1030",
+    "lot": "L-1030-A",
+    "item": "Precision dowel pins",
+    "dispatched_qty": "25000",
+    "boxes": "25",
+    "count_check": "25000 counted by weight",
+    "final_inspection": "OD 6.000-6.004 mm OK",
+    "spec": "OD 6.00 +0.005",
+    "lr_no": "LR 55188",
+    "pod_date": "2026-08-28"
+   },
+   "due": "2026-10-24",
+   "balance": 295000.0,
+   "days_overdue": 44,
+   "days_since_invoice": 104,
+   "status": "overdue",
+   "delivered": "2026-08-28",
+   "msmed_due": "2026-10-12",
+   "msmed_interest": 7859,
+   "msmed_days_late": 56,
+   "msmed_rate_pct": 17.25
+  },
+  {
+   "file": "inv_1035_mehta.txt",
+   "buyer": "mehta",
+   "spans": [
+    {
+     "label": "buyer company",
+     "text": "Kulkarni Precision Components",
+     "score": 0.401
+    },
+    {
+     "label": "invoice number",
+     "text": "KPC/26-27/1035",
+     "score": 0.544
+    },
+    {
+     "label": "invoice date",
+     "text": "Invoice Date",
+     "score": 0.697
+    },
+    {
+     "label": "invoice date",
+     "text": "10-09-2026",
+     "score": 0.859
+    },
+    {
+     "label": "buyer company",
+     "text": "Mehta Traders",
+     "score": 0.784
+    },
+    {
+     "label": "invoice number",
+     "text": "MT/26/455",
+     "score": 0.534
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Taxable Value",
+     "score": 0.379
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 1,20,000.00",
+     "score": 0.717
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 21,600.00",
+     "score": 0.746
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Invoice Total",
+     "score": 0.358
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 1,41,600.00",
+     "score": 0.789
+    },
+    {
+     "label": "payment terms",
+     "text": "Payment Terms",
+     "score": 0.697
+    },
+    {
+     "label": "payment terms",
+     "text": "inv_1035_mehta.txt0",
+     "score": 0.398
+    }
+   ],
+   "rate": 60.0,
+   "type": "invoice",
+   "no": "KPC/26-27/1035",
+   "date": "2026-09-10",
+   "total": 141600.0,
+   "terms_days": 45,
+   "terms_text": "inv_1035_mehta.txt0",
+   "po": "MT/26/455",
+   "pdc": false,
+   "fallbacks": [],
+   "received": 0.0,
+   "written_off": 0.0,
+   "bounced": false,
+   "history": [],
+   "debit_notes": [],
+   "qc": {
+    "invoice": "KPC/26-27/1035",
+    "lot": "L-1035-A",
+    "item": "Hex nipples SS304",
+    "dispatched_qty": "2000",
+    "boxes": "40",
+    "count_check": "2000 counted: 40 boxes x 50 sealed with packing slip",
+    "final_inspection": "Thread gauge GO/NO-GO OK",
+    "spec": "1/2 BSP",
+    "lr_no": "LR 55260",
+    "pod_date": "2026-09-12"
+   },
+   "due": "2026-10-25",
+   "balance": 141600.0,
+   "days_overdue": 43,
+   "days_since_invoice": 88,
+   "status": "overdue",
+   "delivered": "2026-09-12",
+   "msmed_due": "2026-10-27",
+   "msmed_interest": 2752,
+   "msmed_days_late": 41,
+   "msmed_rate_pct": 17.25
+  },
+  {
+   "file": "inv_1038_sharma.txt",
+   "buyer": "sharma",
+   "spans": [
+    {
+     "label": "buyer company",
+     "text": "Kulkarni Precision Components",
+     "score": 0.408
+    },
+    {
+     "label": "invoice number",
+     "text": "KPC/26-27/1038",
+     "score": 0.593
+    },
+    {
+     "label": "invoice date",
+     "text": "Invoice Date",
+     "score": 0.689
+    },
+    {
+     "label": "invoice date",
+     "text": "20-09-2026",
+     "score": 0.845
+    },
+    {
+     "label": "buyer company",
+     "text": "Sharma Engineering Works",
+     "score": 0.765
+    },
+    {
+     "label": "invoice number",
+     "text": "SEW-112",
+     "score": 0.519
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Taxable Value",
+     "score": 0.386
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 1,50,000.00",
+     "score": 0.778
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 27,000.00",
+     "score": 0.769
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 1,77,000.00",
+     "score": 0.812
+    },
+    {
+     "label": "payment terms",
+     "text": "Payment Terms",
+     "score": 0.676
+    },
+    {
+     "label": "payment terms",
+     "text": "inv_1038_sharma.txt0",
+     "score": 0.394
+    }
+   ],
+   "rate": 100.0,
+   "type": "invoice",
+   "no": "KPC/26-27/1038",
+   "date": "2026-09-20",
+   "total": 177000.0,
+   "terms_days": 30,
+   "terms_text": "inv_1038_sharma.txt0",
+   "po": "SEW-112",
+   "pdc": false,
+   "fallbacks": [],
+   "received": 50000.0,
+   "written_off": 0.0,
+   "bounced": false,
+   "history": [
+    {
+     "id": "bank3",
+     "date": "2026-11-25",
+     "narration": "UPI/SHARMAENGG@okaxis/part pmt",
+     "credit": 50000.0,
+     "debit": 0.0,
+     "kind": "partial",
+     "invoice": "KPC/26-27/1038",
+     "buyer": "sharma",
+     "match_score": 0.18
+    }
+   ],
+   "debit_notes": [],
+   "qc": {
+    "invoice": "KPC/26-27/1038",
+    "lot": "L-1038-A",
+    "item": "Hydraulic fittings",
+    "dispatched_qty": "1500",
+    "boxes": "30",
+    "count_check": "1500 counted",
+    "final_inspection": "Pressure test 10 of 10 OK",
+    "spec": "250 bar",
+    "lr_no": "LR 55301",
+    "pod_date": "2026-09-22"
+   },
+   "due": "2026-10-20",
+   "balance": 127000.0,
+   "days_overdue": 48,
+   "days_since_invoice": 78,
+   "status": "overdue",
+   "delivered": "2026-09-22",
+   "msmed_due": "2026-10-22",
+   "msmed_interest": 2773,
+   "msmed_days_late": 46,
+   "msmed_rate_pct": 17.25
+  },
+  {
+   "file": "inv_1040_deshmukh.txt",
+   "buyer": "deshmukh",
+   "spans": [
+    {
+     "label": "buyer company",
+     "text": "Kulkarni Precision Components",
+     "score": 0.528
+    },
+    {
+     "label": "invoice number",
+     "text": "KPC/26-27/1040",
+     "score": 0.563
+    },
+    {
+     "label": "invoice date",
+     "text": "Invoice Date",
+     "score": 0.613
+    },
+    {
+     "label": "invoice date",
+     "text": "01-10-2026",
+     "score": 0.849
+    },
+    {
+     "label": "buyer company",
+     "text": "Deshmukh Electricals",
+     "score": 0.803
+    },
+    {
+     "label": "invoice number",
+     "text": "DE/PO/88",
+     "score": 0.586
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Taxable Value",
+     "score": 0.361
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 90,000.00",
+     "score": 0.712
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 16,200.00",
+     "score": 0.735
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 1,06,200.00",
+     "score": 0.786
+    },
+    {
+     "label": "payment terms",
+     "text": "Payment Terms",
+     "score": 0.698
+    },
+    {
+     "label": "payment terms",
+     "text": "inv_1040_deshmukh.txt0",
+     "score": 0.405
+    }
+   ],
+   "rate": 3.0,
+   "type": "invoice",
+   "no": "KPC/26-27/1040",
+   "date": "2026-10-01",
+   "total": 106200.0,
+   "terms_days": 45,
+   "terms_text": "inv_1040_deshmukh.txt0",
+   "po": "DE/PO/88",
+   "pdc": false,
+   "fallbacks": [],
+   "received": 106200.0,
+   "written_off": 0.0,
+   "bounced": false,
+   "history": [
+    {
+     "id": "bank5",
+     "date": "2026-12-04",
+     "narration": "NEFT N338 DESHMUKH ELECTRI KPC1040 1046",
+     "credit": 163020.0,
+     "debit": 0.0,
+     "kind": "lump_sum",
+     "allocation": {
+      "KPC/26-27/1040": 106200.0,
+      "KPC/26-27/1046": 56820.0
+     },
+     "short": 2180.0,
+     "short_invoice": "KPC/26-27/1046",
+     "buyer": "deshmukh",
+     "match_score": 0.62
+    }
+   ],
+   "debit_notes": [],
+   "qc": {
+    "invoice": "KPC/26-27/1040",
+    "lot": "L-1040-A",
+    "item": "Brass terminal lugs",
+    "dispatched_qty": "30000",
+    "boxes": "30",
+    "count_check": "30000 counted by weight",
+    "final_inspection": "Crimp pull test OK",
+    "spec": "IS 8309",
+    "lr_no": "LR 55377",
+    "pod_date": "2026-10-03"
+   },
+   "due": "2026-11-15",
+   "balance": 0.0,
+   "days_overdue": 22,
+   "days_since_invoice": 67,
+   "status": "paid",
+   "delivered": "2026-10-03",
+   "msmed_due": "2026-11-17",
+   "msmed_interest": 0,
+   "msmed_days_late": 20,
+   "msmed_rate_pct": 17.25
+  },
+  {
+   "file": "inv_1041_patil.txt",
+   "buyer": "patil",
+   "spans": [
+    {
+     "label": "buyer company",
+     "text": "Kulkarni Precision Components",
+     "score": 0.383
+    },
+    {
+     "label": "invoice number",
+     "text": "KPC/26-27/1041",
+     "score": 0.588
+    },
+    {
+     "label": "invoice date",
+     "text": "Invoice Date",
+     "score": 0.673
+    },
+    {
+     "label": "invoice date",
+     "text": "28-09-2026",
+     "score": 0.811
+    },
+    {
+     "label": "buyer company",
+     "text": "Patil Auto Ancillaries",
+     "score": 0.729
+    },
+    {
+     "label": "invoice number",
+     "text": "PAA/PO/7781",
+     "score": 0.529
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Taxable Value",
+     "score": 0.36
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 2,00,000.00",
+     "score": 0.744
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 36,000.00",
+     "score": 0.731
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 2,36,000.00",
+     "score": 0.791
+    },
+    {
+     "label": "payment terms",
+     "text": "Payment Terms",
+     "score": 0.7
+    },
+    {
+     "label": "payment terms",
+     "text": "inv_1041_patil.txt0",
+     "score": 0.4
+    }
+   ],
+   "rate": 50.0,
+   "type": "invoice",
+   "no": "KPC/26-27/1041",
+   "date": "2026-09-28",
+   "total": 236000.0,
+   "terms_days": 45,
+   "terms_text": "inv_1041_patil.txt0",
+   "po": "PAA/PO/7781",
+   "pdc": false,
+   "fallbacks": [],
+   "received": 0.0,
+   "written_off": 0.0,
+   "bounced": false,
+   "history": [],
+   "debit_notes": [
+    {
+     "file": "debitnote_patil.txt",
+     "buyer": "patil",
+     "spans": [
+      {
+       "label": "buyer company",
+       "text": "Patil Auto Ancillaries",
+       "score": 0.352
+      },
+      {
+       "label": "invoice number",
+       "text": "PAA/DN/118",
+       "score": 0.625
+      },
+      {
+       "label": "invoice date",
+       "text": "Date",
+       "score": 0.392
+      },
+      {
+       "label": "invoice date",
+       "text": "10-10-2026",
+       "score": 0.874
+      },
+      {
+       "label": "buyer company",
+       "text": "Kulkarni Precision Components",
+       "score": 0.863
+      },
+      {
+       "label": "invoice number",
+       "text": "KPC/26-27/1041",
+       "score": 0.647
+      },
+      {
+       "label": "invoice total amount",
+       "text": "Debit value",
+       "score": 0.448
+      },
+      {
+       "label": "invoice total amount",
+       "text": "120 nos",
+       "score": 0.451
+      },
+      {
+       "label": "PO value",
+       "text": "Rs.50",
+       "score": 0.367
+      },
+      {
+       "label": "invoice total amount",
+       "text": "Rs. 6,000",
+       "score": 0.391
+      },
+      {
+       "label": "invoice total amount",
+       "text": "Rs. 1,080",
+       "score": 0.411
+      },
+      {
+       "label": "invoice total amount",
+       "text": "Rs. 7,080",
+       "score": 0.382
+      },
+      {
+       "label": "invoice number",
+       "text": "PAA/DN/118",
+       "score": 0.654
+      },
+      {
+       "label": "date",
+       "text": "Date",
+       "score": 0.55
+      },
+      {
+       "label": "date",
+       "text": "10-10-2026",
+       "score": 0.97
+      },
+      {
+       "label": "invoice number",
+       "text": "KPC/26-27/1041",
+       "score": 0.716
+      },
+      {
+       "label": "debit note number",
+       "text": "L-1041-B",
+       "score": 0.587
+      },
+      {
+       "label": "rejected quantity",
+       "text": "120 nos",
+       "score": 0.755
+      },
+      {
+       "label": "measured value",
+       "text": "25.05 mm",
+       "score": 0.532
+      },
+      {
+       "label": "specification",
+       "text": "25.00 +/- 0.02 mm",
+       "score": 0.446
+      },
+      {
+       "label": "debit amount",
+       "text": "Debit value",
+       "score": 0.545
+      },
+      {
+       "label": "rejected quantity",
+       "text": "120 nos",
+       "score": 0.803
+      },
+      {
+       "label": "measured value",
+       "text": "Rs.50",
+       "score": 0.36
+      },
+      {
+       "label": "debit amount",
+       "text": "Rs. 6,000",
+       "score": 0.373
+      },
+      {
+       "label": "debit amount",
+       "text": "Rs. 1,080",
+       "score": 0.369
+      },
+      {
+       "label": "debit amount",
+       "text": "Rs. 7,080",
+       "score": 0.438
+      }
+     ],
+     "type": "debit_note",
+     "no": "L-1041-B",
+     "date": "2026-10-10",
+     "invoice": "KPC/26-27/1041",
+     "lot": "L-1041-B",
+     "rejected_qty": 120,
+     "measured": 25.05,
+     "spec": [
+      25.0,
+      0.02
+     ],
+     "value": 7080.0,
+     "reason": "120 nos rejected at incoming inspection. OD measured 25.05 mm, specification 25.00 +/- 0.02 mm (oversize).",
+     "dn_spans": [
+      {
+       "label": "invoice number",
+       "text": "PAA/DN/118",
+       "score": 0.654
+      },
+      {
+       "label": "date",
+       "text": "Date",
+       "score": 0.55
+      },
+      {
+       "label": "date",
+       "text": "10-10-2026",
+       "score": 0.97
+      },
+      {
+       "label": "invoice number",
+       "text": "KPC/26-27/1041",
+       "score": 0.716
+      },
+      {
+       "label": "debit note number",
+       "text": "L-1041-B",
+       "score": 0.587
+      },
+      {
+       "label": "rejected quantity",
+       "text": "120 nos",
+       "score": 0.755
+      },
+      {
+       "label": "measured value",
+       "text": "25.05 mm",
+       "score": 0.532
+      },
+      {
+       "label": "specification",
+       "text": "25.00 +/- 0.02 mm",
+       "score": 0.446
+      },
+      {
+       "label": "debit amount",
+       "text": "Debit value",
+       "score": 0.545
+      },
+      {
+       "label": "rejected quantity",
+       "text": "120 nos",
+       "score": 0.803
+      },
+      {
+       "label": "measured value",
+       "text": "Rs.50",
+       "score": 0.36
+      },
+      {
+       "label": "debit amount",
+       "text": "Rs. 6,000",
+       "score": 0.373
+      },
+      {
+       "label": "debit amount",
+       "text": "Rs. 1,080",
+       "score": 0.369
+      },
+      {
+       "label": "debit amount",
+       "text": "Rs. 7,080",
+       "score": 0.438
+      }
+     ],
+     "fallbacks": [],
+     "qc_row": {
+      "invoice": "KPC/26-27/1041",
+      "lot": "L-1041-B",
+      "item": "CNC turned bushes EN8",
+      "dispatched_qty": "4000",
+      "boxes": "40",
+      "count_check": "4000 counted",
+      "final_inspection": "OD 24.98-25.01 mm on 50 samples; gauge calibrated 15-09-2026",
+      "spec": "OD 25.00 +/-0.02",
+      "lr_no": "LR 55380",
+      "pod_date": "2026-09-30"
+     },
+     "qc_match": 0.64
+    }
+   ],
+   "qc": {
+    "invoice": "KPC/26-27/1041",
+    "lot": "L-1041-B",
+    "item": "CNC turned bushes EN8",
+    "dispatched_qty": "4000",
+    "boxes": "40",
+    "count_check": "4000 counted",
+    "final_inspection": "OD 24.98-25.01 mm on 50 samples; gauge calibrated 15-09-2026",
+    "spec": "OD 25.00 +/-0.02",
+    "lr_no": "LR 55380",
+    "pod_date": "2026-09-30"
+   },
+   "due": "2026-11-12",
+   "balance": 236000.0,
+   "days_overdue": 25,
+   "days_since_invoice": 70,
+   "status": "overdue",
+   "delivered": "2026-09-30",
+   "msmed_due": "2026-11-14",
+   "msmed_interest": 2562,
+   "msmed_days_late": 23,
+   "msmed_rate_pct": 17.25
+  },
+  {
+   "file": "inv_1046_deshmukh.txt",
+   "buyer": "deshmukh",
+   "spans": [
+    {
+     "label": "buyer company",
+     "text": "Kulkarni Precision Components",
+     "score": 0.566
+    },
+    {
+     "label": "invoice number",
+     "text": "KPC/26-27/1046",
+     "score": 0.559
+    },
+    {
+     "label": "invoice date",
+     "text": "Invoice Date",
+     "score": 0.681
+    },
+    {
+     "label": "invoice date",
+     "text": "08-10-2026",
+     "score": 0.863
+    },
+    {
+     "label": "buyer company",
+     "text": "Deshmukh Electricals",
+     "score": 0.804
+    },
+    {
+     "label": "invoice number",
+     "text": "DE/PO/91",
+     "score": 0.588
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Taxable Value",
+     "score": 0.367
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 50,000.00",
+     "score": 0.711
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 9,000.00",
+     "score": 0.712
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Invoice Total",
+     "score": 0.353
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 59,000.00",
+     "score": 0.784
+    },
+    {
+     "label": "payment terms",
+     "text": "Payment Terms",
+     "score": 0.677
+    },
+    {
+     "label": "payment terms",
+     "text": "inv_1040_deshmukh.txt0",
+     "score": 0.422
+    }
+   ],
+   "rate": 10.0,
+   "type": "invoice",
+   "no": "KPC/26-27/1046",
+   "date": "2026-10-08",
+   "total": 59000.0,
+   "terms_days": 45,
+   "terms_text": "inv_1040_deshmukh.txt0",
+   "po": "DE/PO/91",
+   "pdc": false,
+   "fallbacks": [],
+   "received": 56820.0,
+   "written_off": 0.0,
+   "bounced": false,
+   "history": [
+    {
+     "id": "bank5",
+     "date": "2026-12-04",
+     "narration": "NEFT N338 DESHMUKH ELECTRI KPC1040 1046",
+     "credit": 163020.0,
+     "debit": 0.0,
+     "kind": "lump_sum",
+     "allocation": {
+      "KPC/26-27/1040": 106200.0,
+      "KPC/26-27/1046": 56820.0
+     },
+     "short": 2180.0,
+     "short_invoice": "KPC/26-27/1046",
+     "buyer": "deshmukh",
+     "match_score": 0.62
+    }
+   ],
+   "debit_notes": [],
+   "qc": {
+    "invoice": "KPC/26-27/1046",
+    "lot": "L-1046-A",
+    "item": "Brass cable glands",
+    "dispatched_qty": "5000",
+    "boxes": "25",
+    "count_check": "5000 counted",
+    "final_inspection": "Thread gauge OK",
+    "spec": "M20",
+    "lr_no": "LR 55412",
+    "pod_date": "2026-10-10"
+   },
+   "due": "2026-11-22",
+   "balance": 2180.0,
+   "days_overdue": 15,
+   "days_since_invoice": 60,
+   "status": "overdue",
+   "delivered": "2026-10-10",
+   "msmed_due": "2026-11-24",
+   "msmed_interest": 13,
+   "msmed_days_late": 13,
+   "msmed_rate_pct": 17.25
+  },
+  {
+   "file": "inv_1049_rao.txt",
+   "buyer": "rao",
+   "spans": [
+    {
+     "label": "buyer company",
+     "text": "Kulkarni Precision Components",
+     "score": 0.45
+    },
+    {
+     "label": "invoice number",
+     "text": "KPC/26-27/1049",
+     "score": 0.574
+    },
+    {
+     "label": "invoice date",
+     "text": "Invoice Date",
+     "score": 0.654
+    },
+    {
+     "label": "invoice date",
+     "text": "26-10-2026",
+     "score": 0.831
+    },
+    {
+     "label": "buyer company",
+     "text": "Rao Fabricators",
+     "score": 0.778
+    },
+    {
+     "label": "invoice number",
+     "text": "RF-0912",
+     "score": 0.407
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Taxable Value",
+     "score": 0.42
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 72,000.00",
+     "score": 0.749
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 12,960.00",
+     "score": 0.744
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 84,960.00",
+     "score": 0.805
+    },
+    {
+     "label": "payment terms",
+     "text": "Payment Terms",
+     "score": 0.71
+    },
+    {
+     "label": "payment terms",
+     "text": "inv_1049_rao.txt0",
+     "score": 0.376
+    }
+   ],
+   "rate": 300.0,
+   "type": "invoice",
+   "no": "KPC/26-27/1049",
+   "date": "2026-10-26",
+   "total": 84960.0,
+   "terms_days": 45,
+   "terms_text": "inv_1049_rao.txt0",
+   "po": "RF-0912",
+   "pdc": false,
+   "fallbacks": [],
+   "received": 0.0,
+   "written_off": 0.0,
+   "bounced": false,
+   "history": [],
+   "debit_notes": [],
+   "qc": {
+    "invoice": "KPC/26-27/1049",
+    "lot": "L-1049-A",
+    "item": "Machined flanges MS",
+    "dispatched_qty": "240",
+    "boxes": "12",
+    "count_check": "240 counted",
+    "final_inspection": "Flatness OK",
+    "spec": "IS 6392",
+    "lr_no": "LR 55488",
+    "pod_date": "2026-10-28"
+   },
+   "due": "2026-12-10",
+   "balance": 84960.0,
+   "days_overdue": -3,
+   "days_since_invoice": 42,
+   "status": "open",
+   "delivered": "2026-10-28",
+   "msmed_due": "2026-12-12",
+   "msmed_interest": 0,
+   "msmed_days_late": 0,
+   "msmed_rate_pct": 17.25
+  },
+  {
+   "file": "inv_1052_patil.txt",
+   "buyer": "patil",
+   "spans": [
+    {
+     "label": "buyer company",
+     "text": "Kulkarni Precision Components",
+     "score": 0.385
+    },
+    {
+     "label": "invoice number",
+     "text": "KPC/26-27/1052",
+     "score": 0.597
+    },
+    {
+     "label": "invoice date",
+     "text": "Invoice Date",
+     "score": 0.67
+    },
+    {
+     "label": "invoice date",
+     "text": "30-10-2026",
+     "score": 0.83
+    },
+    {
+     "label": "buyer company",
+     "text": "Patil Auto Ancillaries",
+     "score": 0.737
+    },
+    {
+     "label": "invoice number",
+     "text": "PAA/PO/7840",
+     "score": 0.545
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Taxable Value",
+     "score": 0.362
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 1,00,000.00",
+     "score": 0.737
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 18,000.00",
+     "score": 0.735
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 1,18,000.00",
+     "score": 0.787
+    },
+    {
+     "label": "payment terms",
+     "text": "Payment Terms",
+     "score": 0.699
+    },
+    {
+     "label": "payment terms",
+     "text": "inv_1052_patil.txt0",
+     "score": 0.406
+    }
+   ],
+   "rate": 50.0,
+   "type": "invoice",
+   "no": "KPC/26-27/1052",
+   "date": "2026-10-30",
+   "total": 118000.0,
+   "terms_days": 45,
+   "terms_text": "inv_1052_patil.txt0",
+   "po": "PAA/PO/7840",
+   "pdc": false,
+   "fallbacks": [],
+   "received": 0.0,
+   "written_off": 0.0,
+   "bounced": false,
+   "history": [],
+   "debit_notes": [],
+   "qc": {
+    "invoice": "KPC/26-27/1052",
+    "lot": "L-1052-A",
+    "item": "CNC turned bushes EN8",
+    "dispatched_qty": "2000",
+    "boxes": "20",
+    "count_check": "2000 counted",
+    "final_inspection": "OD 24.99-25.01 mm OK",
+    "spec": "OD 25.00 +/-0.02",
+    "lr_no": "LR 55490",
+    "pod_date": "2026-11-01"
+   },
+   "due": "2026-12-14",
+   "balance": 118000.0,
+   "days_overdue": -7,
+   "days_since_invoice": 38,
+   "status": "open",
+   "delivered": "2026-11-01",
+   "msmed_due": "2026-12-16",
+   "msmed_interest": 0,
+   "msmed_days_late": 0,
+   "msmed_rate_pct": 17.25
+  },
+  {
+   "file": "inv_1055_singh.txt",
+   "buyer": "singh",
+   "spans": [
+    {
+     "label": "buyer company",
+     "text": "Kulkarni Precision Components",
+     "score": 0.473
+    },
+    {
+     "label": "invoice number",
+     "text": "KPC/26-27/1055",
+     "score": 0.609
+    },
+    {
+     "label": "invoice date",
+     "text": "Invoice Date",
+     "score": 0.683
+    },
+    {
+     "label": "invoice date",
+     "text": "02-11-2026",
+     "score": 0.856
+    },
+    {
+     "label": "buyer company",
+     "text": "Singh Agro Equipments",
+     "score": 0.693
+    },
+    {
+     "label": "invoice number",
+     "text": "SAE/PO/019",
+     "score": 0.592
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Taxable Value",
+     "score": 0.379
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 1,40,000.00",
+     "score": 0.711
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 25,200.00",
+     "score": 0.693
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Invoice Total",
+     "score": 0.356
+    },
+    {
+     "label": "invoice total amount",
+     "text": "Rs. 1,65,200.00",
+     "score": 0.773
+    },
+    {
+     "label": "payment terms",
+     "text": "Payment Terms",
+     "score": 0.686
+    },
+    {
+     "label": "payment terms",
+     "text": "inv_1055_singh.txt0",
+     "score": 0.414
+    }
+   ],
+   "rate": 200.0,
+   "type": "invoice",
+   "no": "KPC/26-27/1055",
+   "date": "2026-11-02",
+   "total": 165200.0,
+   "terms_days": 30,
+   "terms_text": "inv_1055_singh.txt0",
+   "po": "SAE/PO/019",
+   "pdc": false,
+   "fallbacks": [],
+   "received": 0.0,
+   "written_off": 0.0,
+   "bounced": false,
+   "history": [],
+   "debit_notes": [],
+   "qc": {
+    "invoice": "KPC/26-27/1055",
+    "lot": "L-1055-A",
+    "item": "Gear blanks 20MnCr5",
+    "dispatched_qty": "700",
+    "boxes": "14",
+    "count_check": "700 counted",
+    "final_inspection": "Hardness 58-60 HRC OK",
+    "spec": "58-62 HRC",
+    "lr_no": "LR 55501",
+    "pod_date": "2026-11-05"
+   },
+   "due": "2026-12-02",
+   "balance": 165200.0,
+   "days_overdue": 5,
+   "days_since_invoice": 35,
+   "status": "overdue",
+   "delivered": "2026-11-05",
+   "msmed_due": "2026-12-05",
+   "msmed_interest": 155,
+   "msmed_days_late": 2,
+   "msmed_rate_pct": 17.25
+  }
+ ],
+ "bank": [
+  {
+   "id": "bank0",
+   "date": "2026-10-24",
+   "narration": "CHQ DEP 004512 LAKSHMI TOOLS",
+   "credit": 295000.0,
+   "debit": 0.0,
+   "kind": "cheque_deposit",
+   "invoice": "KPC/26-27/1030",
+   "buyer": "lakshmi",
+   "match_score": 0.62
+  },
+  {
+   "id": "bank1",
+   "date": "2026-10-26",
+   "narration": "CHQ RTN 004512 LAKSHMI TOOLS FUNDS INSUFFICIENT",
+   "credit": 0.0,
+   "debit": 295000.0,
+   "kind": "cheque_return",
+   "invoice": "KPC/26-27/1030",
+   "buyer": "lakshmi",
+   "match_score": 0.42
+  },
+  {
+   "id": "bank2",
+   "date": "2026-10-26",
+   "narration": "CHQ RTN CHARGES",
+   "credit": 0.0,
+   "debit": 590.0,
+   "kind": "bank_charge",
+   "match_score": 0.08
+  },
+  {
+   "id": "bank3",
+   "date": "2026-11-25",
+   "narration": "UPI/SHARMAENGG@okaxis/part pmt",
+   "credit": 50000.0,
+   "debit": 0.0,
+   "kind": "partial",
+   "invoice": "KPC/26-27/1038",
+   "buyer": "sharma",
+   "match_score": 0.18
+  },
+  {
+   "id": "bank4",
+   "date": "2026-11-28",
+   "narration": "NEFT SALARY ADV REV",
+   "credit": 0.0,
+   "debit": 12000.0,
+   "kind": "unrelated",
+   "match_score": 0.07
+  },
+  {
+   "id": "bank5",
+   "date": "2026-12-04",
+   "narration": "NEFT N338 DESHMUKH ELECTRI KPC1040 1046",
+   "credit": 163020.0,
+   "debit": 0.0,
+   "kind": "lump_sum",
+   "allocation": {
+    "KPC/26-27/1040": 106200.0,
+    "KPC/26-27/1046": 56820.0
+   },
+   "short": 2180.0,
+   "short_invoice": "KPC/26-27/1046",
+   "buyer": "deshmukh",
+   "match_score": 0.62
+  },
+  {
+   "id": "bank6",
+   "date": "2026-12-05",
+   "narration": "IMPS RAO FAB ADV FOR RF-0915",
+   "credit": 25000.0,
+   "debit": 0.0,
+   "kind": "advance",
+   "ref": "RF-0915",
+   "buyer": "rao",
+   "match_score": 0.24
+  }
+ ],
+ "buyers": [
+  {
+   "id": "patil",
+   "phone": "+91 90000 00001",
+   "facts": {
+    "buyer": {
+     "name": "Patil Auto Ancillaries",
+     "city": "Pune",
+     "language": "Marathi",
+     "contact": "Sandeep Patil",
+     "since": 2014,
+     "credit_limit": 600000,
+     "terms_days": 45,
+     "channel": "whatsapp"
+    },
+    "msme_note": null,
+    "invoices": [
+     {
+      "no": "KPC/26-27/1041",
+      "date": "2026-09-28",
+      "due": "2026-11-12",
+      "total": 236000.0,
+      "received": 0.0,
+      "balance": 236000.0,
+      "status": "overdue",
+      "days_overdue": 25,
+      "days_since_invoice": 70,
+      "cheque_bounced": false,
+      "po": "PAA/PO/7781",
+      "delivered": "2026-09-30",
+      "msmed_due": "2026-11-14",
+      "msmed_days_late": 23,
+      "msmed_interest_indicative": 2562,
+      "written_off": 0.0
+     },
+     {
+      "no": "KPC/26-27/1052",
+      "date": "2026-10-30",
+      "due": "2026-12-14",
+      "total": 118000.0,
+      "received": 0.0,
+      "balance": 118000.0,
+      "status": "open",
+      "days_overdue": -7,
+      "days_since_invoice": 38,
+      "cheque_bounced": false,
+      "po": "PAA/PO/7840",
+      "delivered": "2026-11-01",
+      "msmed_due": "2026-12-16",
+      "msmed_days_late": 0,
+      "msmed_interest_indicative": 0,
+      "written_off": 0.0
+     }
+    ],
+    "short_payments": [],
+    "promises": [
+     {
+      "on": "2026-11-20",
+      "date": "2026-12-07",
+      "state": "due_today",
+      "said": "नमस्कार अनिलजी. या महिन्यात थोडी अडचण आहे. सोमवार ७ डिसेंबरला RTGS करतो, नक्की.",
+      "english": "Hello Anilji, having some trouble this month. Will definitely do RTGS on Monday, December 7th."
+     }
+    ],
+    "disputes": [
+     {
+      "source": "debit_note",
+      "on": "2026-10-10",
+      "invoice": "KPC/26-27/1041",
+      "debit_note": "L-1041-B",
+      "said": "120 nos rejected at incoming inspection. OD measured 25.05 mm, specification 25.00 +/- 0.02 mm (oversize).",
+      "rejected_qty": 120,
+      "debit_value": 7080.0,
+      "buyer_measured": 25.05,
+      "spec": [
+       25.0,
+       0.02
+      ],
+      "days_after_delivery": 10,
+      "objection_within_15_days": true,
+      "our_final_inspection": {
+       "lot": "L-1041-B",
+       "final_inspection": "OD 24.98-25.01 mm on 50 samples; gauge calibrated 15-09-2026",
+       "spec": "OD 25.00 +/-0.02",
+       "dispatched_qty": "4000"
+      },
+      "lot_matches": true,
+      "our_readings_within_spec": true,
+      "buyer_reading_within_spec": false,
+      "undisputed_balance": 228920.0
+     }
+    ],
+    "new_purchase_orders": [],
+    "exposure_if_dispatched": 354000.0,
+    "over_credit_limit": false,
+    "advances_received": [],
+    "accounts_emails": [],
+    "our_unanswered_messages": 0,
+    "last_contact": {
+     "ours": "2026-11-20",
+     "theirs": "2026-11-20"
+    },
+    "recent_chat": [
+     {
+      "date": "2026-11-20",
+      "from": "us",
+      "text": "Namaskar Sandeepji, 1041 invoice cha payment pending aahe. Krupaya status sanga."
+     },
+     {
+      "date": "2026-11-20",
+      "from": "buyer",
+      "text": "नमस्कार अनिलजी. या महिन्यात थोडी अडचण आहे. सोमवार ७ डिसेंबरला RTGS करतो, नक्की."
+     },
+     {
+      "date": "2026-11-20",
+      "from": "us",
+      "text": "Thank you ji 🙏"
+     }
+    ]
+   },
+   "plan": {
+    "summary": "Today is the promise date for invoice 1041 (Rs. 2,36,000) and there is an open quality dispute on 120 rejected pieces (Rs. 7,080) from the same invoice.",
+    "risk": "medium",
+    "actions": [
+     {
+      "action": "resolve_dispute",
+      "invoices": [
+       "KPC/26-27/1041"
+      ],
+      "why": "Sandeepji promised payment for today (7th Dec), but we also need to address the debit note L-1041-B for 120 pieces regarding OD measurement. Since our final inspection records show 49.98-25.01 mm on 50 samples with a calibrated gauge, we can share this and request release of the undisputed balance of Rs. 2,28,920.",
+      "send": true,
+      "channel": "whatsapp",
+      "message": "नमस्कार संदीपजी. आज ७ डिसेंबर रोजी तुमच्या प्रॉमिसनुसार पेमेंटची आठवण करायची होती. तसेच इन्व्हॉइस १०४१ मधील रिजेक्टेडबाबत आमची फायनल इन्स्पेक्शन रिपोर्ट तपासली असता, गेज कॅलिब्रेट केलेल्या लॉटमध्ये ओडी २४.९८-२५.०१ मिमी बरोबर होते. आपण विना-तक्रार रक्कम २,३६,००० रुपये रिलीज करू शकता काजी?",
+      "english": "Hello Sandeepji. Today, 7th December, I wanted to remind you about the payment as per your promise. Also, regarding the rejection in invoice 1041, checking our final inspection report, the OD was correct at 24.98-25.01 mm in the gauge-calibrated lot. Can you release the amount of 2,36,000 rupees without any complaint?",
+      "next_check": "2026-12-10",
+      "owner_note": "Check bank today for the promised RTGS; if only undisputed amount comes, discuss the 7,080 debit note over a quick call.",
+      "first_draft": "नमस्कार संदीपजी. आज ७ डिसेंबर रोजी तुमच्या प्रॉमिसनुसार पेमेंटची आठवण करायची होती. तसेच इन्व्हॉइस १०४१ मधील १२६ पीस रिजेक्टेडबाबत आमची फायनल इन्स्पेक्शन रिपोर्ट तपासली असता, गेज कॅलिब्रेट केलेल्या लॉटमध्ये ओडी २४.९८-२५.०१ मिमी बरोबर होते. आपण विना-तक्रार रक्कम २,२८,९२० रुपये रिलीज करू शकता काजी?",
+      "guard": {
+       "first_pass": [
+        "number 126 is not in the books"
+       ],
+       "second_pass": []
+      }
+     },
+     {
+      "action": "wait_for_promise",
+      "invoices": [
+       "KPC/26-27/1041"
+      ],
+      "why": "Sandeep Patil gave a specific promise for today (7th December 2026). As part of our merged communication for today, we are awaiting his bank remittance.",
+      "send": false,
+      "channel": "whatsapp",
+      "message": "",
+      "english": "",
+      "next_check": "2026-12-08",
+      "owner_note": "Merged into the dispute resolution message sent today."
+     }
+    ],
+    "allowed": [
+     "pre_due_reminder",
+     "wait_for_promise",
+     "resolve_dispute"
+    ]
+   },
+   "chat": [
+    {
+     "date": "2026-11-20",
+     "time": "11:02",
+     "from": "Anil Kulkarni",
+     "text": "Namaskar Sandeepji, 1041 invoice cha payment pending aahe. Krupaya status sanga.",
+     "ours": true
+    },
+    {
+     "date": "2026-11-20",
+     "time": "18:40",
+     "from": "Sandeep Patil",
+     "text": "नमस्कार अनिलजी. या महिन्यात थोडी अडचण आहे. सोमवार ७ डिसेंबरला RTGS करतो, नक्की.",
+     "ours": false,
+     "intent": "promise",
+     "intent_score": 0.919,
+     "spans": [
+      {
+       "label": "payment method",
+       "text": "RTGS",
+       "score": 0.929
+      }
+     ],
+     "commitment": {
+      "id": "patil:1",
+      "kind": "promise",
+      "promised_date": "2026-12-07",
+      "amount": null,
+      "invoice_refs": [],
+      "quantity_short": null,
+      "english": "Hello Anilji, having some trouble this month. Will definitely do RTGS on Monday, December 7th."
+     }
+    },
+    {
+     "date": "2026-11-20",
+     "time": "18:41",
+     "from": "Anil Kulkarni",
+     "text": "Thank you ji 🙏",
+     "ours": true
+    }
+   ]
+  },
+  {
+   "id": "sharma",
+   "phone": "+91 90000 00002",
+   "facts": {
+    "buyer": {
+     "name": "Sharma Engineering Works",
+     "city": "Faridabad",
+     "language": "Hinglish",
+     "contact": "Rakesh Sharma",
+     "since": 2019,
+     "credit_limit": 400000,
+     "terms_days": 30,
+     "channel": "whatsapp"
+    },
+    "msme_note": null,
+    "invoices": [
+     {
+      "no": "KPC/26-27/1038",
+      "date": "2026-09-20",
+      "due": "2026-10-20",
+      "total": 177000.0,
+      "received": 50000.0,
+      "balance": 127000.0,
+      "status": "overdue",
+      "days_overdue": 48,
+      "days_since_invoice": 78,
+      "cheque_bounced": false,
+      "po": "SEW-112",
+      "delivered": "2026-09-22",
+      "msmed_due": "2026-10-22",
+      "msmed_days_late": 46,
+      "msmed_interest_indicative": 2773,
+      "written_off": 0.0
+     }
+    ],
+    "short_payments": [],
+    "promises": [
+     {
+      "on": "2026-11-02",
+      "date": "2026-11-20",
+      "state": "broken",
+      "said": "Bhai 20 Nov tak pakka payment kar denge, chinta mat karo.",
+      "english": "Brother, will definitely make the payment by 20 Nov, don't worry."
+     },
+     {
+      "on": "2026-11-25",
+      "date": "2026-11-25",
+      "state": "broken",
+      "said": "50k bhej diye hai UPI se, baaki thoda tight hai.",
+      "english": "Sent 50k via UPI, the rest is a bit tight."
+     },
+     {
+      "on": "2026-11-28",
+      "date": "2026-12-15",
+      "state": "future",
+      "said": "15 tarikh tak kar denge bhai, pakka.",
+      "english": "Will do it by the 15th for sure, brother."
+     }
+    ],
+    "disputes": [],
+    "new_purchase_orders": [],
+    "exposure_if_dispatched": 127000.0,
+    "over_credit_limit": false,
+    "advances_received": [],
+    "accounts_emails": [],
+    "our_unanswered_messages": 0,
+    "last_contact": {
+     "ours": "2026-11-28",
+     "theirs": "2026-11-28"
+    },
+    "recent_chat": [
+     {
+      "date": "2026-11-02",
+      "from": "us",
+      "text": "Rakeshji namaste, invoice 1038 ka payment 20 Oct ko due tha."
+     },
+     {
+      "date": "2026-11-02",
+      "from": "buyer",
+      "text": "Bhai 20 Nov tak pakka payment kar denge, chinta mat karo."
+     },
+     {
+      "date": "2026-11-25",
+      "from": "buyer",
+      "text": "50k bhej diye hai UPI se, baaki thoda tight hai."
+     },
+     {
+      "date": "2026-11-28",
+      "from": "us",
+      "text": "Rakeshji, baaki 1,27,000 kab tak?"
+     },
+     {
+      "date": "2026-11-28",
+      "from": "buyer",
+      "text": "15 tarikh tak kar denge bhai, pakka."
+     }
+    ]
+   },
+   "plan": {
+    "summary": "Sharma Engineering Works has an active promise for Dec 15; waiting as per their commitment after a partial payment of 50k.",
+    "risk": "medium",
+    "actions": [
+     {
+      "action": "wait_for_promise",
+      "invoices": [
+       "KPC/26-27/1038"
+      ],
+      "why": "Rakeshji promised on Nov 28 that the remaining balance of 1,27,000 will be cleared by December 15. Since the promise date is still ahead, we will wait and check the bank after that date.",
+      "send": false,
+      "channel": "whatsapp",
+      "message": "",
+      "english": "",
+      "next_check": "2026-12-16",
+      "owner_note": "Buyer sent 50k on Nov 25 and promised the rest by Dec 15. Wait until then before following up."
+     }
+    ],
+    "allowed": [
+     "wait_for_promise",
+     "confirm_balance_and_promise"
+    ]
+   },
+   "chat": [
+    {
+     "date": "2026-11-02",
+     "time": "10:15",
+     "from": "Anil Kulkarni",
+     "text": "Rakeshji namaste, invoice 1038 ka payment 20 Oct ko due tha.",
+     "ours": true
+    },
+    {
+     "date": "2026-11-02",
+     "time": "12:30",
+     "from": "Rakesh Sharma",
+     "text": "Bhai 20 Nov tak pakka payment kar denge, chinta mat karo.",
+     "ours": false,
+     "intent": "promise",
+     "intent_score": 0.9,
+     "spans": [
+      {
+       "label": "date",
+       "text": "20 Nov",
+       "score": 0.968
+      },
+      {
+       "label": "payment method",
+       "text": "pakka payment",
+       "score": 0.356
+      }
+     ],
+     "commitment": {
+      "id": "sharma:1",
+      "kind": "promise",
+      "promised_date": "2026-11-20",
+      "amount": null,
+      "invoice_refs": [],
+      "quantity_short": null,
+      "english": "Brother, will definitely make the payment by 20 Nov, don't worry."
+     }
+    },
+    {
+     "date": "2026-11-25",
+     "time": "16:05",
+     "from": "Rakesh Sharma",
+     "text": "50k bhej diye hai UPI se, baaki thoda tight hai.",
+     "ours": false,
+     "intent": "partial",
+     "intent_score": 0.811,
+     "spans": [
+      {
+       "label": "money amount",
+       "text": "50k",
+       "score": 0.702
+      },
+      {
+       "label": "payment method",
+       "text": "UPI",
+       "score": 0.921
+      }
+     ],
+     "commitment": {
+      "id": "sharma:2",
+      "kind": "partial",
+      "promised_date": "2026-11-25",
+      "amount": 50000,
+      "invoice_refs": [],
+      "quantity_short": null,
+      "english": "Sent 50k via UPI, the rest is a bit tight."
+     }
+    },
+    {
+     "date": "2026-11-28",
+     "time": "11:20",
+     "from": "Anil Kulkarni",
+     "text": "Rakeshji, baaki 1,27,000 kab tak?",
+     "ours": true
+    },
+    {
+     "date": "2026-11-28",
+     "time": "19:45",
+     "from": "Rakesh Sharma",
+     "text": "15 tarikh tak kar denge bhai, pakka.",
+     "ours": false,
+     "intent": "promise",
+     "intent_score": 0.367,
+     "spans": [
+      {
+       "label": "date",
+       "text": "15 tarikh",
+       "score": 0.825
+      }
+     ],
+     "commitment": {
+      "id": "sharma:4",
+      "kind": "promise",
+      "promised_date": "2026-12-15",
+      "amount": null,
+      "invoice_refs": [],
+      "quantity_short": null,
+      "english": "Will do it by the 15th for sure, brother."
+     }
+    }
+   ]
+  },
+  {
+   "id": "lakshmi",
+   "phone": "+91 90000 00003",
+   "facts": {
+    "buyer": {
+     "name": "Lakshmi Tools",
+     "city": "Coimbatore",
+     "language": "Tamil",
+     "contact": "Murugan S",
+     "since": 2021,
+     "credit_limit": 300000,
+     "terms_days": 60,
+     "channel": "whatsapp"
+    },
+    "msme_note": null,
+    "invoices": [
+     {
+      "no": "KPC/26-27/1030",
+      "date": "2026-08-25",
+      "due": "2026-10-24",
+      "total": 295000.0,
+      "received": 0.0,
+      "balance": 295000.0,
+      "status": "overdue",
+      "days_overdue": 44,
+      "days_since_invoice": 104,
+      "cheque_bounced": true,
+      "po": "LT/PO/221",
+      "delivered": "2026-08-28",
+      "msmed_due": "2026-10-12",
+      "msmed_days_late": 56,
+      "msmed_interest_indicative": 7859,
+      "written_off": 0.0
+     }
+    ],
+    "short_payments": [],
+    "promises": [
+     {
+      "on": "2026-10-27",
+      "date": "2026-11-07",
+      "state": "broken",
+      "said": "மன்னிக்கவும் சார். அடுத்த வாரம் NEFT பண்ணிடுறேன்.",
+      "english": "Sorry sir. Will do NEFT next week."
+     }
+    ],
+    "disputes": [],
+    "new_purchase_orders": [],
+    "exposure_if_dispatched": 295000.0,
+    "over_credit_limit": false,
+    "advances_received": [],
+    "accounts_emails": [],
+    "our_unanswered_messages": 2,
+    "last_contact": {
+     "ours": "2026-11-24",
+     "theirs": "2026-10-27"
+    },
+    "recent_chat": [
+     {
+      "date": "2026-10-27",
+      "from": "us",
+      "text": "Murugan sir, cheque 004512 returned from bank. Please arrange payment."
+     },
+     {
+      "date": "2026-10-27",
+      "from": "buyer",
+      "text": "மன்னிக்கவும் சார். அடுத்த வாரம் NEFT பண்ணிடுறேன்."
+     },
+     {
+      "date": "2026-11-10",
+      "from": "us",
+      "text": "Sir, payment status please?"
+     },
+     {
+      "date": "2026-11-24",
+      "from": "us",
+      "text": "Murugan sir, please call me when free."
+     }
+    ]
+   },
+   "plan": {
+    "summary": "Murugan ji from Lakshmi Tools has gone silent after a bounced cheque and broken promise for invoice KPC/26-27/1030 of ₹2,95,000, now 44 days overdue. Anil Kulkarni needs to make a personal call.",
+    "risk": "high",
+    "actions": [
+     {
+      "action": "owner_call",
+      "invoices": [
+       "KPC/26-27/1030"
+      ],
+      "why": "The cheque of ₹2,95,000 bounced, Murugan ji broke his promise to pay by November 7, and has not responded to our messages since. Since we have known them since 2021, an owner-to-owner call is the best way to understand their situation respectfully.",
+      "send": false,
+      "channel": "call",
+      "message": "வணக்கம் Murugan சார், Anil Kulkarni பேசுறேன். 1030 நம்பர் இன்வாய்ஸ் பேமெண்ட் விஷயமா பேசணும். செக் ரிட்டர்ன் ஆயிடுச்சு, உடனே கொஞ்சம் பார்த்து பண்ணுங்க சார்.",
+      "english": "Namaste Murugan sir, this is Anil Kulkarni speaking. I wanted to speak regarding the invoice 1030 payment. The cheque returned, please arrange the payment soon sir.",
+      "next_check": "2026-12-10",
+      "owner_note": "High risk due to bounced cheque and broken promise; call Murugan personally to check cash flow and agree on a firm NEFT date.",
+      "guard": {
+       "first_pass": [],
+       "second_pass": []
+      }
+     }
+    ],
+    "allowed": [
+     "owner_call",
+     "gentle_nudge"
+    ]
+   },
+   "chat": [
+    {
+     "date": "2026-10-27",
+     "time": "10:05",
+     "from": "Anil Kulkarni",
+     "text": "Murugan sir, cheque 004512 returned from bank. Please arrange payment.",
+     "ours": true
+    },
+    {
+     "date": "2026-10-27",
+     "time": "13:10",
+     "from": "Murugan S",
+     "text": "மன்னிக்கவும் சார். அடுத்த வாரம் NEFT பண்ணிடுறேன்.",
+     "ours": false,
+     "intent": "delay",
+     "intent_score": 0.414,
+     "spans": [
+      {
+       "label": "payment method",
+       "text": "NEFT",
+       "score": 0.939
+      }
+     ],
+     "commitment": {
+      "id": "lakshmi:1",
+      "kind": "delay",
+      "promised_date": "2026-11-07",
+      "amount": null,
+      "invoice_refs": [],
+      "quantity_short": null,
+      "english": "Sorry sir. Will do NEFT next week."
+     }
+    },
+    {
+     "date": "2026-11-10",
+     "time": "11:00",
+     "from": "Anil Kulkarni",
+     "text": "Sir, payment status please?",
+     "ours": true
+    },
+    {
+     "date": "2026-11-24",
+     "time": "17:30",
+     "from": "Anil Kulkarni",
+     "text": "Murugan sir, please call me when free.",
+     "ours": true
+    }
+   ]
+  },
+  {
+   "id": "rao",
+   "phone": "+91 90000 00004",
+   "facts": {
+    "buyer": {
+     "name": "Rao Fabricators",
+     "city": "Hubballi",
+     "language": "Kannada",
+     "contact": "Venkatesh Rao",
+     "since": 2017,
+     "credit_limit": 350000,
+     "terms_days": 45,
+     "channel": "whatsapp"
+    },
+    "msme_note": null,
+    "invoices": [
+     {
+      "no": "KPC/26-27/1049",
+      "date": "2026-10-26",
+      "due": "2026-12-10",
+      "total": 84960.0,
+      "received": 0.0,
+      "balance": 84960.0,
+      "status": "open",
+      "days_overdue": -3,
+      "days_since_invoice": 42,
+      "cheque_bounced": false,
+      "po": "RF-0912",
+      "delivered": "2026-10-28",
+      "msmed_due": "2026-12-12",
+      "msmed_days_late": 0,
+      "msmed_interest_indicative": 0,
+      "written_off": 0.0
+     }
+    ],
+    "short_payments": [],
+    "promises": [],
+    "disputes": [],
+    "new_purchase_orders": [],
+    "exposure_if_dispatched": 84960.0,
+    "over_credit_limit": false,
+    "advances_received": [
+     {
+      "date": "2026-12-05",
+      "amount": 25000.0,
+      "for": "RF-0915"
+     }
+    ],
+    "accounts_emails": [],
+    "our_unanswered_messages": 0,
+    "last_contact": {
+     "ours": "2026-12-05",
+     "theirs": "2026-12-05"
+    },
+    "recent_chat": [
+     {
+      "date": "2026-12-05",
+      "from": "buyer",
+      "text": "ನಮಸ್ಕಾರ ಸರ್, RF-0915 ಗೆ 25,000 ಅಡ್ವಾನ್ಸ್ ಕಳುಹಿಸಿದ್ದೇನೆ."
+     },
+     {
+      "date": "2026-12-05",
+      "from": "us",
+      "text": "Dhanyavaada Venkateshji 🙏"
+     }
+    ]
+   },
+   "plan": {
+    "summary": "Acknowledged advance received from Venkatesh Rao for RF-0915 and noted upcoming due date for invoice KPC/26-27/1049.",
+    "risk": "low",
+    "actions": [
+     {
+      "action": "acknowledge_advance",
+      "invoices": [
+       "KPC/26-27/1049"
+      ],
+      "why": "Venkateshji sent an advance of ₹25,000 on 2026-12-05 for RF-0915, which we acknowledged, and their current invoice KPC/26-27/1049 (₹84,960) is due soon on 2026-12-10.",
+      "send": true,
+      "channel": "whatsapp",
+      "message": "ನಮಸ್ಕಾರ ವೆಂಕಟೇಶ್ ಜಿ 🙏 RF-0915 ಗಾಗಿ ತಾವು ಕಳುಹಿಸಿದ ₹25,000 ಅಡ್ವಾನ್ಸ್ ತಲುಪಿದೆ, ಧನ್ಯವಾದಗಳು. ಹಾಗೆಯೇ ನಮ್ಮ ಇನ್ವಾಯ್ಸ್ KPC/26-27/1049 (₹84,960) ರ ಮೊತ್ತವು ಮುಂಬರುವ ಡಿಸೆಂಬರ್ 10 ರಂದು ಪಾವತಿಸಲು ಬರುತ್ತದೆ.",
+      "english": "Namaskara Venkatesh ji 🙏 The ₹25,000 advance sent by you for RF-0915 has been received, thank you. Also, our invoice KPC/26-27/1049 (₹84,960) is due for payment coming December 10.",
+      "next_check": "2026-12-10",
+      "owner_note": "Good relationship since 2017, advance received promptly for next PO. Invoice due on 10th December.",
+      "guard": {
+       "first_pass": [],
+       "second_pass": []
+      }
+     }
+    ],
+    "pre_due_reminder": {
+     "action": "pre_due_reminder",
+     "invoices": [
+      "KPC/26-27/1049"
+     ],
+     "why": "Merged with the acknowledgment message to maintain a warm communication channel as invoice KPC/26-27/1049 falls due within 7 days on 2026-12-10.",
+     "send": false,
+     "channel": "whatsapp",
+     "message": "",
+     "english": "",
+     "next_check": "2026-12-10",
+     "owner_note": "Reminder merged into the primary WhatsApp message."
+    },
+    "allowed": [
+     "acknowledge_advance",
+     "pre_due_reminder"
+    ]
+   },
+   "chat": [
+    {
+     "date": "2026-12-05",
+     "time": "09:40",
+     "from": "Venkatesh Rao",
+     "text": "ನಮಸ್ಕಾರ ಸರ್, RF-0915 ಗೆ 25,000 ಅಡ್ವಾನ್ಸ್ ಕಳುಹಿಸಿದ್ದೇನೆ.",
+     "ours": false,
+     "intent": "partial",
+     "intent_score": 0.455,
+     "spans": [
+      {
+       "label": "invoice number",
+       "text": "RF-0915",
+       "score": 0.867
+      },
+      {
+       "label": "money amount",
+       "text": "25,000",
+       "score": 0.758
+      }
+     ],
+     "commitment": {
+      "id": "rao:0",
+      "kind": "advance",
+      "promised_date": "2026-12-05",
+      "amount": 25000,
+      "invoice_refs": [
+       "0915"
+      ],
+      "quantity_short": null,
+      "english": "Hello sir, I have sent an advance of 25,000 for RF-0915."
+     }
+    },
+    {
+     "date": "2026-12-05",
+     "time": "09:52",
+     "from": "Anil Kulkarni",
+     "text": "Dhanyavaada Venkateshji 🙏",
+     "ours": true
+    }
+   ]
+  },
+  {
+   "id": "mehta",
+   "phone": "+91 90000 00005",
+   "facts": {
+    "buyer": {
+     "name": "Mehta Traders",
+     "city": "Ahmedabad",
+     "language": "Gujarati",
+     "contact": "Jignesh Mehta",
+     "since": 2020,
+     "credit_limit": 250000,
+     "terms_days": 45,
+     "channel": "whatsapp"
+    },
+    "msme_note": null,
+    "invoices": [
+     {
+      "no": "KPC/26-27/1035",
+      "date": "2026-09-10",
+      "due": "2026-10-25",
+      "total": 141600.0,
+      "received": 0.0,
+      "balance": 141600.0,
+      "status": "overdue",
+      "days_overdue": 43,
+      "days_since_invoice": 88,
+      "cheque_bounced": false,
+      "po": "MT/26/455",
+      "delivered": "2026-09-12",
+      "msmed_due": "2026-10-27",
+      "msmed_days_late": 41,
+      "msmed_interest_indicative": 2752,
+      "written_off": 0.0
+     }
+    ],
+    "short_payments": [],
+    "promises": [],
+    "disputes": [
+     {
+      "on": "2026-10-29",
+      "said": "અનિલભાઈ, 1035 માં 200 નંગ ઓછા આવ્યા છે, GRN માં શોર્ટ છે. પહેલા ક્રેડિટ નોટ મોકલો.",
+      "english": "Anilbhai, 200 pieces are short in 1035, it's short in GRN. Send credit note first.",
+      "quantity_short": 200,
+      "invoice": "KPC/26-27/1035",
+      "days_after_delivery": 47,
+      "objection_within_15_days": false,
+      "disputed_value_incl_gst": 14160.0,
+      "undisputed_balance": 127440.0,
+      "our_dispatch_record": {
+       "lot": "L-1035-A",
+       "dispatched_qty": "2000",
+       "boxes": "40",
+       "count_check": "2000 counted: 40 boxes x 50 sealed with packing slip",
+       "lr_no": "LR 55260",
+       "pod_date": "2026-09-12"
+      },
+      "source": "whatsapp"
+     }
+    ],
+    "new_purchase_orders": [],
+    "exposure_if_dispatched": 141600.0,
+    "over_credit_limit": false,
+    "advances_received": [],
+    "accounts_emails": [],
+    "our_unanswered_messages": 0,
+    "last_contact": {
+     "ours": "2026-10-28",
+     "theirs": "2026-10-29"
+    },
+    "recent_chat": [
+     {
+      "date": "2026-10-28",
+      "from": "us",
+      "text": "Jigneshbhai, 1035 nu payment due thai gayu che."
+     },
+     {
+      "date": "2026-10-29",
+      "from": "buyer",
+      "text": "અનિલભાઈ, 1035 માં 200 નંગ ઓછા આવ્યા છે, GRN માં શોર્ટ છે. પહેલા ક્રેડિટ નોટ મોકલો."
+     }
+    ]
+   },
+   "plan": {
+    "summary": "Addressing Jigneshbhai regarding the quantity dispute on invoice 1035 by sharing dispatch records and requesting release of the undisputed balance.",
+    "risk": "medium",
+    "actions": [
+     {
+      "action": "resolve_dispute",
+      "invoices": [
+       "KPC/26-27/1035"
+      ],
+      "why": "Jigneshbhai raised a shortage of 200 pieces on invoice 1035 on 2026-10-29. Our dispatch record for lot L-1035-A shows 2,000 pieces packed across 40 sealed boxes with a proper count check. We need to share our dispatch details and request payment for the undisputed balance of 1,27,440 ji.",
+      "send": true,
+      "channel": "whatsapp",
+      "message": "જિગ્નેશભાઈ નમસ્કારજી. ઇન્વૉઇસ ૧૦૩૫ બાબતે, અમારે ત્યાંથી ૪૦ બોક્સમાં ૨૦૦૦ નંગ પૂરા પેક થઈને ડિસ્પેચ થયા હતા (LR 55260). છતાં શોર્ટ પ્રોબ્લેમ આવ્યો છે તો અમે તપાસ કરાવીએ છીએ. ત્યાં સુધી અનડિસ્પ્યુટેડ બેલેન્સ ૧,૨૭,૪૪૦ રૂા. રિલીઝ કરવા કૃપા કરશોજી.",
+      "english": "Namaste Jigneshbhai ji. Regarding invoice 1035, 2000 pieces were fully packed and dispatched from our end in 40 boxes (LR 55260). Since a shortage has been reported, we are checking from our side. Until then, kindly release the undisputed balance of Rs. 1,27,440 ji.",
+      "next_check": "2026-12-14",
+      "owner_note": "Disputed value is Rs 14,160. Ask dispatch to double-check LR 55260 records while Jigneshbhai reviews the undisputed amount.",
+      "guard": {
+       "first_pass": [],
+       "second_pass": []
+      }
+     }
+    ],
+    "allowed": [
+     "resolve_dispute"
+    ]
+   },
+   "chat": [
+    {
+     "date": "2026-10-28",
+     "time": "10:30",
+     "from": "Anil Kulkarni",
+     "text": "Jigneshbhai, 1035 nu payment due thai gayu che.",
+     "ours": true
+    },
+    {
+     "date": "2026-10-29",
+     "time": "15:12",
+     "from": "Jignesh Mehta",
+     "text": "અનિલભાઈ, 1035 માં 200 નંગ ઓછા આવ્યા છે, GRN માં શોર્ટ છે. પહેલા ક્રેડિટ નોટ મોકલો.",
+     "ours": false,
+     "intent": "dispute",
+     "intent_score": 0.933,
+     "spans": [
+      {
+       "label": "money amount",
+       "text": "1035",
+       "score": 0.386
+      }
+     ],
+     "commitment": {
+      "id": "mehta:1",
+      "kind": "dispute",
+      "promised_date": null,
+      "amount": null,
+      "invoice_refs": [
+       "1035"
+      ],
+      "quantity_short": 200,
+      "english": "Anilbhai, 200 pieces are short in 1035, it's short in GRN. Send credit note first."
+     }
+    }
+   ]
+  },
+  {
+   "id": "bharat",
+   "phone": "+91 90000 00006",
+   "facts": {
+    "buyer": {
+     "name": "Bharat Pumps Ltd",
+     "city": "Nashik",
+     "language": "English",
+     "contact": "Accounts Payable (Ms. Priya Nair)",
+     "since": 2016,
+     "credit_limit": 900000,
+     "terms_days": 45,
+     "channel": "email"
+    },
+    "msme_note": "Company buyer. MSMED Act s.15/16 apply to its payments to us; under Income-tax Act 1961 s.43B(h) (now s.37(2)(g) of the Income-tax Act 2025) it cannot deduct this expense until it pays us, if the dues stay unpaid past the MSMED limit at 31 March.",
+    "invoices": [
+     {
+      "no": "KPC/26-27/1027",
+      "date": "2026-08-14",
+      "due": "2026-09-28",
+      "total": 472000.0,
+      "received": 0.0,
+      "balance": 472000.0,
+      "status": "overdue",
+      "days_overdue": 70,
+      "days_since_invoice": 115,
+      "cheque_bounced": false,
+      "po": "BPL/4500087123",
+      "delivered": "2026-08-16",
+      "msmed_due": "2026-09-30",
+      "msmed_days_late": 68,
+      "msmed_interest_indicative": 15312,
+      "written_off": 0.0
+     }
+    ],
+    "short_payments": [],
+    "promises": [],
+    "disputes": [],
+    "new_purchase_orders": [],
+    "exposure_if_dispatched": 472000.0,
+    "over_credit_limit": false,
+    "advances_received": [],
+    "accounts_emails": [
+     {
+      "date": "2026-11-20",
+      "text": "From: accounts.payable@bharatpumps.example\nTo: accounts@kulkarniprecision.example\nDate: 20-11-2026\nSubject: RE: Payment status KPC/26-27/1027\n\nDear Supplier,\nWe are unable to locate invoice KPC/26-27/1027 in our system. Kindly resend the invoice with the PO number and GRN reference so that it can be processed in the next payment run on 15-12-2026.\nRegards,\nPriya Nair, Accounts Payable, Bharat Pumps Ltd\n"
+     }
+    ],
+    "our_unanswered_messages": 0,
+    "last_contact": {
+     "ours": null,
+     "theirs": null
+    },
+    "recent_chat": []
+   },
+   "plan": {
+    "summary": "Resend invoice KPC/26-27/1027 to Bharat Pumps Ltd with PO and GRN details as requested by Ms. Priya Nair.",
+    "risk": "medium",
+    "actions": [
+     {
+      "action": "resend_documents",
+      "invoices": [
+       "KPC/26-27/1027"
+      ],
+      "why": "Ms. Priya Nair from Bharat Pumps Ltd stated on 20-11-2026 that they are unable to locate invoice KPC/26-27/1027 (amount Rs. 4,72,000) in their system and requested a resend with PO and GRN references for processing in their payment run on 15-12-2026.",
+      "send": true,
+      "channel": "email",
+      "message": "Dear Ms. Priya Nair,\n\nGreetings from Kulkarni Precision Components, Waluj MIDC.\n\nThank you for your email regarding invoice no. KPC/26-27/1027 dated 14-08-2026 for Rs. 4,72,000 against PO number BPL/4500087123.\n\nAs requested, we are resending the complete invoice along with the delivery and GRN reference details for your ready reference and inclusion in the upcoming payment run on 15-12-2026.\n\nAs we are a registered Micro enterprise, kindly note that under the MSMED Act 2006 (Section 15), payments are due within agreed terms, and under Section 43B(h) of the Income-tax Act, timely settlement helps ensure appropriate expense deductions for your esteemed organization.\n\nThank you for your continued partnership since 2016.\n\nWarm regards,\nAnil Kulkarni\nKulkarni Precision Components",
+      "english": "Dear Ms. Priya Nair,\n\nGreetings from Kulkarni Precision Components, Waluj MIDC.\n\nThank you for your email regarding invoice no. KPC/26-27/1027 dated 14-08-2026 for Rs. 4,72,000 against PO number BPL/4500087123.\n\nAs requested, we are resending the complete invoice along with the delivery and GRN reference details for your ready reference and inclusion in the upcoming payment run on 15-12-2026.\n\nAs we are a registered Micro enterprise, kindly note that under the MSMED Act 2006 (Section 15), payments are due within agreed terms, and under Section 43B(h) of the Income-tax Act, timely settlement helps ensure appropriate expense deductions for your esteemed organization.\n\nThank you for your continued partnership since 2016.\n\nWarm regards,\nAnil Kulkarni\nKulkarni Precision Components",
+      "next_check": "2026-12-16",
+      "owner_note": "Invoice resent with PO BPL/4500087123 and GRN details as requested. Follow up after their payment run on 15-12-2026.",
+      "guard": {
+       "first_pass": [],
+       "second_pass": []
+      }
+     }
+    ],
+    "allowed": [
+     "resend_documents",
+     "gentle_nudge"
+    ]
+   },
+   "chat": []
+  },
+  {
+   "id": "singh",
+   "phone": "+91 90000 00007",
+   "facts": {
+    "buyer": {
+     "name": "Singh Agro Equipments",
+     "city": "Ludhiana",
+     "language": "Hindi",
+     "contact": "Gurpreet Singh",
+     "since": 2026,
+     "credit_limit": 200000,
+     "terms_days": 30,
+     "channel": "whatsapp"
+    },
+    "msme_note": null,
+    "invoices": [
+     {
+      "no": "KPC/26-27/1055",
+      "date": "2026-11-02",
+      "due": "2026-12-02",
+      "total": 165200.0,
+      "received": 0.0,
+      "balance": 165200.0,
+      "status": "overdue",
+      "days_overdue": 5,
+      "days_since_invoice": 35,
+      "cheque_bounced": false,
+      "po": "SAE/PO/019",
+      "delivered": "2026-11-05",
+      "msmed_due": "2026-12-05",
+      "msmed_days_late": 2,
+      "msmed_interest_indicative": 155,
+      "written_off": 0.0
+     }
+    ],
+    "short_payments": [],
+    "promises": [
+     {
+      "on": "2026-12-04",
+      "date": "2026-12-12",
+      "state": "future",
+      "said": "पिछला बिल भी अगले हफ्ते क्लियर कर देंगे।",
+      "english": "Will clear the previous bill also next week."
+     }
+    ],
+    "disputes": [],
+    "new_purchase_orders": [
+     {
+      "no": null,
+      "value": 94400.0,
+      "needed_by": "2026-12-04"
+     }
+    ],
+    "exposure_if_dispatched": 259600.0,
+    "over_credit_limit": true,
+    "advances_received": [],
+    "accounts_emails": [],
+    "our_unanswered_messages": 0,
+    "last_contact": {
+     "ours": null,
+     "theirs": "2026-12-04"
+    },
+    "recent_chat": [
+     {
+      "date": "2026-12-04",
+      "from": "buyer",
+      "text": "सत श्री अकाल जी। नया PO SAE/PO/023 भेज दिया है, 10 तारीख तक माल चाहिए, बहुत ज़रूरी है।"
+     },
+     {
+      "date": "2026-12-04",
+      "from": "buyer",
+      "text": "पिछला बिल भी अगले हफ्ते क्लियर कर देंगे।"
+     }
+    ]
+   },
+   "plan": {
+    "summary": "Gurpreet Singh requested a new order of ₹94,400 despite being over the credit limit and having an overdue invoice of ₹1,65,200, though he promised payment by 12th December.",
+    "risk": "medium",
+    "actions": [
+     {
+      "action": "hold_dispatch",
+      "invoices": [
+       "KPC/26-27/1055"
+      ],
+      "why": "Gurpreet Singh shared new PO SAE/PO/023 worth ₹94,400 needed by 10th December, which pushes total exposure to ₹2,59,600, exceeding his ₹2,00,000 credit limit. Invoice KPC/26-27/1055 of ₹1,65,200 is overdue since 2nd December, though he promised to clear it next week on 12th December.",
+      "send": true,
+      "channel": "whatsapp",
+      "message": "सत श्री अकाल गुरप्रीत जी! नया PO भेजने के लिए धन्यवाद। आपका माल तैयार है, लेकिन आपका पिछला बिल ₹1,65,200 का थोड़ा बकाया है और नया आर्डर जोड़ने से क्रेडिट लिमिट पार हो रही है। जैसे ही आप पिछला पेमेंट क्लियर कर देते हैं, हम तुरंत नया माल डिस्पच कर देते हैं जी।",
+      "english": "Sat Sri Akal Gurpreet ji! Thanks for sending the new PO. Your goods are ready, but your previous bill of ₹1,65,200 is slightly overdue and adding the new order exceeds your credit limit. As soon as you clear the previous payment, we will dispatch the new goods immediately ji.",
+      "next_check": "2026-12-13",
+      "owner_note": "Hold dispatch on new PO SAE/PO/023 until part payment or overdue amount of ₹1,65,200 is received.",
+      "guard": {
+       "first_pass": [],
+       "second_pass": []
+      }
+     },
+     {
+      "action": "wait_for_promise",
+      "invoices": [
+       "KPC/26-27/1055"
+      ],
+      "why": "The buyer explicitly promised on 4th December to clear the previous bill next week, with the promised date being 12th December, which is in the future relative to today's date of 7th December.",
+      "send": false,
+      "channel": "whatsapp",
+      "message": "",
+      "english": "",
+      "next_check": "2026-12-13",
+      "owner_note": "Wait for the promised payment date of 12th December before following up again on the overdue invoice."
+     }
+    ],
+    "allowed": [
+     "wait_for_promise",
+     "hold_dispatch"
+    ]
+   },
+   "chat": [
+    {
+     "date": "2026-12-04",
+     "time": "12:05",
+     "from": "Gurpreet Singh",
+     "text": "सत श्री अकाल जी। नया PO SAE/PO/023 भेज दिया है, 10 तारीख तक माल चाहिए, बहुत ज़रूरी है।",
+     "ours": false,
+     "intent": "new_order",
+     "intent_score": 0.96,
+     "spans": [
+      {
+       "label": "invoice number",
+       "text": "PO",
+       "score": 0.335
+      },
+      {
+       "label": "invoice number",
+       "text": "PO/023",
+       "score": 0.45
+      }
+     ],
+     "commitment": {
+      "id": "singh:0",
+      "kind": "new_order",
+      "promised_date": "2026-12-10",
+      "amount": null,
+      "invoice_refs": [],
+      "quantity_short": null,
+      "english": "Sat Sri Akal ji. New PO SAE/PO/023 has been sent, need goods by the 10th, very urgent."
+     }
+    },
+    {
+     "date": "2026-12-04",
+     "time": "12:06",
+     "from": "Gurpreet Singh",
+     "text": "पिछला बिल भी अगले हफ्ते क्लियर कर देंगे।",
+     "ours": false,
+     "intent": "promise",
+     "intent_score": 0.745,
+     "spans": [],
+     "commitment": {
+      "id": "singh:1",
+      "kind": "promise",
+      "promised_date": "2026-12-12",
+      "amount": null,
+      "invoice_refs": [],
+      "quantity_short": null,
+      "english": "Will clear the previous bill also next week."
+     }
+    }
+   ]
+  },
+  {
+   "id": "deshmukh",
+   "phone": "+91 90000 00008",
+   "facts": {
+    "buyer": {
+     "name": "Deshmukh Electricals",
+     "city": "Nagpur",
+     "language": "Marathi",
+     "contact": "Prashant Deshmukh",
+     "since": 2018,
+     "credit_limit": 300000,
+     "terms_days": 45,
+     "channel": "whatsapp"
+    },
+    "msme_note": null,
+    "invoices": [
+     {
+      "no": "KPC/26-27/1040",
+      "date": "2026-10-01",
+      "due": "2026-11-15",
+      "total": 106200.0,
+      "received": 106200.0,
+      "balance": 0.0,
+      "status": "paid",
+      "days_overdue": 22,
+      "days_since_invoice": 67,
+      "cheque_bounced": false,
+      "po": "DE/PO/88",
+      "delivered": "2026-10-03",
+      "msmed_due": "2026-11-17",
+      "msmed_days_late": 20,
+      "msmed_interest_indicative": 0,
+      "written_off": 0.0
+     },
+     {
+      "no": "KPC/26-27/1046",
+      "date": "2026-10-08",
+      "due": "2026-11-22",
+      "total": 59000.0,
+      "received": 56820.0,
+      "balance": 2180.0,
+      "status": "overdue",
+      "days_overdue": 15,
+      "days_since_invoice": 60,
+      "cheque_bounced": false,
+      "po": "DE/PO/91",
+      "delivered": "2026-10-10",
+      "msmed_due": "2026-11-24",
+      "msmed_days_late": 13,
+      "msmed_interest_indicative": 13,
+      "written_off": 0.0
+     }
+    ],
+    "short_payments": [
+     {
+      "date": "2026-12-04",
+      "paid": 163020.0,
+      "short": 2180.0,
+      "invoices": [
+       "KPC/26-27/1040",
+       "KPC/26-27/1046"
+      ],
+      "owner_said": "ask_buyer"
+     }
+    ],
+    "promises": [],
+    "disputes": [],
+    "new_purchase_orders": [],
+    "exposure_if_dispatched": 2180.0,
+    "over_credit_limit": false,
+    "advances_received": [],
+    "accounts_emails": [],
+    "our_unanswered_messages": 0,
+    "last_contact": {
+     "ours": null,
+     "theirs": "2026-12-04"
+    },
+    "recent_chat": [
+     {
+      "date": "2026-12-04",
+      "from": "buyer",
+      "text": "अनिलजी, 1040 आणि 1046 चे पेमेंट NEFT केले आहे."
+     }
+    ]
+   },
+   "plan": {
+    "summary": "Prashant Deshmukh made a payment on Dec 4, 2026, which covered invoice 1040 fully but fell short by Rs. 2,180 on invoice 1046.",
+    "risk": "low",
+    "actions": [
+     {
+      "action": "clarify_short_payment",
+      "invoices": [
+       "KPC/26-27/1046"
+      ],
+      "why": "Prashant Deshmukh sent an NEFT payment of Rs. 1,63,020 on 2026-12-04 for invoices 1040 and 1046, but it is short by Rs. 2,180 for invoice 1046. As they have been a reliable partner since 2018, Anil Kulkarni will warmly thank them for the payment and politely clarify the small remaining balance.",
+      "send": true,
+      "channel": "whatsapp",
+      "message": "नमस्कार प्रशांतजी, पेमेंट पाठवल्याबद्दल धन्यवाद! काल आपण NEFT केलेले ₹1,63,020 मिळाले. फक्त इन्व्हॉइस 1046 मधील ₹2,180 ची तफावत दिसत आहे, ती कशामुळे आहे ते जरा सांगू शकाल का?",
+      "english": "Namaskar Prashantji, thank you for sending the payment! Received the ₹1,63,020 you NEFTed yesterday. Just seeing a small difference of ₹2,180 in invoice 1046, could you please let me know what that is for?",
+      "next_check": "2026-12-10",
+      "owner_note": "Long-term relationship since 2018; this is just a minor short payment of ₹2,180 likely due to rounding or TDS, easily resolved with a polite message.",
+      "guard": {
+       "first_pass": [],
+       "second_pass": []
+      }
+     },
+     {
+      "action": "thank_and_close",
+      "invoices": [
+       "KPC/26-27/1040"
+      ],
+      "why": "Invoice KPC/26-27/1040 of Rs. 1,06,200 has been fully received through the payment on 2026-12-04. This action is merged into the short payment WhatsApp message since both concern the same buyer and recent interaction.",
+      "send": false,
+      "channel": "whatsapp",
+      "message": "",
+      "english": "",
+      "next_check": "2026-12-10",
+      "owner_note": "Merged into the clarification message for invoice 1046."
+     }
+    ],
+    "allowed": [
+     "thank_and_close",
+     "clarify_short_payment",
+     "confirm_balance_and_promise",
+     "gentle_nudge"
+    ]
+   },
+   "chat": [
+    {
+     "date": "2026-12-04",
+     "time": "17:20",
+     "from": "Prashant Deshmukh",
+     "text": "अनिलजी, 1040 आणि 1046 चे पेमेंट NEFT केले आहे.",
+     "ours": false,
+     "intent": "partial",
+     "intent_score": 0.508,
+     "spans": [
+      {
+       "label": "date",
+       "text": "1040",
+       "score": 0.739
+      },
+      {
+       "label": "date",
+       "text": "1046",
+       "score": 0.362
+      },
+      {
+       "label": "payment method",
+       "text": "NEFT",
+       "score": 0.906
+      }
+     ],
+     "commitment": {
+      "id": "deshmukh:0",
+      "kind": "paid",
+      "promised_date": "2026-12-04",
+      "amount": null,
+      "invoice_refs": [
+       "1040",
+       "1046"
+      ],
+      "quantity_short": null,
+      "english": "Anilji, payment for 1040 and 1046 has been done via NEFT."
+     }
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "match:bank3",
+   "kind": "match",
+   "buyer": "sharma",
+   "text": "Is the Rs 50,000 entry \"UPI/SHARMAENGG@okaxis/part pmt\" on 2026-11-25 from Sharma Engineering Works? The match is weak (0.18), so I assumed yes.",
+   "options": [
+    "yes",
+    "no"
+   ],
+   "answer": "yes",
+   "answered": false
+  },
+  {
+   "id": "short:bank5",
+   "kind": "short_pay",
+   "buyer": "deshmukh",
+   "text": "Deshmukh Electricals paid Rs 1,63,020 for KPC/26-27/1040, KPC/26-27/1046 (Rs 1,65,200). Rs 2,180 is short with no reason given. Ask them, or write it off (rejection, rate difference, rounding)?",
+   "options": [
+    "ask_buyer",
+    "write_off"
+   ],
+   "answer": "ask_buyer",
+   "answered": false
+  },
+  {
+   "id": "match:bank6",
+   "kind": "match",
+   "buyer": "rao",
+   "text": "Is the Rs 25,000 entry \"IMPS RAO FAB ADV FOR RF-0915\" on 2026-12-05 from Rao Fabricators? The match is weak (0.24), so I assumed yes.",
+   "options": [
+    "yes",
+    "no"
+   ],
+   "answer": "yes",
+   "answered": false
+  }
+ ],
+ "trace": [
+  {
+   "step": "read",
+   "file": "debitnote_patil.txt",
+   "type": "debit_note",
+   "buyer": "Patil Auto Ancillaries",
+   "buyer_match": 0.79,
+   "spans": 12,
+   "regex_fallbacks": []
+  },
+  {
+   "step": "read",
+   "file": "email_bharat_ap.txt",
+   "type": "email",
+   "buyer": "Bharat Pumps Ltd",
+   "buyer_match": 0.92,
+   "spans": 7,
+   "regex_fallbacks": []
+  },
+  {
+   "step": "read",
+   "file": "inv_1027_bharat.txt",
+   "type": "invoice",
+   "buyer": "Bharat Pumps Ltd",
+   "buyer_match": 0.92,
+   "spans": 11,
+   "regex_fallbacks": []
+  },
+  {
+   "step": "read",
+   "file": "inv_1030_lakshmi.txt",
+   "type": "invoice",
+   "buyer": "Lakshmi Tools",
+   "buyer_match": 0.9,
+   "spans": 10,
+   "regex_fallbacks": []
+  },
+  {
+   "step": "read",
+   "file": "inv_1035_mehta.txt",
+   "type": "invoice",
+   "buyer": "Mehta Traders",
+   "buyer_match": 0.92,
+   "spans": 13,
+   "regex_fallbacks": []
+  },
+  {
+   "step": "read",
+   "file": "inv_1038_sharma.txt",
+   "type": "invoice",
+   "buyer": "Sharma Engineering Works",
+   "buyer_match": 0.89,
+   "spans": 12,
+   "regex_fallbacks": []
+  },
+  {
+   "step": "read",
+   "file": "inv_1040_deshmukh.txt",
+   "type": "invoice",
+   "buyer": "Deshmukh Electricals",
+   "buyer_match": 0.92,
+   "spans": 12,
+   "regex_fallbacks": []
+  },
+  {
+   "step": "read",
+   "file": "inv_1041_patil.txt",
+   "type": "invoice",
+   "buyer": "Patil Auto Ancillaries",
+   "buyer_match": 0.93,
+   "spans": 12,
+   "regex_fallbacks": []
+  },
+  {
+   "step": "read",
+   "file": "inv_1046_deshmukh.txt",
+   "type": "invoice",
+   "buyer": "Deshmukh Electricals",
+   "buyer_match": 0.92,
+   "spans": 13,
+   "regex_fallbacks": []
+  },
+  {
+   "step": "read",
+   "file": "inv_1049_rao.txt",
+   "type": "invoice",
+   "buyer": "Rao Fabricators",
+   "buyer_match": 0.93,
+   "spans": 12,
+   "regex_fallbacks": []
+  },
+  {
+   "step": "read",
+   "file": "inv_1052_patil.txt",
+   "type": "invoice",
+   "buyer": "Patil Auto Ancillaries",
+   "buyer_match": 0.93,
+   "spans": 12,
+   "regex_fallbacks": []
+  },
+  {
+   "step": "read",
+   "file": "inv_1055_singh.txt",
+   "type": "invoice",
+   "buyer": "Singh Agro Equipments",
+   "buyer_match": 0.93,
+   "spans": 13,
+   "regex_fallbacks": []
+  },
+  {
+   "step": "read",
+   "file": "po_singh_new.txt",
+   "type": "po",
+   "buyer": "Singh Agro Equipments",
+   "buyer_match": 0.7,
+   "spans": 10,
+   "regex_fallbacks": []
+  },
+  {
+   "step": "chat",
+   "buyer": "Patil Auto Ancillaries",
+   "messages": 3,
+   "intents": [
+    "promise"
+   ]
+  },
+  {
+   "step": "chat",
+   "buyer": "Sharma Engineering Works",
+   "messages": 5,
+   "intents": [
+    "promise",
+    "partial",
+    "promise"
+   ]
+  },
+  {
+   "step": "chat",
+   "buyer": "Lakshmi Tools",
+   "messages": 4,
+   "intents": [
+    "delay"
+   ]
+  },
+  {
+   "step": "chat",
+   "buyer": "Rao Fabricators",
+   "messages": 2,
+   "intents": [
+    "partial"
+   ]
+  },
+  {
+   "step": "chat",
+   "buyer": "Mehta Traders",
+   "messages": 2,
+   "intents": [
+    "dispute"
+   ]
+  },
+  {
+   "step": "chat",
+   "buyer": "Bharat Pumps Ltd",
+   "messages": 0,
+   "intents": []
+  },
+  {
+   "step": "chat",
+   "buyer": "Singh Agro Equipments",
+   "messages": 2,
+   "intents": [
+    "new_order",
+    "promise"
+   ]
+  },
+  {
+   "step": "chat",
+   "buyer": "Deshmukh Electricals",
+   "messages": 1,
+   "intents": [
+    "partial"
+   ]
+  },
+  {
+   "step": "bank",
+   "narration": "CHQ DEP 004512 LAKSHMI TOOLS",
+   "kind": "cheque_deposit",
+   "buyer": "lakshmi",
+   "invoice": "KPC/26-27/1030",
+   "score": 0.62
+  },
+  {
+   "step": "bank",
+   "narration": "CHQ RTN 004512 LAKSHMI TOOLS FUNDS INSUFFICIENT",
+   "kind": "cheque_return",
+   "buyer": "lakshmi",
+   "invoice": "KPC/26-27/1030",
+   "score": 0.42
+  },
+  {
+   "step": "bank",
+   "narration": "CHQ RTN CHARGES",
+   "kind": "bank_charge",
+   "buyer": null,
+   "invoice": null,
+   "score": 0.08
+  },
+  {
+   "step": "bank",
+   "narration": "UPI/SHARMAENGG@okaxis/part pmt",
+   "kind": "partial",
+   "buyer": "sharma",
+   "invoice": "KPC/26-27/1038",
+   "score": 0.18
+  },
+  {
+   "step": "bank",
+   "narration": "NEFT SALARY ADV REV",
+   "kind": "unrelated",
+   "buyer": null,
+   "invoice": null,
+   "score": 0.07
+  },
+  {
+   "step": "bank",
+   "narration": "NEFT N338 DESHMUKH ELECTRI KPC1040 1046",
+   "kind": "lump_sum",
+   "buyer": "deshmukh",
+   "invoice": {
+    "KPC/26-27/1040": 106200.0,
+    "KPC/26-27/1046": 56820.0
+   },
+   "score": 0.62
+  },
+  {
+   "step": "bank",
+   "narration": "IMPS RAO FAB ADV FOR RF-0915",
+   "kind": "advance",
+   "buyer": "rao",
+   "invoice": null,
+   "score": 0.24
+  },
+  {
+   "step": "debit_note",
+   "file": "debitnote_patil.txt",
+   "invoice": "KPC/26-27/1041",
+   "lot": "L-1041-B",
+   "qc_lot_matched": "L-1041-B",
+   "score": 0.64
+  },
+  {
+   "step": "plan",
+   "buyer": "Patil Auto Ancillaries",
+   "allowed": [
+    "pre_due_reminder",
+    "wait_for_promise",
+    "resolve_dispute"
+   ],
+   "chosen": [
+    "resolve_dispute",
+    "wait_for_promise"
+   ]
+  },
+  {
+   "step": "plan",
+   "buyer": "Sharma Engineering Works",
+   "allowed": [
+    "wait_for_promise",
+    "confirm_balance_and_promise"
+   ],
+   "chosen": [
+    "wait_for_promise"
+   ]
+  },
+  {
+   "step": "plan",
+   "buyer": "Lakshmi Tools",
+   "allowed": [
+    "owner_call",
+    "gentle_nudge"
+   ],
+   "chosen": [
+    "owner_call"
+   ]
+  },
+  {
+   "step": "plan",
+   "buyer": "Rao Fabricators",
+   "allowed": [
+    "acknowledge_advance",
+    "pre_due_reminder"
+   ],
+   "chosen": [
+    "acknowledge_advance"
+   ]
+  },
+  {
+   "step": "plan",
+   "buyer": "Mehta Traders",
+   "allowed": [
+    "resolve_dispute"
+   ],
+   "chosen": [
+    "resolve_dispute"
+   ]
+  },
+  {
+   "step": "plan",
+   "buyer": "Bharat Pumps Ltd",
+   "allowed": [
+    "resend_documents",
+    "gentle_nudge"
+   ],
+   "chosen": [
+    "resend_documents"
+   ]
+  },
+  {
+   "step": "plan",
+   "buyer": "Singh Agro Equipments",
+   "allowed": [
+    "wait_for_promise",
+    "hold_dispatch"
+   ],
+   "chosen": [
+    "hold_dispatch",
+    "wait_for_promise"
+   ]
+  },
+  {
+   "step": "plan",
+   "buyer": "Deshmukh Electricals",
+   "allowed": [
+    "thank_and_close",
+    "clarify_short_payment",
+    "confirm_balance_and_promise",
+    "gentle_nudge"
+   ],
+   "chosen": [
+    "clarify_short_payment",
+    "thank_and_close"
+   ]
+  }
+ ],
+ "usage": {
+  "sie": {
+   "calls": {
+    "extract_cached": 48,
+    "classify_cached": 20,
+    "score_cached": 34,
+    "classify": 8
+   },
+   "seconds": {
+    "classify": 13.1
+   },
+   "models": {
+    "extract": "urchade/gliner_multi-v2.1",
+    "classify": "knowledgator/gliclass-multilang-mini",
+    "score": "jinaai/jina-reranker-v2-base-multilingual"
+   }
+  },
+  "llm": {
+   "live": 9,
+   "cached": 1
+  },
+  "llm_model": "gemini-3.5-flash-lite",
+  "seconds": 77.5
+ },
+ "generated_at": "2026-12-05T16:04:47"
+}

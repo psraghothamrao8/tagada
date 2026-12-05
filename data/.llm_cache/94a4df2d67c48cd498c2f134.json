@@ -1,0 +1,19 @@
+{
+ "summary": "Rakesh Sharma made a part payment of 50k and promised the remaining balance of 1,27,000 by 15 December 2026. Since the promised date is still ahead, we will wait.",
+ "risk": "low",
+ "actions": [
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1038"
+   ],
+   "why": "Rakeshji made a part payment of 50k on 25 Nov and gave a fresh commitment to clear the balance of 1,27,000 by 15 December 2026. As our last interaction on 28 Nov confirmed this date, we should wait until the promised date before following up again.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-16",
+   "owner_note": "Buyer paid 50k and promised balance by 15 Dec. No action needed today."
+  }
+ ]
+}

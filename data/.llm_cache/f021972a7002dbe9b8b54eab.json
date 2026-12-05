@@ -1,0 +1,32 @@
+{
+ "summary": "Gurpreet Singh requested a new order of ₹94,400 despite being over the credit limit and having an overdue invoice of ₹1,65,200, though he promised payment by 12th December.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "hold_dispatch",
+   "invoices": [
+    "KPC/26-27/1055"
+   ],
+   "why": "Gurpreet Singh shared new PO SAE/PO/023 worth ₹94,400 needed by 10th December, which pushes total exposure to ₹2,59,600, exceeding his ₹2,00,000 credit limit. Invoice KPC/26-27/1055 of ₹1,65,200 is overdue since 2nd December, though he promised to clear it next week on 12th December.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "सत श्री अकाल गुरप्रीत जी! नया PO भेजने के लिए धन्यवाद। आपका माल तैयार है, लेकिन आपका पिछला बिल ₹1,65,200 का थोड़ा बकाया है और नया आर्डर जोड़ने से क्रेडिट लिमिट पार हो रही है। जैसे ही आप पिछला पेमेंट क्लियर कर देते हैं, हम तुरंत नया माल डिस्पच कर देते हैं जी।",
+   "english": "Sat Sri Akal Gurpreet ji! Thanks for sending the new PO. Your goods are ready, but your previous bill of ₹1,65,200 is slightly overdue and adding the new order exceeds your credit limit. As soon as you clear the previous payment, we will dispatch the new goods immediately ji.",
+   "next_check": "2026-12-13",
+   "owner_note": "Hold dispatch on new PO SAE/PO/023 until part payment or overdue amount of ₹1,65,200 is received."
+  },
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1055"
+   ],
+   "why": "The buyer explicitly promised on 4th December to clear the previous bill next week, with the promised date being 12th December, which is in the future relative to today's date of 7th December.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-13",
+   "owner_note": "Wait for the promised payment date of 12th December before following up again on the overdue invoice."
+  }
+ ]
+}

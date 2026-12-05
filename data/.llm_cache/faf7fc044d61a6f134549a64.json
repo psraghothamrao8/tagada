@@ -1,0 +1,19 @@
+{
+ "summary": "Resend invoice KPC/26-27/1027 to Bharat Pumps Ltd with PO and GRN details as requested by Ms. Priya Nair.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "resend_documents",
+   "invoices": [
+    "KPC/26-27/1027"
+   ],
+   "why": "Ms. Priya Nair from Bharat Pumps Ltd stated on 20-11-2026 that they are unable to locate invoice KPC/26-27/1027 (amount Rs. 4,72,000) in their system and requested a resend with PO and GRN references for processing in their payment run on 15-12-2026.",
+   "send": true,
+   "channel": "email",
+   "message": "Dear Ms. Priya Nair,\n\nGreetings from Kulkarni Precision Components, Waluj MIDC.\n\nThank you for your email regarding invoice no. KPC/26-27/1027 dated 14-08-2026 for Rs. 4,72,000 against PO number BPL/4500087123.\n\nAs requested, we are resending the complete invoice along with the delivery and GRN reference details for your ready reference and inclusion in the upcoming payment run on 15-12-2026.\n\nAs we are a registered Micro enterprise, kindly note that under the MSMED Act 2006 (Section 15), payments are due within agreed terms, and under Section 43B(h) of the Income-tax Act, timely settlement helps ensure appropriate expense deductions for your esteemed organization.\n\nThank you for your continued partnership since 2016.\n\nWarm regards,\nAnil Kulkarni\nKulkarni Precision Components",
+   "english": "Dear Ms. Priya Nair,\n\nGreetings from Kulkarni Precision Components, Waluj MIDC.\n\nThank you for your email regarding invoice no. KPC/26-27/1027 dated 14-08-2026 for Rs. 4,72,000 against PO number BPL/4500087123.\n\nAs requested, we are resending the complete invoice along with the delivery and GRN reference details for your ready reference and inclusion in the upcoming payment run on 15-12-2026.\n\nAs we are a registered Micro enterprise, kindly note that under the MSMED Act 2006 (Section 15), payments are due within agreed terms, and under Section 43B(h) of the Income-tax Act, timely settlement helps ensure appropriate expense deductions for your esteemed organization.\n\nThank you for your continued partnership since 2016.\n\nWarm regards,\nAnil Kulkarni\nKulkarni Precision Components",
+   "next_check": "2026-12-16",
+   "owner_note": "Invoice resent with PO BPL/4500087123 and GRN details as requested. Follow up after their payment run on 15-12-2026."
+  }
+ ]
+}

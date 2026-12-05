@@ -1,0 +1,17 @@
+{
+ "balances": {
+  "KPC/26-27/1038": 127000
+ },
+ "actions": [
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1038"
+   ],
+   "send": false,
+   "channel": "whatsapp",
+   "message": "Rakeshji ne 15 December tak baaki payment karne ka wada kiya hai, isliye aaj message nahi bhej rahe. Waade ki tareekh ke baad bank statement check karenge.",
+   "english": "Rakeshji promised to clear the remaining payment by December 15, so no message is being sent today. We will check the bank statement after the promised date."
+  }
+ ]
+}

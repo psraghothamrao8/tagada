@@ -1,0 +1,19 @@
+{
+ "summary": "Sharma Engineering Works made a part payment of 50k on Nov 25 and promised the remaining balance of 1,27,000 by Dec 15; since the promise date is still ahead, we are waiting.",
+ "risk": "low",
+ "actions": [
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1038"
+   ],
+   "why": "Rakeshji made a part payment of 50,000 on Nov 25 and on Nov 28 promised to clear the remaining balance of 1,27,000 by Dec 15. As this promise date is in the future, no message should be sent today and we will check the bank after Dec 15.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-16",
+   "owner_note": "Buyer paid 50k and promised balance by 15 Dec; wait till then."
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "balances": {
+  "KPC/26-27/1041": 228920,
+  "KPC/26-27/1052": 118000
+ },
+ "actions": [
+  {
+   "action": "resolve_dispute",
+   "invoices": [
+    "KPC/26-27/1041"
+   ],
+   "send": true,
+   "channel": "whatsapp",
+   "message": "नमस्कार संदीपजी. आज ७ डिसेंबर, आपण RTGS करता येणार असे बोलला होतातजी. सोबतच, Invoice KPC/26-27/1041 बाबत आपल्या डिबेट नोट (PAA/DN/118) मध्ये १२५ नग ओव्हरसाईज (२५.०५ मिमी) सांगितले आहेत. आमच्या अंतिम तपासणी आणि गेज कॅलिब्रेशन रिपोर्टनुसार सर्व नगांची साईज बरोबर होतीजी. तरी आपण म्हणत असाल तर ते १२७ नग आमच्या इन्सपेक्शनसाठी परत पाठवा किंवा आपण आमच्या Waluj प्लांटवर येऊन संयुक्त तपासणी करूयाजी. तोपर्यंत, कृपया या इन्व्हॉइसमधील उर्वरित undisputed रक्कम (रु. २,२८,९२०) आणि Invoice KPC/26-27/1052 ची रक्कम (रु. १,१८,०००) याविषयी RTGS चे प्लॅनिंग सांगावेजी 🙏",
+   "english": "Namaskar Sandeepji. Today is 7th December, as you had mentioned you would do the RTGS today. Also, regarding Invoice KPC/26-27/1041, your debit note (PAA/DN/118) mentions 120 pieces rejected (25.05 mm oversize). According to our final inspection and gauge calibration report, all parts were within specification. However, if you wish, please send back those 120 pieces for our inspection or you can visit our Waluj plant for a joint inspection. Meanwhile, please let us know your RTGS plan for the undisputed balance of Rs. 2,28,920 for this invoice and Rs. 1,18,000 for Invoice KPC/26-27/1052 ji 🙏"
+  }
+ ]
+}

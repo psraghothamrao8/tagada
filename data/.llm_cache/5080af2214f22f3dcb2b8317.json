@@ -1,0 +1,19 @@
+{
+ "summary": "Invoice KPC/26-27/1055 for Rs. 1,65,200 is overdue by 5 days, and a new order for Rs. 94,400 would exceed the credit limit, but Gurpreet Singh promised payment by Dec 12.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1055"
+   ],
+   "why": "Gurpreet Singh already confirmed on December 4th that they will clear the previous bill next week, and their promised date of December 12th is still ahead. Therefore, we should wait for their promised date before following up again.",
+   "send": false,
+   "channel": "whatsapp",
+   ",message": "",
+   "english": "",
+   "next_check": "2026-12-13",
+   "owner_note": "Buyer promised payment by 12th December. Hold the new dispatch of Rs. 94,400 until payment is received as exposure will cross credit limit."
+  }
+ ]
+}

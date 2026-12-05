@@ -1,0 +1,8 @@
+DEBIT NOTE
+Patil Auto Ancillaries, MIDC Bhosari, Pune
+Debit Note No: PAA/DN/118        Date: 10-10-2026
+To: Kulkarni Precision Components, Waluj MIDC
+Against Invoice: KPC/26-27/1041   Lot: L-1041-B
+Reason: 120 nos rejected at incoming inspection. OD measured 25.05 mm, specification 25.00 +/- 0.02 mm (oversize).
+Debit value: 120 nos @ Rs.50 = Rs. 6,000 + GST 18% Rs. 1,080 = Rs. 7,080
+Rejected parts held at our stores for your inspection.

@@ -1,0 +1,30 @@
+{
+ "summary": "Acknowledged advance of 25,000 for RF-0915 and sent a courteous pre-due reminder for invoice KPC/26-27/1049 due on 10 Dec 2026.",
+ "risk": "low",
+ "actions": [
+  {
+   "action": "acknowledge_advance",
+   "invoices": [],
+   "why": "Venkatesh Rao sent an advance of 25,000 on 05-12-2026 for order RF-0915. We are thanking him and confirming receipt for that specific order.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "ನಮಸ್ಕಾರ Venkateshji, RF-0915 ಗಾಗಿ ತಾವು ಕಳುಹಿಸಿದ 25,000 ಮುಂಗಡ ಹಣ ತಲುಪಿದೆ. ಧನ್ಯವಾದಗಳು 🙏",
+   "english": "Hello Venkateshji, the 25,000 advance sent by you for RF-0915 has been received. Thank you 🙏",
+   "next_check": "2026-12-10",
+   "owner_note": "Advance received safely for RF-0915. Monitor invoice 1049 due on 10th Dec."
+  },
+  {
+   "action": "pre_due_reminder",
+   "invoices": [
+    "KPC/26-27/1049"
+   ],
+   "why": "Invoice KPC/26-27/1049 for 84,960 is due in 3 days on 10-12-2026. A courteous heads-up is given as per standard terms.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "ನಮಸ್ಕಾರ Venkateshji, ನಮ್ಮ ಇನ್‌ವಾಯ್ಸ್ KPC/26-27/1049 ಮೊತ್ತ 84,960 ದಿನಾಂಕ 10-12-2026 ರಂದು ಪಾವತಿಗೆ ಬರುತ್ತದೆ. ಸೌಜನ್ಯದ ನೆನಪಿನಗಾಗಿ ಈ ಸಂದೇಶ 🙏",
+   "english": "Hello Venkateshji, our invoice KPC/26-27/1049 amounting to 84,960 is due for payment on 10-12-2026. This message is just a courteous reminder 🙏",
+   "next_check": "2026-12-10",
+   "owner_note": "Invoice 1049 due on 10 Dec. Long-standing relationship since 2017, low risk."
+  }
+ ]
+}

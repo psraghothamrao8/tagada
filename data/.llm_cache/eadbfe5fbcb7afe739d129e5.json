@@ -1,0 +1,19 @@
+{
+ "summary": "Resend invoice KPC/26-27/1027 with delivery details to Bharat Pumps' accounts team as requested, highlighting payment terms and tax compliance.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "resend_documents",
+   "invoices": [
+    "KPC/26-27/1027"
+   ],
+   "why": "Ms. Priya Nair from Bharat Pumps stated on 20-11-2026 that they cannot locate invoice KPC/26-27/1027 (amount ₹4,72,000, due 28-09-2026) and requested a resend with PO and GRN references for their payment run on 15-12-2026.",
+   "send": true,
+   "channel": "email",
+   "message": "Dear Ms. Priya Nair,\n\nGreetings from Kulkarni Precision Components, Waluj MIDC.\n\nThank you for your email dated 20-11-2026 regarding invoice KPC/26-27/1027.\n\nAs requested, we are resending the invoice herewith along with the delivery challan and relevant details for your reference. The invoice value is ₹4,72,000.00, which has been overdue since 28-09-2026.\n\nKindly note that as we are registered as a Micro enterprise, under the MSMED Act 2006 (Section 15/16) and Income-tax Act provisions, timely clearance within the agreed 45 days is important for your tax deductions and to avoid statutory interest obligations.\n\nWe request you to kindly process this payment in your upcoming payment run on 15-12-2026.\n\nWarm regards,\nAnil Kulkarni\nKulkarni Precision Components\nChhatrapati Sambhajinagar",
+   "english": "Dear Ms. Priya Nair,\n\nGreetings from Kulkarni Precision Components, Waluj MIDC.\n\nThank you for your email dated 20-11-2026 regarding invoice KPC/26-27/1027.\n\nAs requested, we are resending the invoice herewith along with the delivery challan and relevant details for your reference. The invoice value is ₹4,72,000.00, which has been overdue since 28-09-2026.\n\nKindly note that as we are registered as a Micro enterprise, under the MSMED Act 2006 (Section 15/16) and Income-tax Act provisions, timely clearance within the agreed 45 days is important for your tax deductions and to avoid statutory interest obligations.\n\nWe request you to kindly process this payment in your upcoming payment run on 15-12-2026.\n\nWarm regards,\nAnil Kulkarni\nKulkarni Precision Components\nChhatrapati Sambhajinagar",
+   "next_check": "2026-12-16",
+   "owner_note": "Invoice resent with delivery proof; follow up after their stated payment run date of 15-12-2026 if funds are not received."
+  }
+ ]
+}

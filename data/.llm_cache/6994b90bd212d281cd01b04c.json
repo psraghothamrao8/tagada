@@ -1,0 +1,19 @@
+{
+ "summary": "Murugan S from Lakshmi Tools has an overdue balance of ₹2,95,000 for 44 days with a bounced cheque and a broken promise; Anil Kulkarni should make a personal phone call.",
+ "risk": "high",
+ "actions": [
+  {
+   "action": "owner_call",
+   "invoices": [
+    "KPC/26-27/1030"
+   ],
+   "why": "The cheque for invoice KPC/26-27/1030 bounced and Murugan ji has not responded to our recent messages since his broken promise on October 27. Since they have been buying since 2021, Anil ji should call personally to understand the situation.",
+   "send": false,
+   "channel": "call",
+   "message": "வணக்கம் முருகன் சார். குல்கர்னி பேசுகிறேன். செக் ரிட்டன் ஆனது பற்றி பேச வேண்டும். எப்போது பணம் அனுப்ப முடியும் சார்?",
+   "english": "Hello Murugan sir. Kulkarni speaking. Need to talk about the returned cheque. When can you send the payment sir?",
+   "next_check": "2026-12-10",
+   "owner_note": "Long-term relationship since 2021 but cheque bounced and promise broken. Call to check if business trouble or temporary cash crunch before deciding on further supplies."
+  }
+ ]
+}

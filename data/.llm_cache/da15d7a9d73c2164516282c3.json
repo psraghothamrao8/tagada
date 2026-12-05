@@ -1,0 +1,32 @@
+{
+ "summary": "Acknowledged advance received from Venkatesh Rao for RF-0915 and noted upcoming due date for invoice KPC/26-27/1049.",
+ "risk": "low",
+ "actions": [
+  {
+   "action": "acknowledge_advance",
+   "invoices": [
+    "KPC/26-27/1049"
+   ],
+   "why": "Venkateshji sent an advance of ₹25,000 on 2026-12-05 for RF-0915, which we acknowledged, and their current invoice KPC/26-27/1049 (₹84,960) is due soon on 2026-12-10.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "ನಮಸ್ಕಾರ ವೆಂಕಟೇಶ್ ಜಿ 🙏 RF-0915 ಗಾಗಿ ತಾವು ಕಳುಹಿಸಿದ ₹25,000 ಅಡ್ವಾನ್ಸ್ ತಲುಪಿದೆ, ಧನ್ಯವಾದಗಳು. ಹಾಗೆಯೇ ನಮ್ಮ ಇನ್ವಾಯ್ಸ್ KPC/26-27/1049 (₹84,960) ರ ಮೊತ್ತವು ಮುಂಬರುವ ಡಿಸೆಂಬರ್ 10 ರಂದು ಪಾವತಿಸಲು ಬರುತ್ತದೆ.",
+   "english": "Namaskara Venkatesh ji 🙏 The ₹25,000 advance sent by you for RF-0915 has been received, thank you. Also, our invoice KPC/26-27/1049 (₹84,960) is due for payment coming December 10.",
+   "next_check": "2026-12-10",
+   "owner_note": "Good relationship since 2017, advance received promptly for next PO. Invoice due on 10th December."
+  }
+ ],
+ "pre_due_reminder": {
+  "action": "pre_due_reminder",
+  "invoices": [
+   "KPC/26-27/1049"
+  ],
+  "why": "Merged with the acknowledgment message to maintain a warm communication channel as invoice KPC/26-27/1049 falls due within 7 days on 2026-12-10.",
+  "send": false,
+  "channel": "whatsapp",
+  "message": "",
+  "english": "",
+  "next_check": "2026-12-10",
+  "owner_note": "Reminder merged into the primary WhatsApp message."
+ }
+}

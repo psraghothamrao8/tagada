@@ -1,0 +1,19 @@
+{
+ "summary": "Payment of Rs 1,06,200 for invoice KPC/26-27/1040 received via NEFT as confirmed by Prashant Deshmukh on Dec 4, 2026. Sending a thank-you message.",
+ "risk": "low",
+ "actions": [
+  {
+   "action": "thank_and_close",
+   "invoices": [
+    "KPC/26-27/1040"
+   ],
+   "why": "Prashant Deshmukh informed us on 2026-12-04 that the payment for invoice KPC/26-27/1040 (Rs 1,06,200) was made via NEFT. Bank statement and ledger confirm receipt, so we are thanking the buyer and closing the invoice.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "नमस्कार प्रशांतजी, इन्व्हॉइस KPC/26-27/1040 चे ₹1,06,200 चे पेमेंट मिळाले आहे. धन्यवादजी, तुमचे खाते पूर्णपणे क्लोज केले आहे.",
+   "english": "Namaste Prashant ji, received the payment of ₹1,06,200 for invoice KPC/26-27/1040. Thank you ji, your account is fully closed.",
+   "next_check": "2026-12-14",
+   "owner_note": "Invoice 1040 settled. Deshmukh Electricals account is clean with zero balance."
+  }
+ ]
+}

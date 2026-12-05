@@ -1,0 +1,24 @@
+{
+ "actions": [
+  {
+   "action": "acknowledge_advance",
+   "invoices": [
+    "RF-0915"
+   ],
+   "send": true,
+   "channel": "whatsapp",
+   "message": "ನಮಸ್ಕಾರ Venkateshji, RF-0915 ಆರ್ಡರ್‌ಗಾಗಿ ತಾವು ಕಳುಹಿಸಿದ 25,000 ರೂ. ಮುಂಗಡ ಹಣ ತಲುಪಿದೆ. ಧನ್ಯವಾದಗಳು ಜಿ. ಇದನ್ನು ಆ ಆರ್ಡರ್‌ನ ಖಾತೆಗೆ ಜಮೆ ಮಾಡಿಕೊಳ್ಳಲಾಗಿದೆ.",
+   "english": "Hello Venkateshji, we received the advance of Rs. 25,000 sent by you for order RF-0915. Thank you ji. This has been credited to that order's account."
+  },
+  {
+   "action": "pre_due_reminder",
+   "invoices": [
+    "KPC/26-27/1049"
+   ],
+   "send": true,
+   "channel": "whatsapp",
+   "message": "ನಮಸ್ಕಾರ Venkateshji, ನಮ್ಮ ಇನ್‌ವಾಯ್ಸ್ KPC/26-27/1049 (ಮೊತ್ತ ರೂ. 84,960) ಡಿಸೆಂಬರ್ 10 ರಂದು (45 ದಿನಗಳು) ಪಾವತಿಗೆ ಬರುತ್ತದೆ ಜಿ. ಸೌಲಭ್ಯವಿದ್ದಾಗ ಪಾವತಿಸಲು ವಿನಂತಿ.",
+   "english": "Hello Venkateshji, our invoice KPC/26-27/1049 (amount Rs. 84,960) is due for payment on December 10 (45 days) ji. Requesting you to arrange the payment when convenient."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "summary": "Today is the promise date for invoice 1041 (Rs. 2,36,000) and there is an open quality dispute on 120 rejected pieces (Rs. 7,080) from the same invoice.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "resolve_dispute",
+   "invoices": [
+    "KPC/26-27/1041"
+   ],
+   "why": "Sandeepji promised payment for today (7th Dec), but we also need to address the debit note L-1041-B for 120 pieces regarding OD measurement. Since our final inspection records show 49.98-25.01 mm on 50 samples with a calibrated gauge, we can share this and request release of the undisputed balance of Rs. 2,28,920.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "नमस्कार संदीपजी. आज ७ डिसेंबर रोजी तुमच्या प्रॉमिसनुसार पेमेंटची आठवण करायची होती. तसेच इन्व्हॉइस १०४१ मधील १२६ पीस रिजेक्टेडबाबत आमची फायनल इन्स्पेक्शन रिपोर्ट तपासली असता, गेज कॅलिब्रेट केलेल्या लॉटमध्ये ओडी २४.९८-२५.०१ मिमी बरोबर होते. आपण विना-तक्रार रक्कम २,२८,९२० रुपये रिलीज करू शकता काजी?",
+   "english": "Hello Sandeepji. Just following up on your promise for payment today, Dec 7th. Also regarding the 120 rejected pieces in invoice 1041, our final inspection records show OD was 24.98-25.01 mm with a calibrated gauge. Could you please release the undisputed balance of Rs. 2,28,920 ji?",
+   "next_check": "2026-12-10",
+   "owner_note": "Check bank today for the promised RTGS; if only undisputed amount comes, discuss the 7,080 debit note over a quick call."
+  },
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1041"
+   ],
+   "why": "Sandeep Patil gave a specific promise for today (7th December 2026). As part of our merged communication for today, we are awaiting his bank remittance.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-08",
+   "owner_note": "Merged into the dispute resolution message sent today."
+  }
+ ]
+}

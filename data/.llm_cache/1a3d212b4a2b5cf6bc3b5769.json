@@ -1,0 +1,21 @@
+[
+ {
+  "summary": "Owner call needed due to broken promise and bounced cheque from Lakshmi Tools.",
+  "risk": "high",
+  "actions": [
+   {
+    "action": "owner_call",
+    "invoices": [
+     "KPC/26-27/1030"
+    ],
+    "why": "Murugan S from Lakshmi Tools gave a broken promise on October 27 after their cheque bounced for invoice KPC/26-27/1030 of Rs. 2,95,000, and has since gone silent on our WhatsApp messages.",
+    "send": false,
+    "channel": "call",
+    "message": "வணக்கம் முருகன் சார். குல்கர்ணி பேசுகிறேன். நம்முடைய 2,95,000 ரூபாய் பாக்கி மற்றும் செக் பவுன்ஸ் பற்றி பேசத்தான் கூப்பிட்டேன். என்ன பிரச்சனை சார்?",
+    "english": "Hello Murugan sir. Kulkarni speaking. I called to discuss our pending payment of Rs. 2,95,000 and the bounced cheque. What is the issue, sir?",
+    "next_check": "2026-12-10",
+    "owner_note": "Cheque bounced and promise broken on 295,000 INR; Anilji should call personally to understand the cash flow issue."
+   }
+  ]
+ }
+]

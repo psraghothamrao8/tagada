@@ -1,0 +1,14 @@
+{
+ "actions": [
+  {
+   "action": "resend_documents",
+   "invoices": [
+    "KPC/26-27/1027"
+   ],
+   "send": true,
+   "channel": "email",
+   "message": "Dear Priya ji,\n\nGreetings from Kulkarni Precision Components. As requested, please find attached Tax Invoice KPC/26-27/1027 dated 14-08-2026 for Rs. 4,72,000.00 along with PO reference BPL/4500087123 and our delivery challan / GRN reference for your kind perusal.\n\nOur dada Anil Kulkarni always cherishes our long-standing relationship with Bharat Pumps since 2016, and we want to ensure everything is in order for your payment run on 15-12-2026.\n\nWarm regards,\nReceivables Team\nKulkarni Precision Components, Waluj MIDC, Chhatrapati Sambhajinagar",
+   "english": "Dear Priya ji,\n\nGreetings from Kulkarni Precision Components. As requested, please find attached Tax Invoice KPC/26-27/1027 dated 14-08-2026 for Rs. 4,72,000.00 along with PO reference BPL/4500087123 and our delivery challan / GRN reference for your kind perusal.\n\nOur dada Anil Kulkarni always cherishes our long-standing relationship with Bharat Pumps since 2016, and we want to ensure everything is in order for your payment run on 15-12-2026.\n\nWarm regards,\nReceivables Team\nKulkarni Precision Components, Waluj MIDC, Chhatrapati Sambhajinagar"
+  }
+ ]
+}

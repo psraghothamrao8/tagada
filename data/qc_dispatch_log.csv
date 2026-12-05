@@ -1,0 +1,11 @@
+invoice,lot,item,dispatched_qty,boxes,count_check,final_inspection,spec,lr_no,pod_date
+KPC/26-27/1027,L-1027-A,Impeller shaft sleeves,5000,50,5000 counted by weight and box tally,ID 18.00-18.02 mm all 32 samples OK,ID 18.00 +0.02,LR 55120,2026-08-16
+KPC/26-27/1030,L-1030-A,Precision dowel pins,25000,25,25000 counted by weight,OD 6.000-6.004 mm OK,OD 6.00 +0.005,LR 55188,2026-08-28
+KPC/26-27/1035,L-1035-A,Hex nipples SS304,2000,40,2000 counted: 40 boxes x 50 sealed with packing slip,Thread gauge GO/NO-GO OK,1/2 BSP,LR 55260,2026-09-12
+KPC/26-27/1038,L-1038-A,Hydraulic fittings,1500,30,1500 counted,Pressure test 10 of 10 OK,250 bar,LR 55301,2026-09-22
+KPC/26-27/1040,L-1040-A,Brass terminal lugs,30000,30,30000 counted by weight,Crimp pull test OK,IS 8309,LR 55377,2026-10-03
+KPC/26-27/1041,L-1041-B,CNC turned bushes EN8,4000,40,4000 counted,OD 24.98-25.01 mm on 50 samples; gauge calibrated 15-09-2026,OD 25.00 +/-0.02,LR 55380,2026-09-30
+KPC/26-27/1046,L-1046-A,Brass cable glands,5000,25,5000 counted,Thread gauge OK,M20,LR 55412,2026-10-10
+KPC/26-27/1049,L-1049-A,Machined flanges MS,240,12,240 counted,Flatness OK,IS 6392,LR 55488,2026-10-28
+KPC/26-27/1052,L-1052-A,CNC turned bushes EN8,2000,20,2000 counted,OD 24.99-25.01 mm OK,OD 25.00 +/-0.02,LR 55490,2026-11-01
+KPC/26-27/1055,L-1055-A,Gear blanks 20MnCr5,700,14,700 counted,Hardness 58-60 HRC OK,58-62 HRC,LR 55501,2026-11-05

@@ -1,0 +1,99 @@
+[
+ {
+  "id": "patil:1",
+  "kind": "promise",
+  "promised_date": "2026-12-07",
+  "amount": null,
+  "invoice_refs": [],
+  "quantity_short": null,
+  "english": "Hello Anilji, having some trouble this month. Will definitely do RTGS on Monday, December 7th."
+ },
+ {
+  "id": "sharma:1",
+  "kind": "promise",
+  "promised_date": "2026-11-20",
+  "amount": null,
+  "invoice_refs": [],
+  "quantity_short": null,
+  "english": "Brother, will definitely make the payment by 20 Nov, don't worry."
+ },
+ {
+  "id": "sharma:2",
+  "kind": "partial",
+  "promised_date": "2026-11-25",
+  "amount": 50000,
+  "invoice_refs": [],
+  "quantity_short": null,
+  "english": "Sent 50k via UPI, the rest is a bit tight."
+ },
+ {
+  "id": "sharma:4",
+  "kind": "promise",
+  "promised_date": "2026-12-15",
+  "amount": null,
+  "invoice_refs": [],
+  "quantity_short": null,
+  "english": "Will do it by the 15th for sure, brother."
+ },
+ {
+  "id": "lakshmi:1",
+  "kind": "delay",
+  "promised_date": "2026-11-07",
+  "amount": null,
+  "invoice_refs": [],
+  "quantity_short": null,
+  "english": "Sorry sir. Will do NEFT next week."
+ },
+ {
+  "id": "rao:0",
+  "kind": "advance",
+  "promised_date": "2026-12-05",
+  "amount": 25000,
+  "invoice_refs": [
+   "0915"
+  ],
+  "quantity_short": null,
+  "english": "Hello sir, I have sent an advance of 25,000 for RF-0915."
+ },
+ {
+  "id": "mehta:1",
+  "kind": "dispute",
+  "promised_date": null,
+  "amount": null,
+  "invoice_refs": [
+   "1035"
+  ],
+  "quantity_short": 200,
+  "english": "Anilbhai, 200 pieces are short in 1035, it's short in GRN. Send credit note first."
+ },
+ {
+  "id": "singh:0",
+  "kind": "new_order",
+  "promised_date": "2026-12-10",
+  "amount": null,
+  "invoice_refs": [],
+  "quantity_short": null,
+  "english": "Sat Sri Akal ji. New PO SAE/PO/023 has been sent, need goods by the 10th, very urgent."
+ },
+ {
+  "id": "singh:1",
+  "kind": "promise",
+  "promised_date": "2026-12-12",
+  "amount": null,
+  "invoice_refs": [],
+  "quantity_short": null,
+  "english": "Will clear the previous bill also next week."
+ },
+ {
+  "id": "deshmukh:0",
+  "kind": "paid",
+  "promised_date": "2026-12-04",
+  "amount": null,
+  "invoice_refs": [
+   "1040",
+   "1046"
+  ],
+  "quantity_short": null,
+  "english": "Anilji, payment for 1040 and 1046 has been done via NEFT."
+ }
+]

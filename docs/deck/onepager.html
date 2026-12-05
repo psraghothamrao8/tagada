@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Tagada one-pager</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:14mm}
+body{font:10.5pt/1.45 Inter,sans-serif;color:#1f1a17;margin:0}
+h1{font:700 30pt Fraunces,serif;color:#8f1d21;margin:0}h2{font:700 12.5pt Fraunces,serif;color:#8f1d21;margin:12px 0 4px}
+.tag{font-size:12pt;margin:2px 0 10px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+ul{margin:0;padding-left:16px}li{margin:2px 0}.bar{height:4px;background:#d4a24c;margin:8px 0 10px}
+.small{font-size:9pt;color:#6f655c}
+</style></head><body>
+<h1>Tagada</h1>
+<div class="tag"><b>The polite, persistent receivables agent for Indian MSME manufacturers.</b> AIMM 2026, MVP Stage.</div>
+<div class="bar"></div>
+<div class="cols">
+<div>
+<h2>Problem</h2>
+<ul>
+<li>An estimated ₹7 to 8 lakh crore is owed to Indian MSMEs in delayed payments (GAME 2024; MSME white paper 2026).</li>
+<li>Owners chase money by hand across WhatsApp, phone and email, in several languages, matching UPI/NEFT narrations to invoices from memory.</li>
+<li>Promises are forgotten, disputes are chased like debts, and new orders are dispatched to buyers already over their limit.</li>
+<li>MSMED Act rights (payment in 45 days, interest at 3x bank rate) and Income Tax s.43B(h) go unused because asking feels risky.</li>
+</ul>
+<h2>Solution</h2>
+<p>Tagada reads the paper the owner already has (invoices, POs, accounts emails, WhatsApp exports, bank statement), rebuilds the books and a promise ledger, and every morning proposes one step per buyer: wait, thank, remind, resolve a dispute, resend documents, hold dispatch, or have the owner call. Drafts are in the buyer's language and script. The owner approves; nothing is sent automatically.</p>
+<h2>Status</h2>
+<p>Working prototype (web app + agent), demonstrated on a sample Waluj MIDC components maker with 8 buyers across Marathi, Hindi, Hinglish, Tamil, Kannada, Gujarati and English. Open source: github.com/psraghothamrao8/tagada</p>
+</div>
+<div>
+<h2>Technology</h2>
+<ul>
+<li>Small multilingual models on the open-source Superlinked Inference Engine, on a CPU: GLiNER-multi (extraction), GLiClass-multilang (intent, tone), Jina multilingual reranker (bank and document matching).</li>
+<li>Rules engine removes forbidden actions before any LLM reasoning.</li>
+<li>LLM (Gemini Flash) only resolves dates and drafts messages: about 9 calls for a whole day's books.</li>
+<li>Guardrails: every number must exist in the books, every invoice must be real, tone must read polite.</li>
+</ul>
+<h2>What makes it unique</h2>
+<ul>
+<li>Relationship-aware: never threatens; separates disputes from debts; escalates to the owner's own call.</li>
+<li>Speaks the buyer's language; knows MSME law; checks credit before dispatch.</li>
+<li>Cheap and private: reading runs on the factory office PC.</li>
+</ul>
+<h2>Customers and model</h2>
+<p>Micro and small manufacturers selling on credit (auto components, engineering, fabrication, pumps), starting with Chhatrapati Sambhajinagar MIDC clusters; then CA firms. Monthly subscription; distribution through associations, CAs and accounting-software partners.</p>
+<h2>Next 90 days</h2>
+<p>Pilot with 5 to 10 units via MAGIC; Tally/Busy import; WhatsApp Business API sends; Marathi voice follow-up; MSME Samadhaan draft for escalations.</p>
+</div>
+</div>
+<p class="small">Founder: P S Raghotham Rao, AI engineer, Bengaluru. All data in the prototype is invented sample data.</p>
+</body></html>

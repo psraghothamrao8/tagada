@@ -1,0 +1,19 @@
+{
+ "summary": "Addressing Jigneshbhai regarding the quantity dispute on invoice 1035 by sharing dispatch records and requesting release of the undisputed balance.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "resolve_dispute",
+   "invoices": [
+    "KPC/26-27/1035"
+   ],
+   "why": "Jigneshbhai raised a shortage of 200 pieces on invoice 1035 on 2026-10-29. Our dispatch record for lot L-1035-A shows 2,000 pieces packed across 40 sealed boxes with a proper count check. We need to share our dispatch details and request payment for the undisputed balance of 1,27,440 ji.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "જિગ્નેશભાઈ નમસ્કારજી. ઇન્વૉઇસ ૧૦૩૫ બાબતે, અમારે ત્યાંથી ૪૦ બોક્સમાં ૨૦૦૦ નંગ પૂરા પેક થઈને ડિસ્પેચ થયા હતા (LR 55260). છતાં શોર્ટ પ્રોબ્લેમ આવ્યો છે તો અમે તપાસ કરાવીએ છીએ. ત્યાં સુધી અનડિસ્પ્યુટેડ બેલેન્સ ૧,૨૭,૪૪૦ રૂા. રિલીઝ કરવા કૃપા કરશોજી.",
+   "english": "Namaste Jigneshbhai ji. Regarding invoice 1035, 2000 pieces were fully packed and dispatched from our end in 40 boxes (LR 55260). Since a shortage has been reported, we are checking from our side. Until then, kindly release the undisputed balance of Rs. 1,27,440 ji.",
+   "next_check": "2026-12-14",
+   "owner_note": "Disputed value is Rs 14,160. Ask dispatch to double-check LR 55260 records while Jigneshbhai reviews the undisputed amount."
+  }
+ ]
+}

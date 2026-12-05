@@ -1,0 +1,32 @@
+{
+ "summary": "Sandeep Patil promised payment today for overdue invoice KPC/26-27/1041 (₹2,36,000), while invoice KPC/26-27/1052 (₹1,18,000) is due on 14 December 2026. Wait for today's promised RTGS and check the bank account.",
+ "risk": "low",
+ "actions": [
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1041"
+   ],
+   "why": "Sandeep Patil confirmed on 20 November that he will make an RTGS payment today, 7 December 2026. As the promise date is today, we will wait and check our bank account before sending any new message.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-08",
+   "owner_note": "Promise of RTGS for ₹2,36,000 is due today. Check bank statement and follow up tomorrow if credit does not reflect."
+  },
+  {
+   "action": "pre_due_reminder",
+   "invoices": [
+    "KPC/26-27/1052"
+   ],
+   "why": "Invoice KPC/26-27/1052 for ₹1,18,000 is due in 7 days on 14 December 2026. Sending a courteous pre-due reminder ensures smooth processing.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "नमस्कार संदीपजी, KPC/26-27/1052 क्रमांकाचे ₹१,१८,००० चे बीजक आगामी १४ डिसेंबर रोजी देय होत आहे. कृपया याची नोंद घ्यावीजी 🙏",
+   "english": "Namaskar Sandeepji, invoice KPC/26-27/1052 amounting to ₹1,18,000 is due on the upcoming 14th December. Please take note of this ji 🙏",
+   "next_check": "2026-12-14",
+   "owner_note": "Pre-due reminder sent for invoice 1052 due on 14 Dec 2026."
+  }
+ ]
+}

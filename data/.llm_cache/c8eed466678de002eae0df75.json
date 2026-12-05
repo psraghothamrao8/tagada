@@ -1,0 +1,19 @@
+{
+ "summary": "Pre-due reminder sent for invoice KPC/26-27/1049 due on 10 Dec 2026 to Venkatesh Rao of Rao Fabricators.",
+ "risk": "low",
+ "actions": [
+  {
+   "action": "pre_due_reminder",
+   "invoices": [
+    "KPC/26-27/1049"
+   ],
+   "why": "Invoice KPC/26-27/1049 amounting to ₹84,960 is due on 2026-12-10, which is within 7 days. As a trusted partner since 2017, sending a courteous heads-up ensures timely clearance without being pushy.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "ನಮಸ್ಕಾರ ವೆಂಕಟೇಶ್ ಜಿ 🙏 ಕುಲಕರ್ಣಿ ಪ್ರೆಸಿಷನ್ ಕಾಂಪೋನೆಂಟ್ಸ್‌ನಿಂದ. ಇನ್‌ವಾಯ್ಸ್ KPC/26-27/1049 (₹84,960) ಡಿಸೆಂಬರ್ 10 ರಂದು ಪಾವತಿಗೆ ಬರುತ್ತದೆ ಎಂಬ ಸಣ್ಣ ಜ್ಞಾಪನೆ. ಧನ್ಯವಾದಗಳು!",
+   "english": "Namaskara Venkateshji 🙏 From Kulkarni Precision Components. A small reminder that invoice KPC/26-27/1049 (₹84,960) is due for payment on December 10th. Thank you!",
+   "next_check": "2026-12-10",
+   "owner_note": "Long-term relationship since 2017 with no payment issues; payment due in 3 days."
+  }
+ ]
+}

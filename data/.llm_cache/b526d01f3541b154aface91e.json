@@ -1,0 +1,15 @@
+{
+ "actions": [
+  {
+   "action": "clarify_short_payment",
+   "invoices": [
+    "KPC/26-27/1040",
+    "KPC/26-27/1046"
+   ],
+   "send": true,
+   "channel": "whatsapp",
+   "message": "नमस्कार प्रशांतजी, अनिल कुलकर्णीसाहेबांच्या कंपनीतून बोलत आहे. ४ डिसेंबर रोजी Deshmukh Electricals कडून NEFT द्वारे १,६३,०२० रुपये प्राप्त झाले आहेत, त्याबद्दल धन्यवादजी. आमचे इन्व्हॉइस क्र. १०४० (रु. १,०६,२००) आणि १०४६ (रु. ५९,०००) यांची एकूण रक्कम रु. १,६५,२०0 होत आहे. त्यातील रु. २,१८० ची तफावत येत आहे, जी कृपया तपासू शकाल काजी?",
+   "english": "Hello Prashantji, calling from Anil Kulkarni's company. Thank you for the NEFT payment of Rs. 1,63,020 received from Deshmukh Electricals on 4th December. Our invoice nos. 1040 (Rs. 1,06,200) and 1046 (Rs. 59,000) total Rs. 1,65,200. There is a small difference of Rs. 2,180, could you please check what this difference is for, ji?"
+  }
+ ]
+}

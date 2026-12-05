@@ -1,0 +1,19 @@
+{
+ "summary": "Resolving the ongoing GRN shortage dispute for invoice 1035 with Jigneshbhai Mehta of Mehta Traders.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "resolve_dispute",
+   "invoices": [
+    "KPC/26-27/1035"
+   ],
+   "why": "Jigneshbhai reported a shortage of 200 pieces on invoice 1035 on 2026-10-29 and requested a credit note. Since Anilbhai knows him personally, we need to verify the GRN and process the necessary adjustment to clear the way for the balance payment.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "જિગ્નેશભાઈ નમસ્કારજી. ઇન્વોઇસ ૧૦૩૫ માં ૨૦૦ નંગ શોર્ટ હોવા અંગે તમે વાત કરી હતી. અનિલભાઈએ ફેક્ટરીમાં તપાસ કરાવી લીધી છે. કૃપા કરીને GRN કોપી વ્હોટ્સએપ પર મોકલી આપો જેથી તરત ક્રેડિટ નોટ બનાવીને હિસાબ સ્પષ્ટ કરી શકીએ.",
+   "english": "Namaskar Jigneshbhai. You had mentioned a shortage of 200 pieces in invoice 1035. Anilbhai has checked at the factory. Kindly send the GRN copy on WhatsApp so we can issue the credit note immediately and clear the accounts.",
+   "next_check": "2026-12-10",
+   "owner_note": "Long-term relationship since 2020. Once Jigneshbhai sends the GRN, approve the credit note for the 200 short pieces so invoice 1035 balance can be settled."
+  }
+ ]
+}

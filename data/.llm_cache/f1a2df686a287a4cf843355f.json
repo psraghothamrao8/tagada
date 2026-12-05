@@ -1,0 +1,19 @@
+{
+ "summary": "Sandeep Patil promised payment today for invoice 1041, but a quality dispute of Rs. 7,080 on 120 rejected pieces remains open; addressing the dispute with our inspection records while requesting the undisputed balance of Rs. 2,28,920.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "resolve_dispute",
+   "invoices": [
+    "KPC/26-27/1041"
+   ],
+   "why": "Sandeepji promised payment for today, 7th December, but invoice 1041 has an unresolved debit note of Rs. 7,080 for 120 pieces measured at 25.05 mm. Our dispatch final inspection for lot L-1041-B recorded readings within 24.98-25.01 mm using a calibrated gauge, but we need to address this before clearing the full balance. We will ask him to release the undisputed balance of Rs. 2,28,920 while we clarify the inspection report.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "नमस्कार संदीपजी, आज ७ डिसेंबरची आपली पेमेंटची आठवण होतीजी. सोबतच इनव्हॉइस १०४१ मधील १२३,०८० च्या डेबिट नोटबाबत आपली फायनल इन्स्पेक्शनची नोंद तपासली - आपला लॉट L-1041-B आमच्याकडे २४.९८ ते २५.०१ मिमी मध्ये पास झाला होता. जरी यावर आपण बोलू, तरी कृपया आज बाकी असलेले undisputed २,२८,९२० रुपये पाठवून साहाय्य करावेजी 🙏",
+   "english": "Namaskar Sandeepji, remembering our payment discussion for Dec 7th today. Regarding the debit note of Rs. 7,080 in invoice 1041, we checked our final inspection records for lot L-1041-B which was within 24.98-25.01 mm. While we discuss this, kindly support us by releasing the undisputed balance of Rs. 2,28,920 today ji 🙏",
+   "next_check": "2026-12-10",
+   "owner_note": "Send WhatsApp message regarding the undisputed balance and share gauge calibration details if he calls back."
+  }
+ ]
+}

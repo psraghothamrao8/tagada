@@ -1,0 +1,1 @@
+{"entities": [{"text": "15 tarikh", "label": "date", "score": 0.8248577117919922, "start": 0, "end": 9, "bbox": null}], "relations": [], "classifications": [], "objects": [], "id": "item-0", "model": "urchade/gliner_multi-v2.1", "request": {"usage": {"input_tokens": 16}, "served_by": "local"}}

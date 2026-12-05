@@ -1,0 +1,9 @@
+From: accounts.payable@bharatpumps.example
+To: accounts@kulkarniprecision.example
+Date: 20-11-2026
+Subject: RE: Payment status KPC/26-27/1027
+
+Dear Supplier,
+We are unable to locate invoice KPC/26-27/1027 in our system. Kindly resend the invoice with the PO number and GRN reference so that it can be processed in the next payment run on 15-12-2026.
+Regards,
+Priya Nair, Accounts Payable, Bharat Pumps Ltd

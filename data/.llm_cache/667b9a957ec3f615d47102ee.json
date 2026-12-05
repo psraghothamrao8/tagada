@@ -1,0 +1,19 @@
+{
+ "summary": "Buyer Lakshmi Tools has a bounced cheque of Rs. 2,95,000 overdue by 44 days and has gone silent; owner Anil Kulkarni needs to make a personal call.",
+ "risk": "high",
+ "actions": [
+  {
+   "action": "owner_call",
+   "invoices": [
+    "KPC/26-27/1030"
+   ],
+   "why": "Cheque number 004512 bounced in October, and Murugan ji broke his promise to clear it via NEFT the following week. Since then, our messages on WhatsApp have gone unanswered for weeks, making a direct personal phone call from Anil ji necessary.",
+   "send": false,
+   "channel": "call",
+   "message": "வணக்கம் Murugan சார், Anil Kulkarni பேசுறேன். Waluj-ல இருந்து கூப்பிடுறேன். செக் பவுன்ஸ் ஆனது பத்தி பேசணும், எப்ப பணம் அனுப்பலாம்னு சொல்லுங்க சார்.",
+   "english": "Hello Murugan sir, this is Anil Kulkarni calling from Waluj. I wanted to speak regarding the bounced cheque, please let me know when you can send the payment sir.",
+   "next_check": "2026-12-10",
+   "owner_note": "High risk due to bounced cheque and radio silence. Speak directly to Murugan ji to understand cash flow issues before releasing any new parts."
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+sie-sdk
+httpx
+fastapi
+uvicorn

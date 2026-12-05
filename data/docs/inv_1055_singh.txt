@@ -1,0 +1,15 @@
+TAX INVOICE
+Kulkarni Precision Components
+Plot B-14, Waluj MIDC, Chhatrapati Sambhajinagar 431136
+GSTIN: 27AAAAA0000A1Z5 (sample)   Udyam: UDYAM-MH-00-0000000 (sample)
+
+Invoice No: KPC/26-27/1055          Invoice Date: 02-11-2026
+Buyer: Singh Agro Equipments, Focal Point, Ludhiana
+Buyer PO Ref: SAE/PO/019
+Description: Gear blanks 20MnCr5, 700 nos @ Rs.200
+Taxable Value: Rs. 1,40,000.00
+GST @18%: Rs. 25,200.00
+Invoice Total: Rs. 1,65,200.00
+Payment Terms: inv_1055_singh.txt0
+Bank: Sample Co-op Bank, A/c 000000000 (sample), IFSC SAMP0000001
+Note: Supplier is a Micro enterprise under MSMED Act 2006.

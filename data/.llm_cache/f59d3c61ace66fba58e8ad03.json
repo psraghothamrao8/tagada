@@ -1,0 +1,19 @@
+{
+ "summary": "Gurpreet Singh requested urgent dispatch for a new PO worth ₹94,400 while invoice KPC/26-27/1055 of ₹1,65,200 is overdue, bringing total exposure to ₹2,59,600 against a ₹2,00,000 credit limit. He has promised payment by December 12.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "hold_dispatch",
+   "invoices": [
+    "KPC/26-27/1055"
+   ],
+   "why": "The new purchase order of ₹94,400 pushes the buyer's total exposure to ₹2,59,600, exceeding their ₹2,00,000 credit limit while invoice KPC/26-27/1055 (₹1,65,200) is overdue. Since Gurpreet ji promised payment by December 12, we should warmly request clearing the pending bill or a part payment before dispatching the new material.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "सत श्री अकाल Gurpreet ji, आपका नया PO मिल गया है और माल तैयार है। ₹1,65,200 का पिछला बिल 2 दिसंबर को due था। जैसे आपने 12 तारीख तक पेमेंट का कहा है, अगर इस बार थोड़ा जल्दी पुराना भुगतान क्लियर करवा दें या कुछ अडवांस भेज दें, तोdispatch करने में आसानी हो जाएगी जी।",
+   "english": "Sat Sri Akal Gurpreet ji, we received your new PO and the material is ready. The previous bill of ₹1,65,200 was due on Dec 2. Since you mentioned clearing the payment by the 12th, if you could clear the old payment a bit early or send some advance this time, it will be easy to dispatch, ji.",
+   "next_check": "2026-12-12",
+   "owner_note": "Total exposure is ₹2,59,600 against ₹2,00,000 limit. Hold dispatch of new PO worth ₹94,400 until part payment or overdue bill is cleared, but keep the tone warm as he promised payment by Dec 12."
+  }
+ ]
+}

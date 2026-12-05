@@ -1,0 +1,19 @@
+{
+ "summary": "Waiting for Singh Agro Equipments' promised payment by December 12, 2026, for invoice KPC/26-27/1055.",
+ "risk": "low",
+ "actions": [
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1055"
+   ],
+   "why": "Gurpreet Singh already confirmed on December 4 that the previous bill of Rs 1,65,200 will be cleared next week, with a specific promise date of December 12. Since the promise date is still ahead, we will wait and check the bank after that date without sending a reminder today.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-13",
+   "owner_note": "Buyer promised payment by 12th Dec; hold dispatch on new PO SAE/PO/023 until payment clears."
+  }
+ ]
+}

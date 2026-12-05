@@ -1,0 +1,21 @@
+[
+ {
+  "summary": "Resolving the quantity shortage dispute raised by Jigneshbhai for invoice 1035.",
+  "risk": "medium",
+  "actions": [
+   {
+    "action": "resolve_dispute",
+    "invoices": [
+     "KPC/26-27/1035"
+    ],
+    "why": "Jigneshbhai reported a 200 pieces shortage in GRN for invoice 1035 on 2026-10-29 and asked for a credit note. Since we have not yet addressed this dispute, I need to check our dispatch records and ask him to share the GRN copy so we can issue the necessary credit note.",
+    "send": true,
+    "channel": "whatsapp",
+    "message": "જિગ્નેશભાઈ નમસ્કારજી. ઇન્વોઇસ ૧૦૩૫ માં ૨૦૦ નંગ ઓછા હોવાની તમારી વાત ધ્યાને આવી છે. કૃપા કરીને GRN ની કોપી મોકલો જેથી અમે તરત તપાસ કરીને ક્રેડિટ નોટની પ્રક્રિયા કરી શકીએ.",
+    "english": "Namaskar Jigneshbhai. We have noted your point about 200 pieces being short in invoice 1035. Please share the GRN copy so we can check immediately and process the credit note.",
+    "next_check": "2026-12-11",
+    "owner_note": "Check dispatch register for invoice KPC/26-27/1035 quantity verification before issuing credit note."
+   }
+  ]
+ }
+]

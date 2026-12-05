@@ -1,0 +1,19 @@
+{
+ "summary": "Addressing Jigneshbhai's shortage claim on invoice 1035 with dispatch records and requesting the undisputed balance.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "resolve_dispute",
+   "invoices": [
+    "KPC/26-27/1035"
+   ],
+   "why": "Jigneshbhai raised a shortage of 200 pieces on invoice 1035 in Gujarati on 2026-10-29. Our dispatch record for lot L-1035-A shows 2,000 pieces packed across 40 boxes with packing slips. We need to present our count details and request the undisputed balance of ₹1,27,440.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "નમસ્તે જિનેશભાઈજી, ઇન્વૉઇસ ૧૦૩૫ બાબતે આપે ૨૦૦ નંગ ઓછા હોવાનું જણાવેલ. અમારે ત્યાંથી લૉટ એલ-૧૦૩૫-એ માં ૪૦ બૉક્સ (૨૦૦૦ નંગ) આખી સીલ સાથે પૂરા મોકલ્યા હતા. કૃપા કરીને બાકી રહેલી રકમ ₹૧,૨૭,૪૪૦ ચૂકવવાની કૃપા કરશોજી.",
+   "english": "Namaste Jigneshbhai ji, regarding invoice 1035 you mentioned a shortage of 200 pieces. From our end in lot L-1035-A, 40 boxes (2000 pieces) were dispatched fully sealed. Kindly arrange to release the undisputed balance of ₹1,27,440.",
+   "next_check": "2026-12-14",
+   "owner_note": "Check dispatch records with packing team regarding lot L-1035-A boxes before next follow-up."
+  }
+ ]
+}

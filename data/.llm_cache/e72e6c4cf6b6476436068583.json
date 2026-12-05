@@ -1,0 +1,19 @@
+{
+ "balances": {
+  "KPC/26-27/1040": 0,
+  "KPC/26-27/1046": 0
+ },
+ "actions": [
+  {
+   "action": "thank_and_close",
+   "invoices": [
+    "KPC/26-27/1040",
+    "KPC/26-27/1046"
+   ],
+   "send": true,
+   "channel": "whatsapp",
+   "message": "नमस्कार प्रशान्तजी, आपल्याकडून १०४० आणि १०४६ या दोन्ही इनव्हॉइसचे पेमेंट प्राप्त झाले आहे. अनिलजींनी सांगितले की आपले खाते आता पूर्ण क्लोज झाले आहे. धन्यवादजी!",
+   "english": "Hello Prashant-ji, payment for both invoices 1040 and 1046 has been received from you. Anil-ji mentioned that your account is now fully closed. Thank you-ji!"
+  }
+ ]
+}

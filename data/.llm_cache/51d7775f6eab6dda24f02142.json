@@ -1,0 +1,19 @@
+{
+ "summary": "Sharma Engineering Works has an active promise for Dec 15; waiting as per their commitment after a partial payment of 50k.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1038"
+   ],
+   "why": "Rakeshji promised on Nov 28 that the remaining balance of 1,27,000 will be cleared by December 15. Since the promise date is still ahead, we will wait and check the bank after that date.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-16",
+   "owner_note": "Buyer sent 50k on Nov 25 and promised the rest by Dec 15. Wait until then before following up."
+  }
+ ]
+}

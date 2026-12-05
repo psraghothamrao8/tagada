@@ -1,0 +1,24 @@
+{
+ "actions": [
+  {
+   "action": "hold_dispatch",
+   "invoices": [
+    "KPC/26-27/1055"
+   ],
+   "send": true,
+   "channel": "whatsapp",
+   "message": "सत श्री अकाल Gurpreet ji! नया PO SAE/PO/023 मिल गया है, माल तैयार हो रहा है। अनिल जी कह रहे थे कि पिछला इनवॉइस KPC/26-27/1055 (Rs. 1,65,200) का पेमेंट और नया Rs. 94,400 मिलकर क्रेडिट लिमिट (Rs. 2,00,000) से थोड़ा ऊपर जा रहा है जी। कृपया पुराना भुगतान क्लियर करवा दें या थोड़ा पार्ट पेमेंट भिजवा दें, ताकि 10 तारीख तक माल बिना रुकावट के dispatch कर सकें। धन्यवाद जी!",
+   "english": "Sat Sri Akal Gurpreet ji! We received the new PO SAE/PO/023, and the material is being prepared. Anil ji mentioned that the previous invoice KPC/26-27/1055 (Rs. 1,65,200) and the new Rs. 94,400 together slightly exceed the credit limit (Rs. 2,00,000) ji. Kindly get the old payment cleared or send a small part payment so that we can dispatch the material smoothly by the 10th. Thank you ji!"
+  },
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1055"
+   ],
+   "send": false,
+   "channel": "whatsapp",
+   "message": "Gurpreet ji ne chat mein kaha hai ki pichhla bill agle hafte clear kar denge, isliye aaj koi message nahi bhej rahe hain; agle hafte bank check karenge.",
+   "english": "Gurpreet ji has stated in chat that they will clear the previous bill next week, so no message is being sent today; we will check the bank next week."
+  }
+ ]
+}

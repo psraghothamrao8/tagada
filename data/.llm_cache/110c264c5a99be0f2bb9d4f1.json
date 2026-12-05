@@ -1,0 +1,14 @@
+{
+ "actions": [
+  {
+   "action": "resolve_dispute",
+   "invoices": [
+    "KPC/26-27/1035"
+   ],
+   "send": true,
+   "channel": "whatsapp",
+   "message": "જિગ્નેશભાઈ નમસ્તેજી. અનિલભાઈ કુમારકળી વાત કરી. ઇન્વોઇસ નં. 1035 માં 200 નંગ શોર્ટ હોવાની આપની વાત ધ્યાને આવી છે. અમે આપણા ડિસ્પેચ રેકોર્ડ અને ફાઇનલ ઇન્સ્પેક્શન ચકાસી રહ્યા છીએ. જો શોર્ટફોલ ખરેખર હશે તો તરત ક્રેડિટ નોટ મોકલી આપીશુંજી. આપને વિનંતી કે બાકીની રકમ માટે પ્રોસેસ કરશોજી.",
+   "english": "Namaste Jigneshbhaiji. Anilbhai spoke about this. We noted your point regarding the 200 pieces short in invoice no. 1035. We are checking our dispatch records and final inspection. If there is a shortfall, we will issue a credit note immediately. Kindly process the undisputed balance amount ji."
+  }
+ ]
+}

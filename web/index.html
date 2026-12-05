@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tagada · receivables agent for MSMEs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Tamil&family=Noto+Sans+Kannada&family=Noto+Sans+Gujarati&display=swap" rel="stylesheet">
+<style>
+:root{--cloth:#8f1d21;--cloth-d:#6d1418;--paper:#fbf6ec;--ink:#1f1a17;--muted:#6f655c;--line:#e6dccb;--ok:#2f6b3f;--warn:#a5650a;--bad:#a32020;--chip:#f1e8d8}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.5 Inter,"Noto Sans Devanagari","Noto Sans Tamil","Noto Sans Kannada","Noto Sans Gujarati",sans-serif}
+header{background:var(--cloth);color:#fff;padding:18px 28px;display:flex;align-items:center;gap:22px;border-bottom:4px solid #d4a24c}
+header h1{font:700 26px Fraunces,serif;margin:0;letter-spacing:.3px}header .sub{opacity:.85;font-size:13px}
+header .biz{margin-left:auto;text-align:right;font-size:13px;opacity:.95}
+.tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;padding:18px 28px 0}
+.tile{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+.tile b{display:block;font:600 22px Fraunces,serif}.tile span{color:var(--muted);font-size:12px}
+main{display:grid;grid-template-columns:300px 1fr;gap:18px;padding:18px 28px 28px}
+.list{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;align-self:start}
+.list .tab{padding:12px 14px;border-bottom:1px solid var(--line);cursor:pointer;display:flex;justify-content:space-between;gap:8px}
+.list .tab:hover{background:#fcf8f0}.list .tab.on{background:var(--chip);box-shadow:inset 4px 0 var(--cloth)}
+.list .tab small{color:var(--muted);display:block}.amt{font-variant-numeric:tabular-nums;font-weight:600;text-align:right}
+.risk{font-size:11px;padding:1px 7px;border-radius:10px;font-weight:600;display:inline-block;margin-top:3px}
+.risk.high{background:#f7dada;color:var(--bad)}.risk.medium{background:#f8e8cc;color:var(--warn)}.risk.low{background:#dcebdf;color:var(--ok)}
+.panel{display:flex;flex-direction:column;gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.card h2{font:600 19px Fraunces,serif;margin:0 0 4px}.card h3{margin:0 0 8px;font-size:13px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted)}
+.act{border-left:4px solid var(--cloth);padding-left:14px;margin:12px 0}
+.act .name{font-weight:600}.act .why{color:#3a332d;margin:4px 0 8px}
+.msg{background:#e9f6e3;border:1px solid #cfe6c4;border-radius:10px 10px 10px 2px;padding:10px 12px;white-space:pre-wrap;font-size:15px;max-width:640px}
+.msg.mail{background:#eef2f8;border-color:#d4dcea}.msg.call{background:#fdf3e2;border-color:#efd9b0}
+.eng{color:var(--muted);font-size:12.5px;margin-top:6px;max-width:640px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.b{font-size:11.5px;background:var(--chip);border-radius:10px;padding:2px 8px}
+.b.ok{background:#dcebdf;color:var(--ok)}.b.fix{background:#f8e8cc;color:var(--warn)}.b.stop{background:#f7dada;color:var(--bad)}
+.btn{display:inline-block;background:var(--cloth);color:#fff;border:0;border-radius:8px;padding:7px 12px;font:600 13px Inter;cursor:pointer;text-decoration:none}
+.btn.ghost{background:#fff;color:var(--cloth);border:1px solid var(--cloth)}.btn:disabled{opacity:.5}
+.row{display:flex;gap:8px;align-items:center;margin-top:10px;flex-wrap:wrap}
+.owner{font-size:12.5px;background:#fff8e6;border:1px dashed #e2c47a;border-radius:8px;padding:6px 10px;margin-top:8px}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--muted);font-weight:500}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.chat .m{margin:6px 0;display:flex;gap:8px;align-items:flex-start}.chat .m.ours{flex-direction:row-reverse}
+.chat .bub{background:#f4efe6;border-radius:10px;padding:6px 10px;max-width:70%}.chat .ours .bub{background:#e9f6e3}
+.chat .meta{font-size:11px;color:var(--muted)}.intent{font-size:11px;background:#ece3f7;color:#4b2d7a;border-radius:8px;padding:1px 6px;margin-left:6px}
+.span{background:#fff1b8;border-radius:3px;padding:0 2px}
+input[type=text]{flex:1;min-width:240px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;font:14px Inter,"Noto Sans Devanagari",sans-serif}
+.usage{font-size:12.5px;color:var(--muted)}.usage b{color:var(--ink)}
+.trace{font:12px ui-monospace,Consolas,monospace;max-height:260px;overflow:auto;background:#1f1a17;color:#e9e1d3;border-radius:8px;padding:10px}
+.spin{display:inline-block;width:14px;height:14px;border:2px solid #fff;border-right-color:transparent;border-radius:50%;animation:s 1s linear infinite;vertical-align:-2px}@keyframes s{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Tagada</h1><div class="sub">The polite, persistent receivables agent for Indian MSMEs</div></div>
+  <div class="biz" id="biz"></div>
+</header>
+<div class="tiles" id="tiles"></div>
+<main>
+  <div class="list" id="list"></div>
+  <div class="panel" id="panel"><div class="card">Loading the books…</div></div>
+</main>
+<script>
+const S = {data:null, sel:'queue'};
+const inr = n => '₹' + Math.round(n).toLocaleString('en-IN');
+const ACT = {thank_and_close:'Thank and close',acknowledge_advance:'Acknowledge advance',pre_due_reminder:'Pre-due reminder',
+ wait_for_promise:'Wait for promise',confirm_balance_and_promise:'Confirm balance, lock the date',resolve_dispute:'Resolve dispute first',
+ resend_documents:'Resend documents',hold_dispatch:'Hold dispatch',owner_call:'Owner should call',gentle_nudge:'Gentle nudge'};
+const esc = s => String(s??'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+
+async function load(){ S.data = await (await fetch('/api/state')).json(); render(); }
+
+function riskOf(b){ return (b.plan && b.plan.risk) || 'low'; }
+function render(){
+  const d=S.data, t=d.totals;
+  document.getElementById('biz').innerHTML = `<b>${esc(d.business.name)}</b><br>${esc(d.business.place)}<br>Books as of ${d.business.as_of}`;
+  const u=d.usage, sc=u.sie.calls, sieN=Object.entries(sc).reduce((a,[k,v])=>a+v,0);
+  document.getElementById('tiles').innerHTML = [
+    ['Receivable', inr(t.receivable), `${t.invoices_open} open invoices`],
+    ['Overdue', inr(t.overdue), 'past agreed terms'],
+    ['Past the MSMED Act limit', inr(t.over_45_days), 'paid later than 45 days from acceptance'],
+    ['Interest the law gives you', inr(t.msmed_interest||0), 's.16: 3x RBI Bank Rate, monthly compounding (indicative)'],
+    ['Agent work today', `${sieN} small-model reads`, `${u.llm.live+u.llm.cached} LLM calls · ${u.seconds}s`]
+  ].map(([a,b,c])=>`<div class="tile"><span>${a}</span><b>${b}</b><span>${c}</span></div>`).join('');
+  const order={high:0,medium:1,low:2};
+  const buyers=[...d.buyers].sort((a,b)=>order[riskOf(a)]-order[riskOf(b)]);
+  document.getElementById('list').innerHTML =
+    `<div class="tab ${S.sel==='queue'?'on':''}" onclick="pick('queue')"><div><b>Today's queue</b><small>Every action, riskiest first</small></div></div>` +
+    `<div class="tab ${S.sel==='how'?'on':''}" onclick="pick('how')"><div><b>How the agent decided</b><small>Trace, models, guardrails</small></div></div>` +
+    buyers.map(b=>{const f=b.facts, bal=f.invoices.reduce((a,i)=>a+i.balance,0);
+      return `<div class="tab ${S.sel===b.id?'on':''}" onclick="pick('${b.id}')"><div><b>${esc(f.buyer.name)}</b><small>${esc(f.buyer.city)} · ${esc(f.buyer.language)}</small>
+      <span class="risk ${riskOf(b)}">${riskOf(b)}</span></div><div class="amt">${inr(bal)}</div></div>`}).join('');
+  const p=document.getElementById('panel');
+  if(S.sel==='queue') p.innerHTML = questions() + queue(buyers);
+  else if(S.sel==='how') p.innerHTML = how();
+  else p.innerHTML = buyerView(d.buyers.find(b=>b.id===S.sel));
+}
+function pick(id){ S.sel=id; render(); window.scrollTo(0,0); }
+
+function waLink(b,a){ const ph=b.phone.replace(/\D/g,''); return `https://wa.me/${ph}?text=${encodeURIComponent(a.message)}`; }
+function actionCard(b,a){
+  const g=a.guard||{}; let badges='';
+  if(a.blocked) badges+=`<span class="b stop">${esc(a.blocked)}</span>`;
+  if(g.first_pass && !g.first_pass.length) badges+=`<span class="b ok">Guardrails passed: amounts match the books, tone polite</span>`;
+  if(g.first_pass && g.first_pass.length) badges+=`<span class="b fix">Guardrail fixed: ${esc(g.first_pass.join('; '))}</span>`;
+  if(a.needs_owner_edit) badges+=`<span class="b stop">Held for owner edit: ${esc(g.second_pass.join('; '))}</span>`;
+  const kind = a.channel==='email'?'mail':(a.channel==='call'?'call':'');
+  const msg = a.message ? `<div class="msg ${kind}">${a.channel==='call'?'<b>Call script</b>\n':''}${esc(a.message)}</div><div class="eng">${esc(a.english)}</div>` : `<div class="eng">No message today.</div>`;
+  const send = a.send && a.message && a.channel==='whatsapp' ? `<a class="btn" target="_blank" href="${waLink(b,a)}">Open in WhatsApp</a>` :
+               a.send && a.channel==='email' ? `<a class="btn" href="mailto:?subject=${encodeURIComponent('Invoice '+(a.invoices||[]).join(', '))}&body=${encodeURIComponent(a.message)}">Open email draft</a>` : '';
+  return `<div class="act"><div class="name">${esc(ACT[a.action]||a.action)} <span class="b">${(a.invoices||[]).map(esc).join(', ')}</span> <span class="b">next look ${esc(a.next_check)}</span></div>
+    <div class="why">${esc(a.why)}</div>${msg}<div class="badges">${badges}</div>
+    ${a.owner_note?`<div class="owner"><b>For you only:</b> ${esc(a.owner_note)}</div>`:''}<div class="row">${send}</div></div>`;
+}
+function queue(buyers){
+  return buyers.filter(b=>(b.plan.actions||[]).length).map(b=>`<div class="card"><h2>${esc(b.facts.buyer.name)} <span class="risk ${riskOf(b)}">${riskOf(b)}</span></h2>
+   <div class="eng">${esc(b.plan.summary)}</div>${b.plan.actions.map(a=>actionCard(b,a)).join('')}
+   <div class="row"><a class="btn ghost" onclick="pick('${b.id}')">Open ledger and chat</a></div></div>`).join('');
+}
+function questions(){
+  const qs=(S.data.questions||[]); if(!qs.length) return '';
+  return `<div class="card" style="border-color:#e2c47a;background:#fffaf0"><h2>Tagada needs you on ${qs.length} thing${qs.length>1?'s':''}</h2>
+   <div class="eng">When the evidence is weak, the agent asks instead of guessing. It has planned with the default answer for now.</div>
+   ${qs.map(q=>`<div class="act" style="border-left-color:#d4a24c"><div class="why">${esc(q.text)}</div><div class="row">${q.options.map(o=>
+     `<button class="btn ${q.answer===o?'':'ghost'}" onclick="answer('${q.id}','${o}',this)">${esc(o.replace('_',' '))}${q.answer===o?(q.answered?' ✓':' (assumed)'):''}</button>`).join('')}</div></div>`).join('')}</div>`;
+}
+async function answer(id,ans,btn){
+  btn.innerHTML='<span class="spin"></span> Re-planning'; document.querySelectorAll('.btn').forEach(b=>b.disabled=true);
+  S.data = await (await fetch('/api/answer',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id,answer:ans})})).json(); render();
+}
+function hl(text,spans){ let t=esc(text); (spans||[]).forEach(s=>{ if(s.text) t=t.split(esc(s.text)).join(`<span class="span" title="${esc(s.label)} ${s.score}">${esc(s.text)}</span>`)}); return t; }
+function buyerView(b){
+  const f=b.facts;
+  const inv = `<table><tr><th>Invoice</th><th>Date</th><th>Due</th><th class="n">Total</th><th class="n">Received</th><th class="n">Balance</th><th>Status</th><th>MSMED due</th><th class="n">Interest owed</th></tr>${
+    f.invoices.map(i=>`<tr><td>${i.no}</td><td>${i.date}</td><td>${i.due}</td><td class="n">${inr(i.total)}</td><td class="n">${inr(i.received)}</td><td class="n">${inr(i.balance)}</td>
+    <td>${i.status}${i.status==='overdue'?` · ${i.days_overdue}d`:''}${i.cheque_bounced?' · cheque bounced':''}${i.written_off?` · ${inr(i.written_off)} written off`:''}</td>
+    <td>${i.msmed_due||''}${i.msmed_days_late?` · ${i.msmed_days_late}d late`:''}</td><td class="n">${i.msmed_interest_indicative?inr(i.msmed_interest_indicative):'–'}</td></tr>`).join('')}</table>
+    <div class="eng">MSMED Act 2006 s.15/16: due 45 days (or agreed terms, if shorter) from delivery, which counts as deemed acceptance when there is no objection within 15 days. After that the buyer owes compound interest at 3x the RBI Bank Rate. These figures are indicative and are not shown to the buyer.</div>`;
+  const facts = [
+    f.promises.map(p=>`<span class="b ${p.state==='broken'?'stop':(p.state==='kept'?'ok':'')}">Promise for ${p.date}: ${p.state}</span>`).join(''),
+    f.disputes.map(x=>`<span class="b fix">${x.source==='debit_note'?`Debit note ${esc(x.debit_note||'')}: ${x.rejected_qty} rejected, ${inr(x.debit_value||0)}`:`Dispute: ${esc(x.english)}`}${x.disputed_value_incl_gst?` · worth ${inr(x.disputed_value_incl_gst)}`:''}${x.undisputed_balance?` · undisputed ${inr(x.undisputed_balance)}`:''}${x.objection_within_15_days===false?` · raised ${x.days_after_delivery} days after delivery (outside 15-day window)`:(x.objection_within_15_days?` · raised ${x.days_after_delivery} days after delivery (valid objection)`:'')}${x.our_readings_within_spec===true?' · our final inspection within spec':''}${x.our_dispatch_record?` · our dispatch: ${esc(x.our_dispatch_record.count_check)}`:''}</span>`).join(''),
+    (f.short_payments||[]).map(x=>`<span class="b fix">Paid ${inr(x.paid)} for ${x.invoices.join(', ')}: ${inr(x.short)} short</span>`).join(''),
+    f.new_purchase_orders.map(p=>`<span class="b">New PO ${esc(p.no)} ${inr(p.value||0)}</span>`).join(''),
+    f.over_credit_limit?`<span class="b stop">Exposure ${inr(f.exposure_if_dispatched)} over limit ${inr(f.buyer.credit_limit)}</span>`:'',
+    f.advances_received.map(a=>`<span class="b ok">Advance ${inr(a.amount)} for ${esc(a.for)}</span>`).join('')].join('');
+  const chat = (b.chat||[]).map(m=>`<div class="m ${m.ours?'ours':''}"><div class="bub"><div class="meta">${m.date} ${m.time||''} · ${esc(m.from)}${m.intent?`<span class="intent">${m.intent} ${m.intent_score}</span>`:''}</div>${hl(m.text,m.spans)}
+     ${m.commitment&&m.commitment.english?`<div class="meta">→ ${esc(m.commitment.english)}${m.commitment.promised_date?` · date ${m.commitment.promised_date}`:''}</div>`:''}</div></div>`).join('');
+  return `<div class="card"><h2>${esc(f.buyer.name)}, ${esc(f.buyer.city)} <span class="risk ${riskOf(b)}">${riskOf(b)}</span></h2>
+    <div class="eng">${esc(f.buyer.contact)} · customer since ${f.buyer.since} · ${f.buyer.terms_days} days credit · limit ${inr(f.buyer.credit_limit)} · speaks ${esc(f.buyer.language)}</div>
+    <div class="badges">${facts}</div></div>
+   <div class="card"><h3>Today</h3><div class="eng">${esc(b.plan.summary)}</div>${(b.plan.actions||[]).map(a=>actionCard(b,a)).join('')||'Nothing to do.'}</div>
+   <div class="card"><h3>Ledger</h3>${inv}</div>
+   <div class="card chat"><h3>WhatsApp (yellow = what the small model pulled out)</h3>${chat||'<div class="eng">No chat.</div>'}
+     <div class="row"><input type="text" id="reply" placeholder="Paste the buyer's reply, in any language…"><button class="btn" id="rb" onclick="sendReply('${b.id}')">Buyer replied</button></div></div>`;
+}
+async function sendReply(id){
+  const t=document.getElementById('reply').value.trim(); if(!t) return;
+  const btn=document.getElementById('rb'); btn.disabled=true; btn.innerHTML='<span class="spin"></span> Reading and re-planning';
+  const r = await (await fetch('/api/reply',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({buyer:id,text:t})})).json();
+  const i=S.data.buyers.findIndex(b=>b.id===id); S.data.buyers[i]=r.buyer; S.data.usage=r.usage; render();
+}
+function bench(){
+  const b=S.data.bench; if(!b) return '';
+  const r=(k)=>`<tr><td>${k[0]}</td><td class="n">${b.summary.tagada[k[1]]}</td><td class="n">${b.summary.wrapper[k[1]]}</td></tr>`;
+  return `<div class="card"><h2>Why not just ask an LLM?</h2>
+  <p>The same ${b.buyers} buyers, the same raw paper, the same action menu, given to a plain LLM wrapper (${esc(b.llm_model)}). Both are scored by the same checks against an answer key written from the books.</p>
+  <table><tr><th></th><th class="n">Tagada</th><th class="n">LLM wrapper</th></tr>
+  ${[['Buyers handled right','buyers_handled_right'],['Required steps missed','missed_required_steps'],['Harmful actions (nudge on a promised day, chase a dispute, threaten)','harmful_actions'],['Numbers in messages that are not in the books','numbers_not_in_books'],['Wrong invoice balances','wrong_balances'],['Tone flags','tone_flags']].map(r).join('')}</table>
+  <div class="eng">${b.rows.map(x=>`<b>${esc(x.buyer)}</b>: wrapper chose ${esc((x.wrapper_actions||[]).join(', '))}${x.wrapper.missed.length?` · missed ${esc(x.wrapper.missed.join(', '))}`:''}${x.wrapper.harmful.length?` · harmful ${esc(x.wrapper.harmful.join(', '))}`:''}${x.wrapper.bad_numbers.length?` · ${esc(x.wrapper.bad_numbers.join('; '))}`:''}${(x.wrapper.balance_errors||[]).length?` · wrong balance ${esc(x.wrapper.balance_errors.join('; '))}`:''}`).join('<br>')}</div></div>`;
+}
+function how(){
+  const u=S.data.usage, m=u.sie.models, c=u.sie.calls;
+  const tr=S.data.trace.map(x=>JSON.stringify(x)).join('\n');
+  return `<div class="card"><h2>How Tagada decided</h2>
+  <p>Small models on the <b>Superlinked Inference Engine</b> do the reading, on a CPU laptop. The LLM only reasons where reading is not enough.</p>
+  <table><tr><th>Job</th><th>Model on SIE</th><th class="n">Calls</th></tr>
+  <tr><td>Pull invoice numbers, amounts, dates, PO refs from documents and chats (any script)</td><td>${m.extract}</td><td class="n">${(c.extract||0)+(c.extract_cached||0)}</td></tr>
+  <tr><td>Intent of each buyer message; tone guardrail on every draft</td><td>${m.classify}</td><td class="n">${(c.classify||0)+(c.classify_cached||0)}</td></tr>
+  <tr><td>Match bank narrations and documents to buyers and invoices</td><td>${m.score}</td><td class="n">${(c.score||0)+(c.score_cached||0)}</td></tr>
+  <tr><td>Resolve promise dates; choose action; draft in the buyer's language</td><td>${esc(u.llm_model)} (LLM)</td><td class="n">${u.llm.live+u.llm.cached}</td></tr></table>
+  <p class="usage">Rules engine first removes actions the facts forbid (no chasing a disputed amount, no nudge before a promised date, hold dispatch only when a new PO breaks the credit limit). Every draft is checked: each number must exist in the books, each invoice must be real, tone must read polite. A failed draft is rewritten once, then held for the owner.</p></div>
+  ${bench()}
+  <div class="card"><h3>Trace</h3><div class="trace">${esc(tr)}</div></div>`;
+}
+load();
+</script>
+</body>
+</html>
