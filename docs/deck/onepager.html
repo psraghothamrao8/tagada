@@ -2,9 +2,9 @@
 <html><head><meta charset="utf-8"><title>Tagada one-pager</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-@page{size:A4;margin:14mm}
-body{font:10.5pt/1.45 Inter,sans-serif;color:#1f1a17;margin:0}
-h1{font:700 30pt Fraunces,serif;color:#8f1d21;margin:0}h2{font:700 12.5pt Fraunces,serif;color:#8f1d21;margin:12px 0 4px}
+@page{size:A4;margin:10mm}
+body{font:9.4pt/1.38 Inter,sans-serif;color:#1f1a17;margin:0}
+h1{font:700 26pt Fraunces,serif;color:#8f1d21;margin:0}h2{font:700 12.5pt Fraunces,serif;color:#8f1d21;margin:12px 0 4px}
 .tag{font-size:12pt;margin:2px 0 10px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 ul{margin:0;padding-left:16px}li{margin:2px 0}.bar{height:4px;background:#d4a24c;margin:8px 0 10px}
 .small{font-size:9pt;color:#6f655c}
@@ -19,7 +19,7 @@ ul{margin:0;padding-left:16px}li{margin:2px 0}.bar{height:4px;background:#d4a24c
 <li>An estimated ₹7 to 8 lakh crore is owed to Indian MSMEs in delayed payments (GAME 2024; MSME white paper 2026).</li>
 <li>Owners chase money by hand across WhatsApp, phone and email, in several languages, matching UPI/NEFT narrations to invoices from memory.</li>
 <li>Promises are forgotten, disputes are chased like debts, and new orders are dispatched to buyers already over their limit.</li>
-<li>MSMED Act rights (payment in 45 days, interest at 3x bank rate) and Income Tax s.43B(h) go unused because asking feels risky.</li>
+<li>MSMED Act rights (payment in 45 days, interest at 3x bank rate) and Income Tax s.43B(h) (now s.37(2)(g) of the 2025 Act) go unused because asking feels risky.</li>
 </ul>
 <h2>Solution</h2>
 <p>Tagada reads the paper the owner already has (invoices, POs, accounts emails, WhatsApp exports, bank statement), rebuilds the books and a promise ledger, and every morning proposes one step per buyer: wait, thank, remind, resolve a dispute, resend documents, hold dispatch, or have the owner call. Drafts are in the buyer's language and script. The owner approves; nothing is sent automatically.</p>
@@ -33,6 +33,8 @@ ul{margin:0;padding-left:16px}li{margin:2px 0}.bar{height:4px;background:#d4a24c
 <li>Rules engine removes forbidden actions before any LLM reasoning.</li>
 <li>LLM (Gemini Flash) only resolves dates and drafts messages: about 9 calls for a whole day's books.</li>
 <li>Guardrails: every number must exist in the books, every invoice must be real, tone must read polite.</li>
+<li>Checks rejection debit notes against our own dispatch and final-inspection log, and the MSMED 15-day objection clock.</li>
+<li>On the demo books it handled 8 of 8 buyers right; a plain LLM wrapper given the same paper handled 5.</li>
 </ul>
 <h2>What makes it unique</h2>
 <ul>
@@ -46,5 +48,5 @@ ul{margin:0;padding-left:16px}li{margin:2px 0}.bar{height:4px;background:#d4a24c
 <p>Pilot with 5 to 10 units via MAGIC; Tally/Busy import; WhatsApp Business API sends; Marathi voice follow-up; MSME Samadhaan draft for escalations.</p>
 </div>
 </div>
-<p class="small">Founder: P S Raghotham Rao, AI engineer, Bengaluru. All data in the prototype is invented sample data.</p>
+<p class="small">Team: P S Raghotham Rao, founder (Senior AI Engineer, Bengaluru); Pavithra R, co-founder (operations and customer research). All data in the prototype is invented sample data.</p>
 </body></html>

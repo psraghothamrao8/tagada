@@ -113,7 +113,8 @@ def read_docs(biz: dict, trace: list) -> tuple[list, list, list, list]:
             meas = re.search(r"measured\s*([\d.]+)", text)
             spec = re.search(r"specification\s*([\d.]+)\s*\+/-\s*([\d.]+)", text)
             lot = re.search(r"\bL-\d{4}-[A-Z]\b", g("lot number") or text)
-            rec.update(type="debit_note", no=g("debit note number") or None, date=date(text),
+            dnno = re.search(r"Debit Note No:\s*(\S+)", text)
+            rec.update(type="debit_note", no=dnno.group(1) if dnno else (g("debit note number") or None), date=date(text),
                        invoice=INV_RE.search(g("invoice number") or text).group(0),
                        lot=lot.group(0) if lot else None,
                        rejected_qty=int(qty.group(1)) if qty else None,

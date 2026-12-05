@@ -1,4 +1,6 @@
 *.log
+docs/deck/_*.html
+docs/img/_*.png
 __pycache__/
 .env
 _*.py

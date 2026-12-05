@@ -23,10 +23,10 @@ img.shot{width:100%;border-radius:12px;border:1px solid var(--line);box-shadow:0
 </style></head><body>
 
 <section class="s red" data-n="1">
-  <div class="k">AIMM 2026 · AI for Manufacturing and Mankind · MVP Stage</div>
+  <div class="k">KICKER</div>
   <h1>Tagada</h1>
   <div class="lead">The polite, persistent receivables agent for Indian MSME manufacturers.<br>It reads WhatsApp, invoices and the bank statement in the buyer's language, and tells the owner every morning whom to follow up, how, and why.</div>
-  <p style="margin-top:60px;font-size:20px">P S Raghotham Rao · AI engineer, Bengaluru<br><span style="opacity:.8">Working prototype · open source · runs on a CPU laptop</span></p>
+  <p style="margin-top:60px;font-size:20px">TEAM_LINE<br><span style="opacity:.8">Working prototype · open source · runs on a CPU laptop</span></p>
 </section>
 
 <section class="s" data-n="2">
@@ -47,7 +47,7 @@ img.shot{width:100%;border-radius:12px;border:1px solid var(--line);box-shadow:0
       <b>What it costs a micro manufacturer</b>
       <ul>
         <li>Working capital borrowed at high interest to cover buyers' delays.</li>
-        <li>Rights under the MSMED Act 2006 (payment in 45 days, interest at 3x the bank rate) and Income Tax s.43B(h) are rarely used, because asking feels risky.</li>
+        <li>Rights under the MSMED Act 2006 (payment in 45 days, interest at 3x the bank rate) and Income Tax s.43B(h) (now s.37(2)(g) of the Income-tax Act 2025) are rarely used, because asking feels risky.</li>
         <li>Hours of the owner's day, every day.</li>
       </ul>
     </div>
@@ -76,6 +76,22 @@ img.shot{width:100%;border-radius:12px;border:1px solid var(--line);box-shadow:0
 </section>
 
 <section class="s" data-n="5">
+  <div class="k">From the factory floor</div>
+  <h2>It checks a rejection against our own QC record before anyone argues</h2>
+  <div class="grid">
+    <div>
+      <ul style="font-size:19px">
+        <li>A buyer's debit note says 120 bushes were rejected for OD 25.05 mm. Tagada matches the lot (L-1041-B) to our dispatch and final-inspection log: 50 samples at 24.98 to 25.01 mm on a calibrated gauge.</li>
+        <li>It checks the objection clock: raised 10 days after delivery, so it is valid under the MSMED Act and pauses only the disputed ₹7,080, not the ₹2,28,920 that is undisputed.</li>
+        <li>Another buyer claims 200 pieces short 47 days after delivery. Our log shows 40 sealed boxes of 50. Tagada shares the record, asks for the GRN, and asks for the undisputed ₹1,27,440.</li>
+        <li>A new urgent PO from a buyer already over the limit is flagged to dispatch before the truck leaves.</li>
+      </ul>
+    </div>
+    <img class="shot" src="shot_patil.png" style="max-height:470px;object-fit:cover;object-position:top">
+  </div>
+</section>
+
+<section class="s" data-n="6">
   <div class="k">How it works</div>
   <h2>Small models read. Rules decide what is allowed. An LLM writes.</h2>
   <div class="flow">
@@ -90,7 +106,21 @@ img.shot{width:100%;border-radius:12px;border:1px solid var(--line);box-shadow:0
   <p class="muted" style="margin-top:24px;font-size:17px">Small models run on the open-source Superlinked Inference Engine on an ordinary CPU laptop: GLiNER-multi (extraction), GLiClass-multilang (intent and tone), Jina multilingual reranker (matching). One day for the demo business: about 100 small-model reads and 9 LLM calls.</p>
 </section>
 
-<section class="s" data-n="6">
+<section class="s" data-n="7">
+  <div class="k">Why not just ask an LLM?</div>
+  <h2>Same paper, same menu, two agents</h2>
+  <table style="font-size:20px">
+    <tr><th>On 8 buyers of the demo business</th><th>Tagada</th><th>Plain LLM wrapper</th></tr>
+    <tr><td>Buyers handled right</td><td><b>BENCH_T_OK / 8</b></td><td>BENCH_W_OK / 8</td></tr>
+    <tr><td>Required steps missed</td><td>BENCH_T_MISS</td><td>BENCH_W_MISS</td></tr>
+    <tr><td>Harmful actions (nudging on a promised day, chasing a dispute)</td><td>BENCH_T_HARM</td><td>BENCH_W_HARM</td></tr>
+    <tr><td>Invoice balances wrong (lump sums, bounced cheques, debit notes)</td><td>BENCH_T_BAL</td><td>BENCH_W_BAL</td></tr>
+    <tr><td>Numbers in messages that are not in the books</td><td>BENCH_T_NUM</td><td>BENCH_W_NUM</td></tr>
+  </table>
+  <p class="muted" style="font-size:17px">Both are scored by the same deterministic checks against an answer key written from the books. Reproduce with <code>python -m tagada.bench</code>.</p>
+</section>
+
+<section class="s" data-n="8">
   <div class="k">Why it is different</div>
   <h2>Built for how Indian B2B credit actually works</h2>
   <div class="g3">
@@ -103,7 +133,7 @@ img.shot{width:100%;border-radius:12px;border:1px solid var(--line);box-shadow:0
   </div>
 </section>
 
-<section class="s" data-n="7">
+<section class="s" data-n="9">
   <div class="k">Customers and model</div>
   <h2>Who pays, and how it reaches them</h2>
   <div class="grid">
@@ -118,15 +148,15 @@ img.shot{width:100%;border-radius:12px;border:1px solid var(--line);box-shadow:0
   </div>
 </section>
 
-<section class="s red" data-n="8">
+<section class="s red" data-n="10">
   <div class="k">Next 90 days</div>
   <h2 style="color:#fff">From prototype to pilot</h2>
   <ul style="font-size:22px">
-    <li>Pilot with 5 to 10 manufacturing units through MAGIC: real (consented) WhatsApp and bank exports.</li>
+    <li>Pilot with 5 to 10 manufacturing units in Chhatrapati Sambhajinagar's MIDC clusters: real (consented) WhatsApp and bank exports.</li>
     <li>Import from Tally and Busy; WhatsApp Business API for approved sends; voice follow-up in Marathi.</li>
     <li>MSME Samadhaan application draft for invoices the owner chooses to escalate.</li>
   </ul>
-  <p style="margin-top:40px;font-size:20px">Asking MAGIC for: virtual incubation, introductions to pilot units, and mentoring on go-to-market.</p>
+  <p style="margin-top:40px;font-size:20px">ASK_LINE</p>
   <p style="opacity:.85;font-size:16px">Code: github.com/psraghothamrao8/tagada</p>
 </section>
 </body></html>
