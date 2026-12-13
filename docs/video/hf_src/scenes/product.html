@@ -1,0 +1,111 @@
+<template>
+[[BASE]]
+<style>
+#pd-live{left:110px;top:70px;background:#1b1512;color:#fbf6ec;display:flex;align-items:center;gap:14px}
+#pd-live i{width:16px;height:16px;border-radius:50%;background:#ff4545;display:inline-block}
+.pd-img{position:absolute;border-radius:14px;box-shadow:0 24px 60px rgba(60,40,20,.28);border:1px solid #e6dccb;background:#fff}
+.pd-call{position:absolute;padding:10px 22px;border-radius:14px;background:#8f1d21;color:#fff;font:700 25px Inter;box-shadow:0 12px 26px rgba(0,0,0,.28);white-space:nowrap}
+.pd-call:before{content:"";position:absolute;left:-14px;top:50%;margin-top:-9px;border:9px solid transparent;border-right:14px solid #8f1d21;border-left:0}
+#pd-send{left:1500px;top:560px;padding:20px 40px;border-radius:16px;background:#8f1d21;color:#fff;font:700 34px Inter;box-shadow:0 14px 30px rgba(143,29,33,.4)}
+#pd-toast{left:1500px;top:670px;padding:14px 26px;border-radius:40px;background:#3b9b57;color:#fff;font:700 26px Inter}
+#pd-cursor{left:1480px;top:900px;width:46px;height:46px}
+.pd-hl{background:linear-gradient(transparent 60%,rgba(212,162,76,0) 60%);}
+.pd-chip{position:absolute;padding:12px 24px;border-radius:14px;background:#d4a24c;color:#1b1512;font:800 34px Inter;box-shadow:0 10px 22px rgba(0,0,0,.25)}
+.pd-tl{position:absolute;left:46px;right:46px;top:300px;height:8px;border-radius:4px;background:#e6dccb}
+.pd-dot{position:absolute;top:286px;width:36px;height:36px;border-radius:50%;background:#fff;border:8px solid #8f1d21}
+</style>
+<div id="root" data-composition-id="product" data-width="1920" data-height="1080">
+<div id="pd-wrap" class="abs" style="inset:0">
+  <div id="pd-live" class="pill">Real product · running now</div>
+  <div id="pd-stage" class="abs" style="left:0;top:0;width:1920px;height:1080px;transform-origin:0 0">
+    <img id="pd-tiles" class="pd-img" src="assets/shots/tiles.png" style="left:110px;top:170px;width:1700px;height:154px">
+    <img id="pd-patil" class="pd-img" src="assets/shots/patil.png" style="left:410px;top:380px;width:1100px;height:424px">
+    <img id="pd-lak" class="pd-img" src="assets/shots/lakshmi.png" style="left:410px;top:380px;width:1100px;height:398px">
+    <div id="pd-c1" class="pd-call" style="left:1070px;top:456px">Marathi, his own language</div>
+    <div id="pd-c2" class="pd-call" style="left:700px;top:640px">Every number checked</div>
+    <div id="pd-c3" class="pd-call" style="left:1050px;top:470px">A call script for Anil</div>
+  </div>
+  <div id="pd-send" class="abs">Open in WhatsApp ➤</div>
+  <div id="pd-toast" class="abs">Sent ✓  Anil approved it</div>
+  <svg id="pd-cursor" class="abs" viewBox="0 0 46 46"><path d="M6 4 L6 38 L16 29 L23 44 L31 40 L24 26 L38 26Z" fill="#1b1512" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg>
+  <!-- chat reply -->
+  <div id="pd-chat" class="card" style="left:300px;top:170px;width:820px;height:600px;overflow:hidden;background:#efe7d6">
+    <div style="height:90px;background:#075e54;color:#fff;font:700 32px Inter;padding:26px 30px">Sharma Engineering · WhatsApp</div>
+    <div class="abs" style="left:30px;top:130px;width:500px;padding:16px 22px;border-radius:20px;background:#fff;font:500 24px/1.3 Inter;color:#6f655c">Namaste Rakeshji, invoice 1038 ka payment pending hai.</div>
+    <div class="abs" style="left:150px;top:260px;width:640px;padding:22px 26px;border-radius:22px;background:#dcf8c6;font:500 33px/1.35 Inter;box-shadow:0 4px 10px rgba(0,0,0,.12)">
+      <div style="overflow:hidden"><div id="pd-t1" style="white-space:nowrap;clip-path:inset(0 100% 0 0)">Bhai <span id="pd-a1" class="pd-hl">1,27,000</span> ka RTGS</div></div>
+      <div style="overflow:hidden"><div id="pd-t2" style="white-space:nowrap;clip-path:inset(0 100% 0 0)"><span id="pd-a2" class="pd-hl">10 tarikh</span> ko pakka kar denge,</div></div>
+      <div style="overflow:hidden"><div id="pd-t3" style="white-space:nowrap;clip-path:inset(0 100% 0 0)">thoda sa delay ho gaya.</div></div>
+    </div>
+    <div id="pd-ul1" class="abs" style="left:236px;top:309px;width:0;height:30px;background:rgba(212,162,76,.6);border-radius:6px"></div>
+  </div>
+  <div id="pd-book" class="card" style="left:1250px;top:180px;width:580px;height:620px;background:#fbf6ec">
+    <div class="abs" style="left:46px;top:34px;font:700 22px Inter;letter-spacing:4px;color:#8f1d21">PROMISE BOOK</div>
+    <div class="abs serif" style="left:46px;top:70px;font-size:48px">Sharma Engineering</div>
+    <div id="pd-bs1" class="abs" style="left:46px;top:150px;width:240px;height:70px;border:3px dashed #d4a24c;border-radius:14px"></div>
+    <div id="pd-bs2" class="abs" style="left:310px;top:150px;width:220px;height:70px;border:3px dashed #d4a24c;border-radius:14px"></div>
+    <div class="pd-tl"></div>
+    <div class="pd-dot" style="left:40px;border-color:#6f655c"></div><div class="abs" style="left:30px;top:340px;font:600 22px Inter;color:#6f655c">7 Dec · today</div>
+    <div id="pd-dot2" class="pd-dot" style="left:470px"></div><div class="abs" style="left:440px;top:340px;font:700 22px Inter;color:#8f1d21">10 Dec</div>
+    <div id="pd-me" class="abs" style="left:34px;top:262px;width:60px;height:60px;border-radius:50%;background:#d4a24c"></div>
+    <div id="pd-state" class="abs" style="left:46px;top:430px;width:488px;padding:20px 28px;border-radius:16px;background:#ffe3df;color:#a3262b;font:700 34px Inter">Plan: nudge today?</div>
+    <div id="pd-state2" class="abs" style="left:46px;top:430px;width:488px;padding:20px 28px;border-radius:16px;background:#e1f3e4;color:#2f6b45;font:700 34px Inter">Plan: wait until 10 Dec</div>
+    <div id="pd-nag" class="abs serif" style="left:110px;top:520px;font-size:60px;color:#8f1d21;border:8px solid #8f1d21;border-radius:14px;padding:0 22px;white-space:nowrap">NO NAGGING</div>
+  </div>
+  <div id="pd-chip1" class="pd-chip" data-layout-allow-overlap style="left:520px;top:430px">₹1,27,000</div>
+  <div id="pd-chip2" class="pd-chip" data-layout-allow-overlap style="left:520px;top:430px">10 Dec</div>
+  <div id="pd-anilbox" class="abs" style="left:70px;top:640px;width:360px;height:405px">[[ANIL:pd]]</div>
+</div>
+<script>
+[[JS]]
+MARK();
+tl.set('#pd-stage',{x:0,y:0,scale:1},0);
+tl.set('#pd-anilbox',{transformOrigin:'0% 100%'},0);
+const CAM=(t,cx,cy,S,d=1.1)=>tl.to('#pd-stage',{x:960-S*cx,y:540-S*cy,scale:S,duration:d,ease:'power3.inOut'},t);
+IN('#pd-live',{{12:real}},{y:-20});
+IN('#pd-tiles',{{12:Anil}},{y:-60,d:.9});CAM({{12:Anil}},960,440,1.22,1.3);
+IN('#pd-patil',{{12:list-0.5}},{y:140,d:1.0});
+// line 13: Patil message, then Lakshmi call script, then tap send
+CAM({{13:Patil-0.2}},900,520,1.7);
+IN('#pd-c1',{{13:Marathi}},{x:40,y:0});
+IN('#pd-c2',{{13:Marathi+1.8}},{x:40,y:0});
+tl.to('#pd-patil',{x:-120,autoAlpha:0,filter:'blur(10px)',duration:.5,ease:'power3.in'},{{13:Lakshmi-0.45}});
+OUT(['#pd-c1','#pd-c2'],{{13:Lakshmi-0.5}},{d:.25});
+CAM({{13:Lakshmi-0.4}},750,530,1.0,.7);
+IN('#pd-lak',{{13:Lakshmi-0.1}},{x:100,y:0,d:.8});
+CAM({{13:script-0.2}},900,530,1.7,1.0);
+IN('#pd-c3',{{13:script}},{x:40,y:0});
+CAM({{13:Anil}},960,540,1.0,.8);
+OUT('#pd-c3',{{13:Anil-0.2}},{d:.25});
+IN('#pd-send',{{13:Anil}},{y:30});
+tl.fromTo('#pd-cursor',{autoAlpha:0,x:0,y:0},{autoAlpha:1,x:50,y:-300,duration:.9,ease:'power2.inOut'},{{13:taps-0.9}});
+tl.to('#pd-send',{scale:.93,duration:.1,yoyo:true,repeat:1},{{13:taps+0.2}});
+IN('#pd-toast',{{13:taps+0.3}},{y:20,d:.4});
+// line 14: Sharma replies in Hinglish
+OUT(['#pd-stage','#pd-send','#pd-toast','#pd-cursor'],{{14-0.1}},{d:.35});
+tl.fromTo('#pd-anilbox',{autoAlpha:0,scale:.1},{autoAlpha:1,scale:.62,duration:.7,ease:'back.out(1.8)'},{{14:buyer}});
+IN('#pd-chat',{{14:replies-0.2}},{x:-60,y:30,d:.8});
+tl.to('#pd-t1',{clipPath:'inset(0 0% 0 0)',duration:1.5,ease:'steps(22)'},{{14:Sharma}});
+tl.to('#pd-t2',{clipPath:'inset(0 0% 0 0)',duration:1.7,ease:'steps(26)'},{{14:Sharma}}+1.5);
+tl.to('#pd-t3',{clipPath:'inset(0 0% 0 0)',duration:1.4,ease:'steps(22)'},{{14:Sharma}}+3.2);
+MOOD('pd','s',{{14:Hinglish}});
+// line 15: picks out amount + date -> promise book
+IN('#pd-book',{{15-0.1}},{x:90,y:0,d:.9});
+tl.to('#pd-ul1',{width:150,duration:.4,ease:'power2.out'},{{15:amount}});
+tl.to('#pd-a1',{backgroundImage:'linear-gradient(transparent 55%,rgba(212,162,76,.7) 55%)',duration:.01},{{15:amount}});
+tl.to('#pd-a2',{backgroundImage:'linear-gradient(transparent 55%,rgba(212,162,76,.7) 55%)',duration:.01},{{15:date}});
+tl.fromTo('#pd-chip1',{autoAlpha:0,x:0,y:0,scale:.6},{autoAlpha:1,x:0,y:0,scale:1,duration:.3},{{15:amount}});
+tl.to('#pd-chip1',{x:786,y:-92,duration:.9,ease:'power3.inOut'},{{15:amount+0.45}});
+tl.fromTo('#pd-chip2',{autoAlpha:0,x:0,y:60,scale:.6},{autoAlpha:1,x:0,y:60,scale:1,duration:.3},{{15:date}});
+tl.to('#pd-chip2',{x:1050,y:-92,duration:.9,ease:'power3.inOut'},{{15:date+0.45}});
+tl.fromTo('#pd-state',{autoAlpha:0},{autoAlpha:1,duration:.3},{{15:saves}});
+tl.fromTo('#pd-state2',{autoAlpha:0,y:20},{autoAlpha:1,y:0,duration:.4,ease:'back.out(2)'},{{15:changes}});
+tl.to('#pd-state',{autoAlpha:0,duration:.2},{{15:changes}});
+tl.to('#pd-me',{x:432,duration:1.4,ease:'power2.inOut'},{{15:Wait}});
+POP('#pd-nag',{{15:nagging-0.1}},{from:3,r:-5,r0:-2,d:.35,e:'power4.in'});
+SHAKE('#pd-nag',{{15:nagging+0.3}},8,8);
+EXIT('#pd-wrap',{{EXIT}});
+window.__timelines["product"]=tl;
+</script>
+</div>
+</template>

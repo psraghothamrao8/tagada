@@ -1,0 +1,118 @@
+<template>
+[[BASE]]
+<style>
+#vs-hn{left:680px;top:84px;width:560px}#vs-ht{left:1290px;top:84px;width:540px}
+.vs-h{position:absolute;height:92px;border-radius:20px;font:700 40px Fraunces,Inter,serif;display:flex;align-items:center;padding-left:28px}
+.vs-face{width:130px;height:130px}
+</style>
+<div id="root" data-composition-id="vs" data-width="1920" data-height="1080">
+<div id="vs-wrap" class="abs" style="inset:0">
+  <!-- intro: the dumb robot sends the same reminder to everyone -->
+  <div id="vs-intro">
+    <div class="abs" style="left:190px;top:300px;width:340px;height:390px;transform-origin:0 0">[[BOT:vi]]</div>
+    <div id="vs-cal" class="card" style="left:260px;top:560px;width:200px;height:150px;overflow:hidden;background:#fbf6ec"><div style="background:#8f1d21;color:#fff;font:700 20px Inter;letter-spacing:3px;text-align:center;padding:8px">DUE DATE</div><div class="serif" style="font-size:46px;text-align:center;margin-top:20px">TODAY</div></div>
+    <div id="vs-tag" class="pill" style="left:200px;top:250px;background:#1b1512;color:#fbf6ec">Normal billing app</div>
+    <div id="vs-pl1" class="bub" style="left:560px;top:380px;width:360px;padding:12px 22px;font:800 30px Inter;color:#d33;background:#fff;border-color:#e6b0aa;text-align:center">PAY NOW!</div>
+    <div id="vs-pl2" class="bub" style="left:560px;top:380px;width:360px;padding:12px 22px;font:800 30px Inter;color:#d33;background:#fff;border-color:#e6b0aa;text-align:center">PAY NOW!</div>
+    <div id="vs-pl3" class="bub" style="left:560px;top:380px;width:360px;padding:12px 22px;font:800 30px Inter;color:#d33;background:#fff;border-color:#e6b0aa;text-align:center">PAY NOW!</div>
+    <div class="abs" style="left:1330px;top:190px">[[FACE:vf1:#f2c9a0]]</div>
+    <div class="abs" style="left:1500px;top:400px">[[FACE:vf2:#e3b185]]</div>
+    <div class="abs" style="left:1330px;top:610px">[[FACE:vf3:#f6d3b0]]</div>
+    <div id="vs-same" class="serif abs" style="left:560px;top:820px;font-size:70px;color:#1b1512;white-space:nowrap">Same message. To everyone.</div>
+  </div>
+  <!-- comparison table -->
+  <div id="vs-hn" class="vs-h" style="background:#1b1512;color:#fbf6ec">Normal billing app</div>
+  <div id="vs-ht" class="vs-h" style="background:#8f1d21;color:#fff">Tagada</div>
+  <div id="vs-ra" class="abs" style="left:0;right:0;top:215px;height:168px">
+    <div id="vs-sa" class="bub" style="left:90px;top:6px;width:540px;font-size:30px"><small>Patil · WhatsApp</small>“I’ll pay today.”</div>
+    <div id="vs-na" class="card" style="left:680px;top:6px;width:560px;height:156px;background:#efe9df;border-color:#d9cfbf">
+      <div class="abs" style="left:18px;top:20px;width:100px;height:110px;transform-origin:0 0">[[BOT:vba]]</div>
+      <div id="vs-spa" class="abs" style="left:130px;top:12px;background:#fff;border-radius:14px;padding:6px 14px;font:700 19px Inter;color:#6f655c;border:2px solid #cfc3b0">BEEP. PAY NOW!</div>
+      <div class="abs" style="left:136px;top:70px;width:340px;font:600 27px/1.2 Inter;color:#4a4036">Sends “PAYMENT OVERDUE!” anyway</div>
+      <div class="abs" style="right:20px;top:34px;font:800 64px Inter;color:#c43;">✗</div>
+    </div>
+    <div id="vs-ta" class="card" style="left:1290px;top:6px;width:540px;height:156px;background:#8f1d21;border-color:#8f1d21;color:#fff">
+      <div class="abs" style="left:26px;top:30px;width:480px;font:700 31px/1.2 Inter">Waits. No reminder today.</div>
+      <div id="vs-cka" class="abs" style="right:20px;top:14px;font:800 56px Inter;color:#d4a24c">✓</div>
+    </div>
+  </div>
+  <div id="vs-rb" class="abs" style="left:0;right:0;top:407px;height:168px">
+    <div id="vs-sb" class="bub" style="left:90px;top:6px;width:540px;font-size:30px"><small>Patil · debit note</small>“120 parts were faulty.”</div>
+    <div id="vs-nb" class="card" style="left:680px;top:6px;width:560px;height:156px;background:#efe9df;border-color:#d9cfbf">
+      <div class="abs" style="left:18px;top:20px;width:100px;height:110px;transform-origin:0 0">[[BOT:vbb]]</div>
+      <div id="vs-spb" class="abs" style="left:130px;top:12px;background:#fff;border-radius:14px;padding:6px 14px;font:700 19px Inter;color:#6f655c;border:2px solid #cfc3b0">BEEP. PAY EVERYTHING!</div>
+      <div class="abs" style="left:136px;top:70px;width:340px;font:600 27px/1.2 Inter;color:#4a4036">Chases the full amount</div>
+      <div class="abs" style="right:20px;top:34px;font:800 64px Inter;color:#c43;">✗</div>
+    </div>
+    <div id="vs-tb" class="card" style="left:1290px;top:6px;width:540px;height:156px;background:#8f1d21;border-color:#8f1d21;color:#fff">
+      <div class="abs" style="left:26px;top:30px;width:480px;font:700 31px/1.2 Inter">Checks Anil’s quality records. Asks only for the undisputed ₹2,28,920.</div>
+      <div id="vs-ckb" class="abs" style="right:20px;top:14px;font:800 56px Inter;color:#d4a24c">✓</div>
+    </div>
+  </div>
+  <div id="vs-rc" class="abs" style="left:0;right:0;top:599px;height:168px">
+    <div id="vs-sc" class="bub" style="left:90px;top:6px;width:540px;font-size:30px"><small>Lakshmi · bank</small>Cheque bounced. No reply.</div>
+    <div id="vs-nc" class="card" style="left:680px;top:6px;width:560px;height:156px;background:#efe9df;border-color:#d9cfbf">
+      <div class="abs" style="left:18px;top:20px;width:100px;height:110px;transform-origin:0 0">[[BOT:vbc]]</div>
+      <div id="vs-spc" class="abs" style="left:130px;top:12px;background:#fff;border-radius:14px;padding:6px 14px;font:700 19px Inter;color:#6f655c;border:2px solid #cfc3b0">BEEP. SAME REMINDER!</div>
+      <div class="abs" style="left:136px;top:70px;width:340px;font:600 27px/1.2 Inter;color:#4a4036">Sends the same reminder again</div>
+      <div class="abs" style="right:20px;top:34px;font:800 64px Inter;color:#c43;">✗</div>
+    </div>
+    <div id="vs-tc" class="card" style="left:1290px;top:6px;width:540px;height:156px;background:#8f1d21;border-color:#8f1d21;color:#fff">
+      <div class="abs" style="left:26px;top:30px;width:480px;font:700 31px/1.2 Inter">Tells Anil: call her yourself.</div>
+      <div id="vs-ckc" class="abs" style="right:20px;top:14px;font:800 56px Inter;color:#d4a24c">✓</div>
+    </div>
+  </div>
+  <div id="vs-rd" class="abs" style="left:0;right:0;top:791px;height:168px">
+    <div id="vs-sd" class="bub" style="left:90px;top:6px;width:540px;font-size:30px"><small>Singh · new order</small>Wants more, but owes ₹1,65,200.</div>
+    <div id="vs-nd" class="card" style="left:680px;top:6px;width:560px;height:156px;background:#efe9df;border-color:#d9cfbf">
+      <div class="abs" style="left:18px;top:20px;width:100px;height:110px;transform-origin:0 0">[[BOT:vbd]]</div>
+      <div id="vs-spd" class="abs" style="left:130px;top:12px;background:#fff;border-radius:14px;padding:6px 14px;font:700 19px Inter;color:#6f655c;border:2px solid #cfc3b0">BEEP. SHIP IT!</div>
+      <div class="abs" style="left:136px;top:70px;width:340px;font:600 27px/1.2 Inter;color:#4a4036">Doesn’t notice. Ships it.</div>
+      <div class="abs" style="right:20px;top:34px;font:800 64px Inter;color:#c43;">✗</div>
+    </div>
+    <div id="vs-td" class="card" style="left:1290px;top:6px;width:540px;height:156px;background:#8f1d21;border-color:#8f1d21;color:#fff">
+      <div class="abs" style="left:26px;top:30px;width:480px;font:700 31px/1.2 Inter">Hold the dispatch.</div>
+      <div id="vs-ckd" class="abs" style="right:20px;top:14px;font:800 56px Inter;color:#d4a24c">✓</div>
+    </div>
+  </div>
+</div>
+<script>
+[[JS]]
+MARK();
+tl.set(['#vs-intro svg#vi-bot'],{transformOrigin:'0 0'},0);
+// intro
+tl.fromTo('#vi-bot',{scale:1.6},{scale:3.1,duration:.01},0);
+IN('#vs-tag',{{7:normal-0.1}},{y:20});
+tl.fromTo('#vi-bot',{autoAlpha:0,x:-200},{autoAlpha:1,x:0,duration:.8,ease:'back.out(1.4)'},{{7:normal-0.2}});
+tl.fromTo('#vs-cal',{autoAlpha:0,scale:.3,rotation:-12},{autoAlpha:1,scale:1,rotation:-4,duration:.6,ease:'back.out(2)'},{{7:due}});
+tl.fromTo(['#vf1','#vf2','#vf3'],{autoAlpha:0,scale:.3},{autoAlpha:1,scale:1,duration:.5,stagger:.12,ease:'back.out(2)'},{{7:everyone-1.6}});
+[['#vs-pl1',760,-190],['#vs-pl2',900,20],['#vs-pl3',760,230]].forEach((p,i)=>{const t={{7:sends}}+i*0.45;
+  tl.fromTo(p[0],{autoAlpha:0,x:0,y:0,rotation:0,scale:.6},{autoAlpha:1,x:p[1],y:p[2],rotation:i%2?8:-8,scale:1,duration:.7,ease:'power2.out'},t);
+  tl.to(p[0],{autoAlpha:0,scale:.3,duration:.2},t+.8);
+  const f=['#vf1','#vf2','#vf3'][i];
+  tl.to(f+'-h',{opacity:0,duration:.1},t+.7);tl.to([f+'-g',f+'-b'],{opacity:1,duration:.1},t+.7);
+  SHAKE(f,t+.75,8,8,.04);});
+IN('#vs-same',{{7:same}},{y:30});
+OUT('#vs-intro',{{8-0.25}},{y:-30,d:.35});
+// table header
+IN('#vs-hn',{{8-0.1}},{y:-30});IN('#vs-ht',{{8-0.0}},{y:-30});
+const row=(k,tS,tN,tT,tShake)=>{
+  tl.fromTo('#vs-s'+k,{autoAlpha:0,x:-120,filter:'blur(10px)'},{autoAlpha:1,x:0,filter:'blur(0px)',duration:.7,ease:'expo.out'},tS);
+  tl.fromTo('#vs-n'+k,{autoAlpha:0,y:-50,filter:'blur(8px)'},{autoAlpha:1,y:0,filter:'blur(0px)',duration:.55,ease:'bounce.out'},tN);
+  tl.fromTo('#vs-sp'+k,{scale:.2,autoAlpha:0,transformOrigin:'0 100%'},{scale:1,autoAlpha:1,duration:.4,ease:'back.out(2.5)'},tN+0.3);
+  SHAKE('#vs-sp'+k,tShake,5,8);
+  tl.fromTo('#vs-t'+k,{autoAlpha:0,clipPath:'inset(0 100% 0 0 round 22px)'},{autoAlpha:1,clipPath:'inset(0 0% 0 0 round 22px)',duration:.7,ease:'power3.out'},tT);
+  tl.fromTo('#vs-ck'+k,{scale:0,rotation:-40},{scale:1,rotation:0,duration:.5,ease:'back.out(3)'},tT+.45);
+};
+row('a',{{8:Patil}},{{8:normal}},{{8:Tagada}},{{8:nags}});
+tl.to('#vs-ra',{opacity:.42,duration:.4},{{9:Patil-0.1}});
+row('b',{{9:Patil}},{{9:faulty+0.4}},{{9:checks}},{{9:faulty+1.0}});
+tl.to('#vs-rb',{opacity:.42,duration:.4},{{10:Lakshmi-0.1}});
+row('c',{{10:Lakshmi}},{{10:bounced}},{{10:tells}},{{10:bounced+0.6}});
+tl.to('#vs-rc',{opacity:.42,duration:.4},{{11:Singh-0.1}});
+row('d',{{11:Singh}},{{11:already}},{{11:Tagada}},{{11:already+0.6}});
+EXIT('#vs-wrap',{{EXIT}});
+window.__timelines["vs"]=tl;
+</script>
+</div>
+</template>

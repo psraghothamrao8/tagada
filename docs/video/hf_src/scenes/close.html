@@ -1,0 +1,52 @@
+<template>
+[[BASE]]
+<style>
+#cl-a{left:900px;top:190px;font:700 60px/1.15 Fraunces,Inter,serif;color:#9a8f83;white-space:nowrap}
+#cl-a s{text-decoration-color:#8f1d21;text-decoration-thickness:6px}
+#cl-b{left:900px;top:290px;font:700 100px/1.06 Fraunces,Inter,serif;color:#8f1d21;width:980px}
+#cl-tag{left:906px;top:620px;font:600 44px Inter;color:#1b1512}
+#cl-by{left:906px;top:740px;display:flex;gap:16px}
+.cl-c{padding:12px 26px;border-radius:40px;font:700 26px Inter;background:#1b1512;color:#fbf6ec}
+#cl-cup{left:222px;top:560px;width:120px;height:130px}
+</style>
+<div id="root" data-composition-id="close" data-width="1920" data-height="1080">
+<div id="cl-wrap" class="abs" style="inset:0">
+  <div class="abs" style="left:120px;top:740px;width:640px;height:40px;border-radius:50%;background:rgba(27,21,18,.12)"></div>
+  <div id="cl-anilbox" class="abs" style="left:190px;top:330px;width:480px;height:540px">
+    <div class="abs" style="left:0;top:0;transform-origin:0 0" id="cl-scale">[[ANIL:cl]]</div>
+  </div>
+  <div id="cl-a" class="abs"><s>Normal apps remind on dates.</s></div>
+  <div id="cl-b" class="abs">Tagada understands,<br>then acts.</div>
+  <div id="cl-tag" class="abs">Get paid, without the awkward chase.</div>
+  <div id="cl-by" class="abs"><span class="cl-c" style="background:#8f1d21">Tagada · Team Kaarya</span><span class="cl-c">Built on Superlinked SIE</span><span class="cl-c">Open source · MIT</span></div>
+  <div id="cl-cup" class="abs">
+    <svg viewBox="0 0 120 130" width="120" height="130" overflow="visible"><g id="cl-steam" fill="none" stroke="#9a8f83" stroke-width="5" stroke-linecap="round"><path d="M40 30 Q30 18 40 8 Q50 -2 40 -14"/><path d="M62 32 Q52 20 62 10 Q72 0 62 -12"/><path d="M84 30 Q74 18 84 8 Q94 -2 84 -14"/></g>
+    <path d="M20 40 H100 V84 Q100 116 60 116 Q20 116 20 84Z" fill="#fbf6ec" stroke="#8f1d21" stroke-width="6"/><path d="M100 54 Q124 54 124 76 Q124 96 98 96" fill="none" stroke="#8f1d21" stroke-width="6"/><rect x="26" y="48" width="68" height="14" rx="6" fill="#c07a3a"/></svg>
+  </div>
+  <svg id="cl-sgbox" class="abs" style="left:190px;top:330px" viewBox="0 0 240 270" width="360" height="405" overflow="visible"><g id="cl-sg"><rect x="83" y="99" width="38" height="28" rx="10" fill="#0e0a09"/><rect x="119" y="99" width="38" height="28" rx="10" fill="#0e0a09"/><line x1="121" y1="106" x2="119" y2="106" stroke="#0e0a09" stroke-width="5"/><line x1="76" y1="106" x2="84" y2="108" stroke="#0e0a09" stroke-width="4"/><line x1="164" y1="106" x2="156" y2="108" stroke="#0e0a09" stroke-width="4"/><path d="M90 104 L100 104" stroke="#fff" stroke-width="3" opacity=".6"/></g></svg>
+</div>
+<script>
+[[JS]]
+MARK();
+tl.set('#cl-scale',{scale:1.33,transformOrigin:'0 0'},0);
+tl.set('#cl-sgbox',{scale:1.33,transformOrigin:'0 0'},0);
+tl.fromTo('#cl-anilbox',{autoAlpha:0,x:-120},{autoAlpha:1,x:0,duration:.9,ease:'expo.out'},{{29:Normal-0.3}});
+tl.fromTo('#cl-sgbox',{autoAlpha:0,x:-120},{autoAlpha:1,x:0,duration:.9,ease:'expo.out'},{{29:Normal-0.3}});
+MOOD('cl','s',{{29:Normal}});
+IN('#cl-a',{{29:Normal}},{x:60,y:0});
+tl.fromTo('#cl-a s',{textDecorationLine:'none'},{textDecorationLine:'line-through',duration:.01},{{29:Tagada-0.2}});
+tl.fromTo('#cl-b',{autoAlpha:0,y:60,filter:'blur(12px)'},{autoAlpha:1,y:0,filter:'blur(0px)',duration:.9,ease:'expo.out'},{{29:Tagada}});
+IN('#cl-tag',{{29:acts}},{y:24});
+tl.fromTo('#cl-cup',{autoAlpha:0,y:80},{autoAlpha:1,y:0,duration:.6,ease:'back.out(1.6)'},{{29:Anil}});
+tl.to('#cl-steam',{y:-14,duration:1.6,ease:'sine.inOut',yoyo:true,repeat:3},{{29:Anil}});
+// sunglasses drop on, then the sip
+tl.fromTo('#cl-sg',{y:-120,autoAlpha:0},{y:0,autoAlpha:1,duration:.45,ease:'bounce.out'},{{29:finally}});
+tl.to('#cl-cup',{y:-150,x:110,rotation:-28,duration:.8,ease:'power2.inOut'},{{29:finishes}});
+tl.to('#cl-steam',{opacity:0,duration:.3},{{29:finishes+0.5}});
+tl.to('#cl-cup',{rotation:-70,duration:.5,ease:'power2.inOut',overwrite:'auto'},{{29:chai+0.3}});
+tl.to('#cl-cup',{y:0,x:0,rotation:0,duration:.8,ease:'power2.inOut'},{{29:Thank-0.1}});
+tl.fromTo('#cl-by',{autoAlpha:0,y:30},{autoAlpha:1,y:0,duration:.7,ease:'expo.out'},{{29:Thank-0.2}});
+window.__timelines["close"]=tl;
+</script>
+</div>
+</template>

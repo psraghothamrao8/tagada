@@ -1,0 +1,114 @@
+<template>
+[[BASE]]
+<style>
+#hw-steps{left:0;right:0;top:56px;height:70px}
+.hw-st{position:absolute;top:0;display:flex;align-items:center;gap:14px;font:700 26px Inter;color:#b9ad9f}
+.hw-st i{width:54px;height:54px;border-radius:50%;border:4px solid #d9cfbf;display:flex;align-items:center;justify-content:center;font:800 28px Inter;font-style:normal;background:#fbf6ec}
+#hw-track{position:absolute;left:0;top:0;width:7680px;height:1080px}
+.hw-sta{position:absolute;top:0;width:1920px;height:1080px}
+.hw-h{position:absolute;left:130px;top:190px;font:700 84px/1 Fraunces,Inter,serif}
+.hw-sub{position:absolute;left:134px;top:300px;font:500 34px Inter;color:#6f655c;width:1100px}
+.hw-m{position:absolute;width:520px;padding:26px 30px;border-radius:22px;background:#fff;border:2px solid #8f1d21;box-shadow:0 16px 36px rgba(60,40,20,.14)}
+.hw-m b{display:block;font:800 24px Inter;letter-spacing:3px;color:#8f1d21;margin-bottom:6px}
+.hw-m span{display:block;font:700 40px Fraunces,Inter,serif}
+.hw-m small{display:block;font:500 24px Inter;color:#6f655c;margin-top:6px}
+.hw-rule{position:absolute;left:130px;width:1000px;padding:22px 30px;border-radius:18px;background:#fff;border:1px solid #e6dccb;font:700 36px Inter;box-shadow:0 10px 24px rgba(60,40,20,.1);display:flex;align-items:center;gap:20px}
+.hw-rule u{text-decoration:none;font:800 40px Inter;color:#2f6b45}
+.hw-code{position:absolute;left:1210px;top:380px;width:560px;padding:26px 30px;border-radius:18px;background:#1b1512;color:#f3e7d3;font:500 26px/1.6 'JetBrains Mono',monospace}
+.hw-code em{color:#d4a24c;font-style:normal}
+.hw-bar{position:absolute;left:130px;height:64px;border-radius:12px;transform-origin:0 0}
+.hw-chk{position:absolute;left:130px;width:1000px;padding:20px 30px;border-radius:18px;background:#fff;border:1px solid #e6dccb;font:700 36px Inter;display:flex;align-items:center;gap:22px;box-shadow:0 10px 24px rgba(60,40,20,.1)}
+.hw-chk u{text-decoration:none;font:800 42px Inter;color:#2f6b45}
+.hw-pill{position:absolute;padding:12px 26px;border-radius:40px;font:700 28px Inter;background:#1b1512;color:#fbf6ec}
+</style>
+<div id="root" data-composition-id="how" data-width="1920" data-height="1080">
+<div id="hw-wrap" class="abs" style="inset:0">
+  <div id="hw-steps" class="abs">
+    <div class="hw-st" id="hw-s1" style="left:130px"><i>1</i>Read</div>
+    <div class="hw-st" id="hw-s2" style="left:520px"><i>2</i>Decide</div>
+    <div class="hw-st" id="hw-s3" style="left:960px"><i>3</i>Write</div>
+    <div class="hw-st" id="hw-s4" style="left:1330px"><i>4</i>Check</div>
+  </div>
+  <div id="hw-track">
+    <!-- station 1: read -->
+    <div class="hw-sta" style="left:0">
+      <div id="hw-h1" class="hw-h">Read everything</div>
+      <div id="hw-sub1" class="hw-sub">Chats, bills and bank lines, in five Indian languages. Three small models, on Superlinked SIE.</div>
+      <div id="hw-m1" class="hw-m" style="left:130px;top:430px"><b>EXTRACT</b><span>GLiNER</span><small>amounts, dates, invoice numbers</small></div>
+      <div id="hw-m2" class="hw-m" style="left:700px;top:430px"><b>CLASSIFY</b><span>GLiClass</span><small>intent and tone of each message</small></div>
+      <div id="hw-m3" class="hw-m" style="left:1270px;top:430px"><b>SCORE</b><span>Jina reranker</span><small>match payments to the right bill</small></div>
+      <div id="hw-l1" class="hw-pill" style="left:130px;top:700px;background:#8f1d21">मराठी</div>
+      <div id="hw-l2" class="hw-pill" style="left:300px;top:700px">हिन्दी</div>
+      <div id="hw-l3" class="hw-pill" style="left:470px;top:700px">Tamil</div>
+      <div id="hw-l4" class="hw-pill" style="left:610px;top:700px">Gujarati</div>
+      <div id="hw-l5" class="hw-pill" style="left:790px;top:700px">Kannada</div>
+      <div id="hw-l6" class="hw-pill" style="left:965px;top:700px;background:#d4a24c;color:#1b1512">+ English</div>
+    </div>
+    <!-- station 2: decide -->
+    <div class="hw-sta" style="left:1920px">
+      <div id="hw-h2" class="hw-h">Rules decide first</div>
+      <div id="hw-sub2" class="hw-sub">A rules engine removes every move the facts forbid. The AI never gets to try them.</div>
+      <div id="hw-ru1" class="hw-rule" style="top:420px"><u>✗</u>No reminder on a promised day</div>
+      <div id="hw-ru2" class="hw-rule" style="top:540px"><u>✗</u>Never chase a disputed amount</div>
+      <div id="hw-ru3" class="hw-rule" style="top:660px"><u>✗</u>No dispatch to a buyer over the credit limit</div>
+      <div id="hw-code" class="hw-code"><span style="color:#9a8f83">// MSMED Act, in code</span><br>due = <em>delivery</em> + <em>45</em> days<br>object_by = delivery + <em>15</em> days<br>interest = <em>3 ×</em> RBI rate,<br>&nbsp;&nbsp;compounded monthly</div>
+    </div>
+    <!-- station 3: write -->
+    <div class="hw-sta" style="left:3840px">
+      <div id="hw-h3" class="hw-h">An LLM only writes</div>
+      <div id="hw-sub3" class="hw-sub">Gemini Flash picks among the allowed moves and drafts the message in the buyer's language.</div>
+      <div class="serif abs" id="hw-n9" style="left:130px;top:430px;font-size:260px;line-height:1;color:#8f1d21">9</div>
+      <div class="abs" id="hw-n9l" style="left:130px;top:700px;font:600 36px Inter;color:#6f655c;width:420px">LLM calls for the whole business</div>
+      <div class="serif abs" id="hw-n110" style="left:700px;top:430px;font-size:260px;line-height:1;color:#1b1512">110</div>
+      <div class="abs" id="hw-n110l" style="left:700px;top:700px;font:600 36px Inter;color:#6f655c;width:560px">small-model reads on SIE</div>
+      <div id="hw-draft" class="bub dev" style="left:1330px;top:430px;width:430px;font-size:30px"><small>Gemini Flash · draft</small>संदीपजी नमस्कार. आज RTGS करताना वादातील रक्कम जमा करून सहकार्य करावे.</div>
+    </div>
+    <!-- station 4: check -->
+    <div class="hw-sta" style="left:5760px">
+      <div id="hw-h4" class="hw-h">Checked before Anil sees it</div>
+      <div id="hw-sub4" class="hw-sub">If a draft fails a check, it is rewritten once. If it still fails, it is held for Anil.</div>
+      <div id="hw-ck1" class="hw-chk" style="top:420px"><u>✓</u>Every number exists in the books</div>
+      <div id="hw-ck2" class="hw-chk" style="top:540px"><u>✓</u>Every invoice cited is real</div>
+      <div id="hw-ck3" class="hw-chk" style="top:660px"><u>✓</u>Tone reads as polite</div>
+      <div id="hw-fail" class="card" style="left:1210px;top:420px;width:560px;height:200px;background:#ffe9e6;border-color:#f0a9a0;padding:26px 30px"><div style="font:800 22px Inter;letter-spacing:3px;color:#a3262b">REAL EXAMPLE · CAUGHT</div><div style="font:700 32px/1.25 Inter;margin-top:10px">“₹2,59,600” is not in the books. Rewritten.</div></div>
+      <div id="hw-ok" class="hw-pill" style="left:1210px;top:660px;background:#3b9b57">Anil approves ➤</div>
+    </div>
+  </div>
+</div>
+<script>
+[[JS]]
+MARK();
+const SEL=(n,t)=>{[1,2,3,4].forEach(k=>{tl.to('#hw-s'+k+' i',{borderColor:k==n?'#8f1d21':'#d9cfbf',background:k==n?'#8f1d21':'#fbf6ec',color:k==n?'#fff':'#1b1512',duration:.3},t);tl.to('#hw-s'+k,{color:k==n?'#1b1512':'#b9ad9f',duration:.3},t);});};
+const PAN=(n,t)=>tl.to('#hw-track',{x:-1920*(n-1),duration:.9,ease:'power3.inOut'},t);
+tl.fromTo('#hw-steps',{autoAlpha:0,y:-30},{autoAlpha:1,y:0,duration:.6,ease:'expo.out'},{{16:work-0.4}});
+// station 1
+IN('#hw-h1',{{16:Four-0.5}},{y:40});SEL(1,{{17}});
+IN('#hw-sub1',{{17:Three}},{y:20});
+POP('#hw-m1',{{17:models}},{from:.6,d:.6});POP('#hw-m2',{{17:read}},{from:.6,d:.6});POP('#hw-m3',{{17:bank}},{from:.6,d:.6});
+['#hw-l1','#hw-l2','#hw-l3','#hw-l4','#hw-l5','#hw-l6'].forEach((l,i)=>POP(l,{{17:five}}+i*0.16,{from:.3,d:.4}));
+// station 2
+PAN(2,{{18-0.35}});SEL(2,{{18}});
+IN('#hw-h2',{{18:Two}},{y:40});IN('#hw-sub2',{{18:Fixed}},{y:20});
+tl.fromTo('#hw-ru1',{autoAlpha:0,x:-80},{autoAlpha:1,x:0,duration:.6,ease:'expo.out'},{{18:Never}});
+tl.fromTo('#hw-ru2',{autoAlpha:0,x:-80},{autoAlpha:1,x:0,duration:.6,ease:'expo.out'},{{18:Never#2}});
+tl.fromTo('#hw-ru3',{autoAlpha:0,x:-80},{autoAlpha:1,x:0,duration:.6,ease:'expo.out'},{{18:Never#2+1.0}});
+tl.fromTo('#hw-code',{autoAlpha:0,y:60,rotation:3},{autoAlpha:1,y:0,rotation:0,duration:.8,ease:'back.out(1.4)'},{{18:MSME}});
+// station 3
+PAN(3,{{19-0.35}});SEL(3,{{19}});
+IN('#hw-h3',{{19:Three}},{y:40});IN('#hw-sub3',{{19:Jem}},{y:20});
+POP('#hw-n9',{{19:nine}},{from:.2,d:.6});IN('#hw-n9l',{{19:nine+0.2}},{y:20});
+POP('#hw-n110',{{19:nine+0.8}},{from:.2,d:.6});IN('#hw-n110l',{{19:nine+1.0}},{y:20});
+IN('#hw-draft',{{19:writes}},{x:80,y:0,d:.8});
+// station 4
+PAN(4,{{20-0.35}});SEL(4,{{20}});
+IN('#hw-h4',{{20:Four}},{y:40});IN('#hw-sub4',{{20:Before}},{y:20});
+tl.fromTo('#hw-ck1',{autoAlpha:0,x:-80},{autoAlpha:1,x:0,duration:.6,ease:'expo.out'},{{20:number}});
+tl.fromTo('#hw-ck2',{autoAlpha:0,x:-80},{autoAlpha:1,x:0,duration:.6,ease:'expo.out'},{{20:invoice}});
+tl.fromTo('#hw-ck3',{autoAlpha:0,x:-80},{autoAlpha:1,x:0,duration:.6,ease:'expo.out'},{{20:tone}});
+POP('#hw-fail',{{20:bad}},{from:.5,r0:-3,r:-1,d:.5});SHAKE('#hw-fail',{{20:bad+0.4}},8,8);
+POP('#hw-ok',{{20:rewritten}},{from:.3,d:.5});
+EXIT('#hw-wrap',{{EXIT}});
+window.__timelines["how"]=tl;
+</script>
+</div>
+</template>

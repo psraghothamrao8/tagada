@@ -1,0 +1,20 @@
+{
+ "summary": "Full payment received with owner-approved write-off of ₹2,180; invoices 1040 and 1046 are closed.",
+ "risk": "low",
+ "actions": [
+  {
+   "action": "thank_and_close",
+   "invoices": [
+    "KPC/26-27/1040",
+    "KPC/26-27/1046"
+   ],
+   "why": "The buyer paid ₹1,63,020 via NEFT on 2026-12-04 against invoices 1040 and 1046. The remaining ₹2,180 was written off as per the owner's decision, bringing both balances to zero. A warm acknowledgment confirms payment receipt and closes both invoices.",
+   "send": true,
+   "channel": "whatsapp",
+   "message": "प्रशांतजी, नमस्कार. बिल क्र. 1040 आणि 1046 चे ₹1,63,020 चे NEFT पेमेंट जमा झाले आहे, खूप खूप धन्यवाद. दोन्ही बिलांचे खाते आता पूर्णपणे क्लिअर झाले आहे. आपल्या निरंतर सहकार्याबद्दल मनापासून आभार! - अनिल कुलकर्णी",
+   "english": "Prashant ji, namaskar. The NEFT payment of ₹1,63,020 for invoice nos. 1040 and 1046 has been credited, thank you very much. Both invoice accounts are now fully cleared. Heartfelt thanks for your continued cooperation! - Anil Kulkarni",
+   "next_check": "2026-12-21",
+   "owner_note": "Invoices 1040 and 1046 are fully cleared with the ₹2,180 short-payment written off per your approval."
+  }
+ ]
+}

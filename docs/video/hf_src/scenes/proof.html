@@ -1,0 +1,54 @@
+<template>
+[[BASE]]
+<style>
+#pf-h{left:120px;top:100px;font-size:84px;line-height:1.05;white-space:nowrap}
+#pf-sub{left:124px;top:214px;font:500 34px Inter;color:#6f655c}
+.pf-lbl{position:absolute;left:120px;font:700 48px Fraunces,Inter,serif;width:480px;line-height:1.1}
+.pf-tok{position:absolute;width:92px;height:92px;border-radius:50%;background:#e6dccb;border:4px solid #d9cfbf;display:flex;align-items:center;justify-content:center;font:800 36px Inter;color:#6f655c}
+.pf-sc{position:absolute;font:700 150px/1 Fraunces,Inter,serif}
+.pf-st{position:absolute;top:790px;width:410px;padding:22px 26px;border-radius:18px;background:#fff;border:1px solid #e6dccb;box-shadow:0 12px 26px rgba(60,40,20,.12);font:600 27px/1.25 Inter}
+.pf-st b{display:block;font:800 22px Inter;letter-spacing:2px;color:#8f1d21;margin-bottom:6px}
+.pf-st span{font:700 34px Inter}
+</style>
+<div id="root" data-composition-id="proof" data-width="1920" data-height="1080">
+<div id="pf-wrap" class="abs" style="inset:0">
+  <div id="pf-h" class="abs serif">Same job. Same model. Same paper.</div>
+  <div id="pf-sub" class="abs">8 buyers · scored against an answer key written from the books</div>
+  <div id="pf-la" class="pf-lbl" style="top:330px;color:#8f1d21">Tagada</div>
+  <div id="pf-lb" class="pf-lbl" style="top:560px;left:260px;width:380px;font-size:42px">Plain ChatGPT-style bot</div>
+  <div id="pf-botbox" class="abs" style="left:100px;top:540px;width:140px;height:150px">[[BOT:pfb]]</div>
+  <div id="pf-toks"></div>
+  <div id="pf-sa" class="pf-sc" style="left:1620px;top:310px;color:#2f6b45">8<span style="font-size:70px;color:#6f655c">/8</span></div>
+  <div id="pf-sb" class="pf-sc" style="left:1620px;top:540px;color:#a3262b">5<span style="font-size:70px;color:#6f655c">/8</span></div>
+  <div id="pf-oops" class="abs" style="left:150px;top:470px;padding:12px 24px;border-radius:30px;background:#fff;border:3px solid #cfc3b0;font:700 30px Inter;color:#6f655c">…oops. Nagged him.</div>
+  <div id="pf-st1" class="pf-st" style="left:120px"><b>NAGGED ON A PROMISED DAY</b>Bot <span style="color:#a3262b">1</span> · Tagada <span style="color:#2f6b45">0</span></div>
+  <div id="pf-st2" class="pf-st" style="left:560px"><b>INVOICE BALANCES WRONG</b>Bot <span style="color:#a3262b">2</span> · Tagada <span style="color:#2f6b45">0</span></div>
+  <div id="pf-st3" class="pf-st" style="left:1000px"><b>NUMBERS NOT IN THE BOOKS</b>Bot <span style="color:#a3262b">2</span> · Tagada <span style="color:#2f6b45">0</span></div>
+  <div id="pf-st4" class="pf-st" style="left:1440px"><b>REQUIRED STEPS MISSED</b>Bot <span style="color:#a3262b">2</span> · Tagada <span style="color:#2f6b45">0</span></div>
+</div>
+<script>
+[[JS]]
+MARK();
+const toks=document.getElementById('pf-toks');const ini=['P','S','L','R','M','B','S','D'];
+for(let r=0;r<2;r++)for(let i=0;i<8;i++){const e=document.createElement('div');e.className='pf-tok';e.id='pf-t'+r+i;e.style.left=(660+i*118)+'px';e.style.top=(r?555:325)+'px';e.textContent=ini[i];toks.appendChild(e);}
+tl.set('#pf-botbox',{transformOrigin:'50% 100%'},0);
+IN('#pf-h',{{24:Does}},{y:40});IN('#pf-sub',{{24:Chat}},{y:20});
+IN('#pf-la',{{24:same-1.0}},{x:-40,y:0});IN('#pf-lb',{{24:same-0.6}},{x:-40,y:0});POP('#pf-botbox',{{24:same-0.4}},{from:.3,d:.6});
+tl.fromTo('.pf-tok',{autoAlpha:0,scale:.2},{autoAlpha:1,scale:1,duration:.4,stagger:.05,ease:'back.out(2.5)'},{{24:paper-0.8}});
+// Tagada row turns green, one by one
+for(let i=0;i<8;i++)tl.to('#pf-t0'+i,{backgroundColor:'#3b9b57',borderColor:'#2f6b45',color:'#fff',scale:1.12,duration:.2,yoyo:true,repeat:1},{{25:Tagada}}+i*0.2);
+POP('#pf-sa',{{25:eight}},{from:.2,d:.6});
+// bot row: 5 right, 3 wrong
+const bad={2:{{25:nagged}},5:{{25:balances}},6:{{25:numbers}}};
+for(let i=0;i<8;i++){const t=bad[i]!==undefined?bad[i]:{{25:bot}}+0.2+i*0.12;
+  if(bad[i]!==undefined){tl.to('#pf-t1'+i,{backgroundColor:'#e23b3b',borderColor:'#a3262b',color:'#fff',duration:.2},t);tl.to('#pf-t1'+i,{scale:1.2,duration:.12,yoyo:true,repeat:1},t);}
+  else{tl.to('#pf-t1'+i,{backgroundColor:'#3b9b57',borderColor:'#2f6b45',color:'#fff',duration:.2},t);}}
+POP('#pf-sb',{{25:five}},{from:.2,d:.6});
+tl.to('#pf-botbox',{rotation:-8,duration:.15,yoyo:true,repeat:3},{{25:nagged}});
+POP('#pf-oops',{{25:Awkward-0.3}},{from:.2,r0:-4,r:-2,d:.5});
+IN('#pf-st1',{{25:nagged+0.5}},{y:50,d:.6});IN('#pf-st2',{{25:balances+0.3}},{y:50,d:.6});IN('#pf-st3',{{25:numbers+0.3}},{y:50,d:.6});IN('#pf-st4',{{25:numbers+1.0}},{y:50,d:.6});
+EXIT('#pf-wrap',{{EXIT}});
+window.__timelines["proof"]=tl;
+</script>
+</div>
+</template>

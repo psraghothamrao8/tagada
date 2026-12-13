@@ -1,0 +1,19 @@
+{
+ "summary": "Waiting for promised payment due on 15 December 2026 from Rakesh Sharma.",
+ "risk": "medium",
+ "actions": [
+  {
+   "action": "wait_for_promise",
+   "invoices": [
+    "KPC/26-27/1038"
+   ],
+   "why": "Rakeshji promised on 28 November that he would make the payment by 15 December 2026. Because this committed date is still in the future, we should honour the relationship and refrain from nudging him before then. We will verify bank credits immediately after the committed date.",
+   "send": false,
+   "channel": "whatsapp",
+   "message": "",
+   "english": "",
+   "next_check": "2026-12-16",
+   "owner_note": "Buyer has broken two prior commitments; wait until 15 Dec as agreed, but call him personally on 16 Dec if funds are not received."
+  }
+ ]
+}

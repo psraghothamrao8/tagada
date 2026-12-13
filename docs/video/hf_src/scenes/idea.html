@@ -1,0 +1,44 @@
+<template>
+[[BASE]]
+<style>
+#id-ghost{left:60px;top:90px;font-size:620px;line-height:1;color:rgba(212,162,76,.16);white-space:nowrap}
+#id-name{left:120px;top:170px;font-size:230px;line-height:1;color:#fbf6ec;white-space:nowrap}
+#id-name span{display:inline-block}
+#id-sub{left:128px;top:470px;font:600 52px/1.15 Fraunces,Inter,serif;color:#fbf6ec;width:760px}
+#id-sub b{color:#d4a24c}
+.id-row{position:absolute;left:0;width:700px;height:112px;border-radius:20px;background:#fff;box-shadow:0 14px 30px rgba(0,0,0,.25);display:flex;align-items:center;padding:0 28px;font:700 36px Inter;color:#1b1512}
+.id-row i{width:62px;height:62px;border-radius:50%;margin-right:24px;display:flex;align-items:center;justify-content:center;font:800 30px Inter;color:#fff;font-style:normal}
+.id-row u{margin-left:auto;text-decoration:none;font:700 20px Inter;letter-spacing:2px;color:#6f655c}
+</style>
+<div id="root" data-composition-id="idea" data-width="1920" data-height="1080">
+<div id="id-wrap" class="abs" style="inset:0">
+  <div id="id-ghost" class="abs dev">तगादा</div>
+  <div id="id-name" class="abs serif"><span>T</span><span>a</span><span>g</span><span>a</span><span>d</span><span>a</span></div>
+  <div id="id-sub" class="abs">A <b>smart assistant</b> that collects payments for small factories.</div>
+  <div id="id-card" class="abs" style="left:1010px;top:150px;width:760px;height:780px;border-radius:36px;background:#fbf6ec;box-shadow:0 40px 90px rgba(0,0,0,.45);padding:34px 30px">
+    <div class="abs" style="left:34px;top:26px;font:700 22px Inter;letter-spacing:4px;color:#8f1d21">ANIL'S MORNING LIST</div>
+    <div class="abs serif" style="left:34px;top:62px;font-size:50px;color:#1b1512">Today</div>
+    <div id="id-r1" class="id-row" style="left:30px;top:150px"><i style="background:#3b9b57">✉</i>Message Sharma<u>SEND</u></div>
+    <div id="id-r2" class="id-row" style="left:30px;top:290px"><i style="background:#d4a24c">…</i>Wait for Patil<u>PROMISED</u></div>
+    <div id="id-r3" class="id-row" style="left:30px;top:430px"><i style="background:#8f1d21">☎</i>Call Lakshmi<u>BOUNCED</u></div>
+    <div id="id-r4" class="id-row" style="left:30px;top:570px"><i style="background:#1b1512">■</i>Hold Singh's order<u>OVER LIMIT</u></div>
+    <div id="id-ok" class="abs" style="left:30px;top:710px;font:700 24px Inter;color:#6f655c">Anil approves. Nothing goes out without him.</div>
+  </div>
+</div>
+<script>
+[[JS]]
+MARK();
+tl.fromTo('#id-ghost',{autoAlpha:0,x:-80},{autoAlpha:1,x:0,duration:1.6,ease:'power3.out'},{{5}});
+tl.fromTo('#id-name span',{autoAlpha:0,y:120,rotation:6,filter:'blur(10px)'},{autoAlpha:1,y:0,rotation:0,filter:'blur(0px)',duration:.7,ease:'back.out(1.6)',stagger:.09},{{5:Tagada}});
+IN('#id-sub',{{5:smart}},{y:30});
+tl.fromTo('#id-card',{autoAlpha:0,x:260,rotation:5},{autoAlpha:1,x:0,rotation:0,duration:.9,ease:'expo.out'},{{6-0.2}});
+IN('#id-r1',{{6:message}},{x:90,y:0,d:.6});
+IN('#id-r2',{{6:wait}},{x:90,y:0,d:.6});
+IN('#id-r3',{{6:call}},{x:90,y:0,d:.6});
+IN('#id-r4',{{6:call+0.9}},{x:90,y:0,d:.6});
+IN('#id-ok',{{6:call+1.6}},{y:10});
+EXIT('#id-wrap',{{EXIT}});
+window.__timelines["idea"]=tl;
+</script>
+</div>
+</template>

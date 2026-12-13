@@ -1,0 +1,123 @@
+<template>
+[[BASE]]
+<style>
+#hk-title{left:660px;top:190px;font-size:176px;line-height:1;color:#fbf6ec;white-space:nowrap}
+#hk-title span{display:inline-block}
+.hk-gear{position:absolute;width:86px;height:86px;border-radius:50%;border:13px dashed #d4a24c;background:radial-gradient(circle,#d4a24c 0 14px,transparent 15px)}
+.hk-bld{position:absolute;bottom:320px;width:190px;background:#3a302a;border-radius:8px 8px 0 0;background-image:repeating-linear-gradient(0deg,transparent 0 34px,rgba(212,162,76,.55) 34px 58px),repeating-linear-gradient(90deg,transparent 0 24px,#3a302a 24px 40px)}
+.hk-z{position:absolute;font:700 54px Fraunces,serif;color:#d4a24c}
+.hk-note{position:absolute;width:118px;height:118px;background:#ffd95e;box-shadow:0 8px 18px rgba(0,0,0,.35);padding:12px;font:700 20px/1.1 Inter;color:#4a3b00}
+</style>
+<div id="root" data-composition-id="hook" data-width="1920" data-height="1080">
+<div id="hk-wrap" class="abs" style="inset:0">
+  <!-- factory -->
+  <svg id="hk-fact" class="abs" style="left:0;bottom:0" width="1920" height="330" viewBox="0 0 1920 330">
+    <rect y="300" width="1920" height="30" fill="#1d1612"/>
+    <path d="M110 330V170L240 108V170L370 108V170L500 108V170L630 108V170L760 108V330Z" fill="#2a201b"/>
+    <rect x="780" y="26" width="48" height="304" fill="#2a201b"/><rect x="772" y="18" width="64" height="16" fill="#3a2e28"/>
+    <g fill="#d4a24c" opacity=".8"><rect x="150" y="226" width="46" height="44"/><rect x="238" y="226" width="46" height="44"/><rect x="326" y="226" width="46" height="44"/><rect x="414" y="226" width="46" height="44"/><rect x="502" y="226" width="46" height="44"/><rect x="590" y="226" width="46" height="44"/><rect x="678" y="226" width="46" height="44"/></g>
+    <circle id="hk-sm0" cx="804" cy="10" r="26" fill="#4a3c35"/><circle id="hk-sm1" cx="804" cy="10" r="26" fill="#4a3c35"/><circle id="hk-sm2" cx="804" cy="10" r="26" fill="#4a3c35"/><circle id="hk-sm3" cx="804" cy="10" r="26" fill="#4a3c35"/>
+  </svg>
+  <!-- title -->
+  <div id="hk-title" class="abs serif"><span id="hk-w1">Meet</span> <span id="hk-w2" style="color:#d4a24c">Anil.</span></div>
+  <div id="hk-chip1" class="pill" style="left:668px;top:420px;background:#fbf6ec;color:#1b1512">Small factory · Maharashtra</div>
+  <div id="hk-chip2" class="pill" style="left:668px;top:488px;background:#d4a24c;color:#1b1512">Precision parts</div>
+  <div id="hk-gears"><div class="hk-gear" style="left:690px;top:590px"></div><div class="hk-gear" style="left:800px;top:620px"></div><div class="hk-gear" style="left:905px;top:585px"></div></div>
+  <!-- Anil -->
+  <div id="hk-anilbox" class="abs" style="left:160px;top:470px;width:360px;height:405px">[[ANIL:hk]]</div>
+  <!-- buyers -->
+  <div id="hk-buy" class="abs" style="inset:0">
+    <div class="pill" id="hk-bpill" style="left:1280px;top:210px;background:#fbf6ec;color:#1b1512">Big buyers</div>
+    <div class="hk-bld" style="left:1200px;height:380px"></div><div class="hk-bld" style="left:1430px;height:520px"></div><div class="hk-bld" style="left:1660px;height:330px"></div>
+    <div class="hk-z" id="hk-z1" style="left:1275px;top:330px">z</div><div class="hk-z" id="hk-z2" style="left:1500px;top:190px">z</div><div class="hk-z" id="hk-z3" style="left:1730px;top:380px">z</div>
+  </div>
+  <div id="hk-c1" class="abs" style="left:700px;top:660px;width:52px;height:52px;background:#d4a24c;border-radius:8px;border:4px solid #fbf6ec"></div>
+  <div id="hk-c2" class="abs" style="left:700px;top:660px;width:52px;height:52px;background:#d4a24c;border-radius:8px;border:4px solid #fbf6ec"></div>
+  <div id="hk-c3" class="abs" style="left:700px;top:660px;width:52px;height:52px;background:#d4a24c;border-radius:8px;border:4px solid #fbf6ec"></div>
+  <!-- calendar -->
+  <div id="hk-cal" class="card" style="left:760px;top:250px;width:330px;height:360px;overflow:hidden;background:#fbf6ec;border:none">
+    <div style="height:72px;background:#8f1d21;color:#fff;font:700 23px Inter;letter-spacing:2px;text-align:center;padding-top:22px">DAYS SINCE DELIVERY</div>
+    <div style="height:190px;overflow:hidden;margin-top:28px"><div id="hk-strip" style="text-align:center;font:700 170px/190px Fraunces,serif;color:#1b1512"><div>0</div><div>15</div><div>30</div><div>45</div><div>60</div><div>70</div></div></div>
+  </div>
+  <div id="hk-late" class="abs serif" style="left:770px;top:420px;font-size:150px;color:#e23b3b;border:14px solid #e23b3b;border-radius:18px;padding:0 26px;background:rgba(251,246,236,.92);letter-spacing:4px">LATE!</div>
+  <!-- phone + chaos -->
+  <div id="hk-phone" class="abs" style="left:790px;top:150px;width:340px;height:640px;border-radius:52px;background:#0b0908;border:6px solid #3a322c;box-shadow:0 30px 80px rgba(0,0,0,.6)">
+    <div class="abs" style="left:0;right:0;top:230px;text-align:center;font:700 120px Fraunces,serif;color:#25d366">47</div>
+    <div class="abs" style="left:0;right:0;top:370px;text-align:center;font:600 26px Inter;color:#d8cfc4;letter-spacing:3px">UNREAD</div>
+  </div>
+  <div id="hk-b1" class="bub dev" style="left:1250px;top:150px"><small>Patil · WhatsApp</small>सोमवारला RTGS करतो</div>
+  <div id="hk-b2" class="bub" style="left:1290px;top:330px"><small>Sharma · WhatsApp</small>15 tarikh tak kar denge bhai</div>
+  <div id="hk-b3" class="bub" style="left:1240px;top:520px;background:#ffd9d4;border-color:#f0a9a0"><small style="color:#a3262b">Bank · SMS</small>Cheque returned: funds insufficient</div>
+  <div id="hk-b4" class="bub" style="left:1300px;top:700px;background:#e6eefc;border-color:#bccdf0"><small style="color:#3a5aa0">Email · Bharat Pumps</small>Invoice not found in our system</div>
+  <div id="hk-b5" class="bub" style="left:420px;top:120px"><small>Singh · WhatsApp</small>Urgent PO attached, dispatch today</div>
+  <div id="hk-thought" class="abs" style="left:150px;top:210px;width:420px;padding:26px 34px;border-radius:60px;background:#fbf6ec;color:#1b1512;font:700 44px/1.1 Fraunces,serif;text-align:center">who promised what??</div>
+  <div id="hk-err" class="abs" style="left:150px;top:250px;padding:18px 30px;border-radius:18px;background:#e23b3b;color:#fff;font:800 40px/1.15 Inter;text-align:center;box-shadow:0 14px 30px rgba(0,0,0,.4)">ERROR 404<br><span style="font:600 28px Inter">memory not found</span></div>
+  <div id="hk-n1" class="hk-note" style="left:330px;top:410px">Sharma?? Mon?</div>
+  <div id="hk-n2" class="hk-note" style="left:520px;top:440px;background:#ff9bb0">Patil - promise??</div>
+  <div id="hk-n3" class="hk-note" style="left:90px;top:440px;background:#9be0ff">call Lakshmi!!</div>
+</div>
+<script>
+[[JS]]
+MARK();
+tl.set('#hk-anilbox',{transformOrigin:'0% 100%'},0);
+// smoke
+for(let k=0;k<30;k++){tl.fromTo('#hk-sm'+(k%4),{y:0,x:0,scale:.5,opacity:.85},{y:-240,x:50,scale:2.4,opacity:0,duration:3.4,ease:'none'},k*0.9)}
+// --- line 0: meet Anil
+IN('#hk-w1',{{0:Meet}},{d:.8,y:50});
+IN('#hk-w2',{{0:Anil}},{d:.8,y:50});
+POP('#hk-anilbox',{{0:Meet+0.15}},{from:.2,d:.8});
+tl.fromTo('#hk-anilbox',{rotation:-6},{rotation:0,duration:.9,ease:'elastic.out(1,.4)'},{{0:Meet+0.15}});
+MOOD('hk','s',{{0:Anil+0.5}});
+IN('#hk-chip1',{{0:small}},{y:24});
+IN('#hk-chip2',{{0:precision}},{y:24});
+tl.fromTo('.hk-gear',{autoAlpha:0,scale:.2},{autoAlpha:1,scale:1,duration:.5,ease:'back.out(2)',stagger:.12},{{0:parts-0.1}});
+tl.to('.hk-gear',{rotation:360,duration:8,ease:'none'},{{0:parts-0.1}});
+// --- line 1: big buyers, parts, late
+OUT('#hk-title,#hk-chip1,#hk-chip2,.hk-gear',{{1-0.15}},{y:-30});
+tl.to('#hk-anilbox',{x:-20,y:150,scale:.62,duration:.8,ease:'power2.inOut'},{{1-0.1}});
+MOOD('hk','n',{{1}});
+IN('#hk-buy',{{1:buyers-0.2}},{x:80,y:0,d:.8});
+[['#hk-c1',560,-120],['#hk-c2',690,60],['#hk-c3',930,-160]].forEach((c,i)=>{const t={{1:take}}+i*0.28;
+  tl.set(c[0],{autoAlpha:1,x:0,y:0,scale:1,rotation:0},t);
+  tl.to(c[0],{keyframes:[{x:c[1]*.5,y:-230,rotation:180,duration:.55,ease:'power1.out'},{x:c[1],y:c[2],rotation:360,duration:.55,ease:'power1.in'}]},t);
+  tl.to(c[0],{autoAlpha:0,scale:.3,duration:.2},t+1.1);});
+tl.set(['#hk-c1','#hk-c2','#hk-c3'],{autoAlpha:0},0);
+IN('#hk-cal',{{1:pay-0.3}},{y:60,d:.7});
+tl.fromTo('#hk-strip',{y:0},{y:-950,duration:1.5,ease:'power3.out'},{{1:pay}});
+POP('#hk-late',{{1:late}},{from:2.6,r:-12,r0:-4,d:.35,e:'power4.in'});
+SHAKE('#hk-cal',{{1:late+0.3}},14,10);
+MOOD('hk','o',{{1:late}});
+tl.fromTo(['#hk-z1','#hk-z2','#hk-z3'],{autoAlpha:0,y:20},{autoAlpha:1,y:-60,duration:1.4,stagger:.3,ease:'power1.out'},{{1:late+0.2}});
+// --- line 2: chaos
+OUT('#hk-buy,#hk-cal,#hk-late',{{2-0.2}},{y:-30});
+tl.to('#hk-anilbox',{x:120,y:-90,scale:1.12,duration:.9,ease:'power2.inOut'},{{2-0.1}});
+POP('#hk-phone',{{2-0.1}},{from:.5,d:.6});
+const buzz=(t)=>{SHAKE('#hk-phone',t,9,10,.04)};
+for(let k=0;k<9;k++){buzz({{2:scrolls}}+k*1.05)}
+POP('#hk-b1',{{2:WhatsApp}},{from:.2,r0:-6,r:-2}); SHAKE('#hk-anilbox',{{2:WhatsApp}},8,6);
+MOOD('hk','o',{{2:WhatsApp}});
+tl.to(['#hk-pl','#hk-pr'],{x:34,y:-2,duration:.2,ease:'power2.out'},{{2:WhatsApp}});
+POP('#hk-b2',{{2:WhatsApp+0.5}},{from:.2,r0:5,r:2});
+POP('#hk-b3',{{2:bank}},{from:.2,r0:-5,r:-1});
+tl.to(['#hk-sw1','#hk-sw2'],{opacity:1,y:20,duration:.6,stagger:.15,ease:'power1.in'},{{2:bank}});
+POP('#hk-b4',{{2:bank+0.6}},{from:.2,r0:5,r:1.5});
+POP('#hk-b5',{{2:and}},{from:.2,r0:-4,r:-1});
+tl.to(['#hk-pl','#hk-pr'],{x:-30,y:6,duration:.3,ease:'power2.inOut'},{{2:remember}});
+tl.to('#hk-bl',{rotation:-14,y:6,duration:.3},{{2:remember}});
+tl.to('#hk-br',{rotation:14,y:6,duration:.3},{{2:remember}});
+tl.to('#hk-steam',{opacity:1,duration:.4},{{2:remember}});
+POP('#hk-thought',{{2:remember}},{from:.1,d:.7,e:'elastic.out(1,.5)'});
+tl.fromTo(['#hk-n1','#hk-n2','#hk-n3'],{autoAlpha:0,y:-100,rotation:0,scale:.3},{autoAlpha:1,y:0,rotation:(i)=>[-8,7,-5][i],scale:1,duration:.5,stagger:.15,ease:'back.out(2)'},{{2:promised}});
+// spoiler: he forgets -> thought pops, notes fall
+tl.to('#hk-thought',{scale:1.5,autoAlpha:0,duration:.25,ease:'power3.in'},{{2:forgets}});
+tl.to(['#hk-n1','#hk-n2','#hk-n3'],{y:900,rotation:(i)=>[200,-160,240][i],duration:1.1,stagger:.08,ease:'power2.in'},{{2:forgets}});
+tl.to(['#hk-sw1','#hk-sw2','#hk-steam'],{opacity:0,duration:.3},{{2:forgets}});
+MOOD('hk','s',{{2:forgets+0.1}});
+tl.to(['#hk-pl','#hk-pr'],{x:0,y:0,duration:.3},{{2:forgets+0.1}});
+tl.to(['#hk-bl','#hk-br'],{rotation:0,y:0,duration:.3},{{2:forgets+0.1}});
+POP('#hk-err',{{2:forgets+0.25}},{from:.2,r0:-6,r:-3,d:.5});SHAKE('#hk-err',{{2:forgets+0.8}},8,8);
+EXIT('#hk-wrap',{{EXIT}});
+window.__timelines["hook"]=tl;
+</script>
+</div>
+</template>

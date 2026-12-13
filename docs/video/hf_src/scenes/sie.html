@@ -1,0 +1,84 @@
+<template>
+[[BASE]]
+<style>
+#root{color:#fbf6ec}
+#se-title{left:130px;top:120px;font:800 130px/1 Inter;letter-spacing:-3px;color:#fbf6ec}
+#se-title b{color:#d4a24c;font-weight:800}
+#se-sub{left:136px;top:262px;font:600 40px Inter;color:#d8cfc4;letter-spacing:1px}
+.se-p{position:absolute;padding:10px 26px;border-radius:40px;font:800 26px Inter;letter-spacing:3px;border:3px solid #d4a24c;color:#d4a24c}
+.se-card{position:absolute;top:350px;width:560px;height:520px;border-radius:26px;background:#231b17;border:2px solid #4a3d34;padding:34px 36px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.se-card b{display:block;font:800 22px Inter;letter-spacing:4px;color:#d4a24c}
+.se-card h4{font:700 46px Fraunces,Inter,serif;margin:8px 0 4px}
+.se-card small{font:500 24px Inter;color:#b7ab9d;display:block}
+.se-in{margin-top:26px;padding:18px 22px;border-radius:14px;background:#15110f;font:500 29px/1.35 Inter;color:#fbf6ec}
+.se-tag{position:absolute;padding:8px 18px;border-radius:10px;background:#d4a24c;color:#1b1512;font:800 24px Inter}
+.se-bar{height:44px;border-radius:10px;margin-top:14px;position:relative;background:#3a2f28;overflow:hidden}
+.se-bar i{position:absolute;left:0;top:0;bottom:0;border-radius:10px;font-style:normal;padding:8px 16px;font:700 24px Inter;white-space:nowrap;color:#1b1512;background:#4a3d34}
+#se-gpu{left:1180px;top:430px;width:460px;height:260px;border-radius:22px;background:#2f2722;border:4px solid #5a4a40}
+</style>
+<div id="root" data-composition-id="sie" data-width="1920" data-height="1080">
+<div id="se-wrap" class="abs" style="inset:0">
+  <svg id="se-net" class="abs" style="left:1280px;top:80px" width="520" height="260" viewBox="0 0 520 260"><g stroke="#d4a24c" stroke-width="3" fill="none"><path id="se-l1" d="M60 130 L200 50 L360 120 L460 40" stroke-dasharray="600" stroke-dashoffset="600"/><path id="se-l2" d="M200 50 L240 210 L360 120" stroke-dasharray="500" stroke-dashoffset="500"/></g><g fill="#d4a24c"><circle class="se-n" cx="60" cy="130" r="14"/><circle class="se-n" cx="200" cy="50" r="18"/><circle class="se-n" cx="360" cy="120" r="14"/><circle class="se-n" cx="460" cy="40" r="10"/><circle class="se-n" cx="240" cy="210" r="12"/></g></svg>
+  <div id="se-title" class="abs">Super<b>linked</b> SIE</div>
+  <div id="se-sub" class="abs">Superlinked Inference Engine · small open models, one engine</div>
+  <div id="se-p1" class="se-p" style="left:136px;top:330px;display:none"></div>
+  <!-- cards -->
+  <div id="se-c1" class="se-card" style="left:110px"><b>EXTRACT</b><h4>GLiNER</h4><small>multilingual, finds amounts and dates</small>
+    <div class="se-in">Bhai <span id="se-sp">20 Nov</span> tak pakka payment karo, chinta mat karo.</div>
+    <div id="se-t1" class="se-tag" style="left:36px;top:430px">DATE · 20 Nov</div><div id="se-t2" class="se-tag" style="left:250px;top:430px;background:#fbf6ec">AMOUNT · from bills</div></div>
+  <div id="se-c2" class="se-card" style="left:680px"><b>CLASSIFY</b><h4>GLiClass</h4><small>what does the buyer mean? polite?</small>
+    <div class="se-bar" id="se-b1" style="margin-top:36px"><i id="se-bi1" style="width:90%;background:#d4a24c">promise to pay · 0.90</i></div>
+    <div class="se-bar"><i style="width:30%">part paid</i></div><div class="se-bar"><i style="width:18%">dispute</i></div>
+    <div class="abs" style="left:36px;top:430px;font:600 24px Inter;color:#b7ab9d">Also checks the tone of every draft.</div></div>
+  <div id="se-c3" class="se-card" style="left:1250px"><b>SCORE</b><h4>Jina reranker</h4><small>which buyer, which bill?</small>
+    <div class="se-in mono" style="font-size:25px">UPI/SHARMAENGG/part pmt ₹50,000</div>
+    <div class="se-bar" style="margin-top:20px"><i id="se-r1" style="width:92%;background:#d4a24c">Sharma Engineering ✓</i></div>
+    <div class="se-bar"><i style="width:24%">Patil</i></div><div class="se-bar"><i style="width:14%">Singh</i></div></div>
+  <!-- laptop, no GPU -->
+  <div id="se-lap" class="abs" style="left:160px;top:380px;width:700px;height:470px">
+    <div class="abs" style="left:60px;top:0;width:580px;height:360px;border-radius:22px 22px 0 0;background:#231b17;border:6px solid #5a4a40"></div>
+    <div class="abs serif" style="left:60px;top:100px;width:580px;text-align:center;font-size:72px;color:#d4a24c">CPU only</div>
+    <div class="abs" style="left:60px;top:200px;width:580px;text-align:center;font:600 38px Inter;color:#d8cfc4">8 GB RAM · normal laptop</div>
+    <div class="abs" style="left:0;top:366px;width:700px;height:34px;border-radius:0 0 26px 26px;background:#5a4a40"></div>
+  </div>
+  <div id="se-gpu" class="abs"><div class="abs" style="left:40px;top:40px;width:120px;height:120px;border-radius:50%;border:8px solid #5a4a40"></div><div class="abs" style="left:200px;top:40px;width:120px;height:120px;border-radius:50%;border:8px solid #5a4a40"></div>
+    <div class="abs" style="left:60px;top:196px;font:800 40px Inter;color:#8a7a6c;letter-spacing:6px">GPU</div></div>
+  <div id="se-zz" class="abs serif" style="left:1560px;top:380px;font-size:70px;color:#d4a24c">z z z</div>
+  <div id="se-x" class="abs" style="left:1160px;top:400px;width:500px;height:320px"><svg width="500" height="320" viewBox="0 0 500 320"><path d="M40 20 L460 300 M460 20 L40 300" stroke="#e23b3b" stroke-width="22" stroke-linecap="round"/></svg></div>
+  <div id="se-nogpu" class="abs serif" style="left:1180px;top:760px;font-size:62px;color:#fbf6ec">No GPU needed.</div>
+</div>
+<script>
+[[JS]]
+MARK();
+tl.fromTo('#se-title',{autoAlpha:0,x:-120,filter:'blur(14px)'},{autoAlpha:1,x:0,filter:'blur(0px)',duration:.9,ease:'expo.out'},{{21:reading}});
+IN('#se-sub',{{21:Superlinked}},{y:20});
+tl.fromTo('#se-net',{autoAlpha:0},{autoAlpha:1,duration:.5},{{21:reading}});
+tl.to('#se-l1',{strokeDashoffset:0,duration:1.2,ease:'power2.inOut'},{{21:inference}});
+tl.to('#se-l2',{strokeDashoffset:0,duration:1.0,ease:'power2.inOut'},{{21:inference+0.4}});
+tl.fromTo('.se-n',{scale:0,transformOrigin:'50% 50%'},{scale:1,duration:.4,stagger:.15,ease:'back.out(3)'},{{21:inference}});
+// shrink title up to make room
+tl.to('#se-title',{scale:.62,x:0,y:-50,transformOrigin:'0 0',duration:.7,ease:'power3.inOut'},{{22-0.2}});
+tl.to('#se-sub',{autoAlpha:0,duration:.3},{{22-0.3}});
+tl.to('#se-net',{autoAlpha:0,duration:.3},{{22-0.3}});
+// line 22: three models at work
+tl.fromTo('#se-c1',{autoAlpha:0,y:120,rotation:-3},{autoAlpha:1,y:0,rotation:0,duration:.8,ease:'expo.out'},{{22:GLiNER-0.2}});
+tl.to('#se-sp',{backgroundColor:'#d4a24c',color:'#1b1512',padding:'0 6px',borderRadius:'6px',duration:.01},{{22:extracts}});
+POP('#se-t1',{{22:dates-0.5}},{from:.2,d:.4});POP('#se-t2',{{22:dates}},{from:.2,d:.4});
+tl.fromTo('#se-c2',{autoAlpha:0,y:120,rotation:2},{autoAlpha:1,y:0,rotation:0,duration:.8,ease:'expo.out'},{{22:GLiClass-0.2}});
+tl.fromTo('#se-bi1',{width:'0%'},{width:'90%',duration:1.2,ease:'power3.out'},{{22:understands}});
+tl.fromTo('#se-c3',{autoAlpha:0,y:120,rotation:-2},{autoAlpha:1,y:0,rotation:0,duration:.8,ease:'expo.out'},{{22:Jina-0.2}});
+tl.fromTo('#se-r1',{width:'0%'},{width:'92%',duration:1.2,ease:'power3.out'},{{22:matches}});
+// line 23: laptop, CPU, no GPU
+tl.to(['#se-c1','#se-c2','#se-c3'],{autoAlpha:0,y:-40,filter:'blur(10px)',duration:.4,stagger:.06,ease:'power3.in'},{{23-0.3}});
+tl.fromTo('#se-lap',{autoAlpha:0,x:-120},{autoAlpha:1,x:0,duration:.8,ease:'expo.out'},{{23:normal-0.2}});
+IN('#se-gpu',{{23:expensive-0.7}},{x:80,y:0});
+tl.fromTo('#se-zz',{autoAlpha:0,y:30},{autoAlpha:1,y:-40,duration:1.6,ease:'power1.out'},{{23:expensive-0.4}});
+POP('#se-x',{{23:expensive+0.1}},{from:2.2,r0:-6,r:0,d:.3,e:'power4.in'});
+tl.to('#se-gpu',{opacity:.45,duration:.3},{{23:expensive+0.3}});
+SHAKE('#se-gpu',{{23:expensive+0.35}},8,8);
+IN('#se-nogpu',{{23:expensive+1.0}},{y:20});
+EXIT('#se-wrap',{{EXIT}});
+window.__timelines["sie"]=tl;
+</script>
+</div>
+</template>

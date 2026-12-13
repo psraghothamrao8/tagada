@@ -1,0 +1,74 @@
+<template>
+[[BASE]]
+<style>
+#pr-num{left:100px;top:310px;font-size:205px;line-height:220px;color:#8f1d21;white-space:nowrap;display:flex}
+.pr-od{display:inline-block;height:220px;overflow:hidden}.pr-od>div>div{height:220px;text-align:center}
+.pr-slip{position:absolute;width:150px;height:92px;background:#fff;border:2px solid #e0d5c2;border-radius:6px;box-shadow:0 6px 14px rgba(60,40,20,.2);padding:10px 12px}
+.pr-slip i{display:block;height:6px;background:#e6dccb;margin-bottom:7px;border-radius:3px}
+.pr-slip b{position:absolute;right:8px;bottom:6px;font:800 12px Inter;color:#d33;letter-spacing:1px;border:2px solid #d33;padding:0 4px;transform:none}
+.pr-chip{position:absolute;padding:14px 28px;border-radius:40px;background:#1b1512;color:#fbf6ec;font:700 30px Inter}
+</style>
+<div id="root" data-composition-id="problem" data-width="1920" data-height="1080">
+<div id="pr-wrap" class="abs" style="inset:0">
+  <div id="pr-k" class="abs" style="left:116px;top:236px;font:700 26px Inter;letter-spacing:5px;color:#6f655c">OWED TO INDIAN SMALL BUSINESSES</div>
+  <div id="pr-num" class="abs serif">
+    <span style="font-family:Inter;font-weight:800">₹</span>
+    <span class="pr-od"><div id="pr-s1"><div>0</div><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>7</div></div></span>
+    <span>–</span>
+    <span class="pr-od"><div id="pr-s2"><div>0</div><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>7</div><div>8</div></div></span>
+  </div>
+  <div id="pr-unit" class="abs serif" style="left:120px;top:560px;font-size:100px;color:#1b1512">lakh crore rupees</div>
+  <div id="pr-sub" class="abs" style="left:124px;top:690px;font:500 38px Inter;color:#6f655c">in late payments. Money already earned.</div>
+  <div id="pr-src" class="abs" style="left:124px;top:960px;font:500 18px Inter;color:#9a8f83">Source: GAME, Mar 2024; MSME white paper, Feb 2026</div>
+  <div id="pr-anilbox" class="abs" style="left:1320px;top:420px;width:300px;height:337px">[[ANIL:pr]]</div>
+  <div id="pr-pile"></div>
+  <div id="pr-cup" class="abs" style="left:1000px;top:770px;width:150px;height:150px"><svg viewBox="0 0 120 130" width="150" height="162" overflow="visible"><path d="M20 40 H100 V84 Q100 116 60 116 Q20 116 20 84Z" fill="#fbf6ec" stroke="#6f655c" stroke-width="6"/><path d="M100 54 Q124 54 124 76 Q124 96 98 96" fill="none" stroke="#6f655c" stroke-width="6"/><rect x="26" y="48" width="68" height="14" rx="6" fill="#9a8f83"/></svg></div>
+  <div id="pr-cold" class="abs" style="left:890px;top:945px;padding:8px 20px;border-radius:30px;background:#bcd6ea;color:#1b1512;font:700 24px Inter;white-space:nowrap">Anil's chai: stone cold</div>
+  <div id="pr-stamp" class="abs serif" style="left:620px;top:790px;font-size:92px;color:#8f1d21;border:10px solid #8f1d21;border-radius:16px;padding:0 24px;background:rgba(251,246,236,.9);letter-spacing:3px;white-space:nowrap">BY HAND</div>
+  <div id="pr-c1" class="pr-chip" style="left:120px;top:850px">WhatsApp</div>
+  <div id="pr-c2" class="pr-chip" style="left:120px;top:850px">Phone calls</div>
+  <div id="pr-c3" class="pr-chip" style="left:120px;top:850px">Notebook</div>
+  <div id="pr-c4" class="pr-chip" style="left:120px;top:850px">Memory</div>
+</div>
+<script>
+[[JS]]
+MARK();
+// build the pile deterministically
+const pile=document.getElementById('pr-pile');
+const N=26;
+for(let i=0;i<N;i++){const e=document.createElement('div');e.className='pr-slip';e.id='pr-sl'+i;e.innerHTML='<i></i><i></i><i style="width:60%"></i><b>UNPAID</b>';pile.appendChild(e);}
+tl.set('#pr-anilbox',{transformOrigin:'50% 100%'},0);
+IN('#pr-k',{{3:Indian-0.2}},{y:20});
+tl.fromTo('#pr-s1',{y:0},{y:-7*220,duration:1.7,ease:'power3.out'},{{3:seven-0.1}});
+tl.fromTo('#pr-s2',{y:0},{y:-8*220,duration:1.9,ease:'power3.out'},{{3:seven-0.1}});
+IN('#pr-num',{{3:seven-0.3}},{y:40,d:.5});
+IN('#pr-unit',{{3:lakh}},{y:30});
+IN('#pr-sub',{{3:rupees}},{y:24});
+IN('#pr-src',{{3:rupees+0.3}},{y:10});
+POP('#pr-anilbox',{{3:owed-0.4}},{from:.4,d:.7});
+MOOD('pr','s',{{3:alone}});
+// invoices rain down onto the pile (and onto Anil)
+for(let i=0;i<N;i++){
+  const col=i%6,row=Math.floor(i/6),jx=Math.sin(i*12.9898)*22,x=1120+col*108+(row%2)*50+jx,y=850-row*42+Math.cos(i*7.3)*8,rot=((i*37)%23)-11;
+  tl.fromTo('#pr-sl'+i,{x:x,y:-260-(i%5)*60,rotation:rot*3,autoAlpha:1},{x:x,y:y,rotation:rot,duration:.85,ease:'bounce.out'},{{3:owed}}+i*0.17);
+}
+tl.set('.pr-slip',{left:0,top:0},0);
+tl.to('#pr-anilbox',{y:48,duration:3,ease:'power1.in'},{{3:owed}});
+MOOD('pr','o',{{3:crore}});
+tl.to(['#pr-sw1','#pr-sw2'],{opacity:1,y:18,duration:.6,stagger:.2},{{3:crore}});
+// line 4: chased by hand
+tl.to('#pr-sub',{autoAlpha:0,duration:.25},{{4-0.1}});
+['#pr-c1','#pr-c2','#pr-c3','#pr-c4'].forEach((c,i)=>{const t={{4:chased}}+i*0.32;
+  tl.fromTo(c,{autoAlpha:0,x:0,y:0,rotation:0},{autoAlpha:1,x:1220-120,y:-300-i*40,rotation:i%2?-10:10,duration:.9,ease:'power2.out'},t);
+  tl.to(c,{autoAlpha:0,scale:.4,duration:.25},t+1.35);});
+tl.to('#pr-anilbox',{rotation:3,duration:.1},{{4:chased}});
+SHAKE('#pr-anilbox',{{4:chased+0.5}},6,8);
+POP('#pr-stamp',{{4:hand}},{from:3,r:-6,r0:-2,d:.35,e:'power4.in'});
+SHAKE('#pr-stamp',{{4:hand+0.35}},10,8);
+tl.to('#pr-steam',{opacity:1,duration:.3},{{4:hand}});
+POP('#pr-cup',{{4:hand+0.3}},{from:.3,d:.5});IN('#pr-cold',{{4:hand+0.6}},{y:12,d:.4});
+EXIT('#pr-wrap',{{EXIT}});
+window.__timelines["problem"]=tl;
+</script>
+</div>
+</template>
