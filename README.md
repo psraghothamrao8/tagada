@@ -16,7 +16,7 @@ it asks the owner a question instead of guessing. The owner approves; nothing is
 
 Built for **Infer-a-thon with Superlinked**, Track 1: Agentic Businesses in India.
 
-**Demo video (2 min, captions):** https://youtu.be/Pu9_oXqEaBg · **Deck:** [docs/Tagada_deck.pdf](docs/Tagada_deck.pdf)
+**Guided online demo (5 steps, no install):** https://psraghothamrao8.github.io/tagada/ · **Demo video (2 min, captions):** https://youtu.be/Pu9_oXqEaBg · **Deck:** [docs/Tagada_deck.pdf](docs/Tagada_deck.pdf)
 
 ## What it handles (all in the sample data)
 
@@ -106,7 +106,8 @@ pip install -r requirements.txt
 export GEMINI_API_KEY=...        # free key from Google AI Studio
 python -m tagada.agent           # builds data/state.json (Windows, 8 GB: run_day.ps1)
 python -m tagada.bench           # optional: Tagada vs a plain LLM wrapper
-uvicorn app:app --port 8000      # open http://localhost:8000
+uvicorn app:app --port 8000      # open http://localhost:8000 (guided demo bar at the top)
+python web/build_static.py       # rebuild the online demo page docs/index.html from the cached run
 ```
 
 First run downloads the three small models (about 2 GB) and takes a few minutes on CPU; SIE and LLM results are
