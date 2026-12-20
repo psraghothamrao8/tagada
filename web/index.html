@@ -46,6 +46,19 @@ input[type=text]{flex:1;min-width:240px;padding:8px 10px;border:1px solid var(--
 .usage{font-size:12.5px;color:var(--muted)}.usage b{color:var(--ink)}
 .trace{font:12px ui-monospace,Consolas,monospace;max-height:260px;overflow:auto;background:#1f1a17;color:#e9e1d3;border-radius:8px;padding:10px}
 .spin{display:inline-block;width:14px;height:14px;border:2px solid #fff;border-right-color:transparent;border-radius:50%;animation:s 1s linear infinite;vertical-align:-2px}@keyframes s{to{transform:rotate(360deg)}}
+.guide{position:sticky;top:0;z-index:50;background:#1f1a17;color:#fbf6ec;padding:10px 28px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.guide .gl{font:700 13px Inter;letter-spacing:.6px;text-transform:uppercase;color:#d4a24c}
+.guide .steps{display:flex;gap:6px;flex-wrap:wrap}
+.guide .st{background:transparent;color:#fbf6ec;border:1px solid #6f655c;border-radius:16px;padding:4px 11px;font:600 12.5px Inter;cursor:pointer}
+.guide .st.on{background:#d4a24c;border-color:#d4a24c;color:#1f1a17}.guide .st.done{border-color:#2f6b3f}
+.guide .nav{margin-left:auto;display:flex;gap:6px}.guide .nav .btn{padding:6px 12px}
+.guide .cap{flex-basis:100%;font-size:15px;line-height:1.45}.guide .cap b{color:#fff}.guide .cap small{color:#b9ad9e;font-size:12px}
+.guide.min .steps,.guide.min .cap,.guide.min .nb{display:none}
+.hl{outline:3px solid #d4a24c;outline-offset:4px;border-radius:10px;animation:pulse 1.6s ease-in-out 2}
+@keyframes pulse{50%{outline-color:#f3d38a;box-shadow:0 0 0 10px rgba(212,162,76,.18)}}
+.note{font-size:13px;background:#fff8e6;border:1px dashed #e2c47a;border-radius:8px;padding:6px 10px;margin-top:8px}
+@media (max-width:900px){.tiles{grid-template-columns:repeat(2,1fr);padding:12px}main{grid-template-columns:1fr;padding:12px}
+ header{padding:12px 14px;flex-wrap:wrap}header .biz{margin-left:0;text-align:left}.guide{padding:8px 12px}.guide .nav{margin-left:0}}
 </style>
 </head>
 <body>
@@ -53,6 +66,7 @@ input[type=text]{flex:1;min-width:240px;padding:8px 10px;border:1px solid var(--
   <div><h1>Tagada</h1><div class="sub">The polite, persistent receivables agent for Indian MSMEs</div></div>
   <div class="biz" id="biz"></div>
 </header>
+<div class="guide" id="guide"></div>
 <div class="tiles" id="tiles"></div>
 <main>
   <div class="list" id="list"></div>
@@ -66,7 +80,13 @@ const ACT = {thank_and_close:'Thank and close',acknowledge_advance:'Acknowledge 
  resend_documents:'Resend documents',hold_dispatch:'Hold dispatch',owner_call:'Owner should call',gentle_nudge:'Gentle nudge'};
 const esc = s => String(s??'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 
-async function load(){ S.data = await (await fetch('/api/state')).json(); render(); }
+const SAMPLE_REPLY = 'Bhai 1,27,000 ka RTGS 10 tarikh ko pakka kar denge, thoda sa delay ho gaya.';
+const norm = s => String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+async function load(){
+  if (window.TAGADA_STATIC) { S.static = true; S.data = JSON.parse(JSON.stringify(window.TAGADA_STATIC.state)); }
+  else { S.data = await (await fetch('/api/state')).json(); }
+  render(); G.go(0);
+}
 
 function riskOf(b){ return (b.plan && b.plan.risk) || 'low'; }
 function render(){
@@ -104,7 +124,8 @@ function actionCard(b,a){
   if(a.needs_owner_edit) badges+=`<span class="b stop">Held for owner edit: ${esc(g.second_pass.join('; '))}</span>`;
   const kind = a.channel==='email'?'mail':(a.channel==='call'?'call':'');
   const msg = a.message ? `<div class="msg ${kind}">${a.channel==='call'?'<b>Call script</b>\n':''}${esc(a.message)}</div><div class="eng">${esc(a.english)}</div>` : `<div class="eng">No message today.</div>`;
-  const send = a.send && a.message && a.channel==='whatsapp' ? `<a class="btn" target="_blank" href="${waLink(b,a)}">Open in WhatsApp</a>` :
+  const send = S.static && a.send && a.message ? `<span class="btn ghost" title="In the app this opens ${a.channel==='email'?'the mail client':'WhatsApp'} prefilled; the owner sends it">${a.channel==='email'?'Open email draft':'Open in WhatsApp'} (owner sends)</span>` :
+               a.send && a.message && a.channel==='whatsapp' ? `<a class="btn" target="_blank" href="${waLink(b,a)}">Open in WhatsApp</a>` :
                a.send && a.channel==='email' ? `<a class="btn" href="mailto:?subject=${encodeURIComponent('Invoice '+(a.invoices||[]).join(', '))}&body=${encodeURIComponent(a.message)}">Open email draft</a>` : '';
   return `<div class="act"><div class="name">${esc(ACT[a.action]||a.action)} <span class="b">${(a.invoices||[]).map(esc).join(', ')}</span> <span class="b">next look ${esc(a.next_check)}</span></div>
     <div class="why">${esc(a.why)}</div>${msg}<div class="badges">${badges}</div>
@@ -123,8 +144,16 @@ function questions(){
      `<button class="btn ${q.answer===o?'':'ghost'}" onclick="answer('${q.id}','${o}',this)">${esc(o.replace('_',' '))}${q.answer===o?(q.answered?' ✓':' (assumed)'):''}</button>`).join('')}</div></div>`).join('')}</div>`;
 }
 async function answer(id,ans,btn){
+  const box = btn.closest('.act');
+  const say = t => { let n=box.querySelector('.note'); if(!n){n=document.createElement('div');n.className='note';box.appendChild(n);} n.textContent=t; };
+  if (S.static) { say('In the live app the owner taps an answer here and Tagada re-plans the day with it. That step needs the live models, so it is off in this online demo.'); return; }
   btn.innerHTML='<span class="spin"></span> Re-planning'; document.querySelectorAll('.btn').forEach(b=>b.disabled=true);
-  S.data = await (await fetch('/api/answer',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id,answer:ans})})).json(); render();
+  try {
+    const ctl = new AbortController(), to = setTimeout(()=>ctl.abort(), 20000);
+    const res = await fetch('/api/answer',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id,answer:ans}),signal:ctl.signal});
+    clearTimeout(to); if(!res.ok) throw new Error('HTTP '+res.status);
+    S.data = await res.json(); render();
+  } catch(e) { render(); }
 }
 function hl(text,spans){ let t=esc(text); (spans||[]).forEach(s=>{ if(s.text) t=t.split(esc(s.text)).join(`<span class="span" title="${esc(s.label)} ${s.score}">${esc(s.text)}</span>`)}); return t; }
 function buyerView(b){
@@ -149,13 +178,26 @@ function buyerView(b){
    <div class="card"><h3>Today</h3><div class="eng">${esc(b.plan.summary)}</div>${(b.plan.actions||[]).map(a=>actionCard(b,a)).join('')||'Nothing to do.'}</div>
    <div class="card"><h3>Ledger</h3>${inv}</div>
    <div class="card chat"><h3>WhatsApp (yellow = what the small model pulled out)</h3>${chat||'<div class="eng">No chat.</div>'}
-     <div class="row"><input type="text" id="reply" placeholder="Paste the buyer's reply, in any language…"><button class="btn" id="rb" onclick="sendReply('${b.id}')">Buyer replied</button></div></div>`;
+     <div class="row"><input type="text" id="reply" placeholder="Paste the buyer's reply, in any language…"><button class="btn" id="rb" onclick="sendReply('${b.id}')">Buyer replied</button></div><div class="note" id="rnote" style="display:none"></div></div>`;
 }
 async function sendReply(id){
   const t=document.getElementById('reply').value.trim(); if(!t) return;
   const btn=document.getElementById('rb'); btn.disabled=true; btn.innerHTML='<span class="spin"></span> Reading and re-planning';
-  const r = await (await fetch('/api/reply',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({buyer:id,text:t})})).json();
-  const i=S.data.buyers.findIndex(b=>b.id===id); S.data.buyers[i]=r.buyer; S.data.usage=r.usage; render();
+  const fail = msg => { btn.disabled=false; btn.textContent='Buyer replied'; const n=document.getElementById('rnote'); n.style.display='block'; n.textContent=msg; };
+  let r;
+  try {
+    if (S.static) {
+      await new Promise(ok=>setTimeout(ok,900));
+      if (id!=='sharma' || norm(t)!==norm(SAMPLE_REPLY)) return fail('This online demo replays one recorded reply: Sharma Engineering\'s Hinglish message (step 4). Any other text needs the live models running on the laptop.');
+      r = window.TAGADA_STATIC.reply;
+    } else {
+      const ctl = new AbortController(), to = setTimeout(()=>ctl.abort(), 20000);
+      const res = await fetch('/api/reply',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({buyer:id,text:t}),signal:ctl.signal});
+      clearTimeout(to); if(!res.ok) throw new Error('HTTP '+res.status);
+      r = await res.json();
+    }
+  } catch(e) { return fail('This reply needs the live models (SIE and Gemini), which are not running. Use the sample reply from step 4.'); }
+  const i=S.data.buyers.findIndex(b=>b.id===id); S.data.buyers[i]=JSON.parse(JSON.stringify(r.buyer)); S.replied=true; render(); G.afterReply();
 }
 function bench(){
   const b=S.data.bench; if(!b) return '';
@@ -180,6 +222,47 @@ function how(){
   ${bench()}
   <div class="card"><h3>Trace</h3><div class="trace">${esc(tr)}</div></div>`;
 }
+const G = {
+  i: 0, min: false,
+  steps: [
+    {view:'queue', sel:'#tiles', title:'The books, rebuilt this morning',
+     text:()=>{const t=S.data.totals; return `Tagada read the invoices, WhatsApp chats and bank statement of a components maker with ${S.data.buyers.length} buyers and rebuilt the books: ${inr(t.receivable)} receivable, ${inr(t.overdue)} overdue. MSMED Act interest (${inr(t.msmed_interest)}) is shown to the owner only, never sent to a buyer.`}},
+    {view:'queue', sel:'#panel .card:first-child', title:'When the evidence is weak, it asks',
+     text:()=>`A bank line it can't place with confidence, or a payment that came in short, becomes a question for the owner instead of a guess. The day is planned with a safe default until the owner answers.`},
+    {view:'patil', sel:'#panel .card:nth-child(2)', title:'Patil Auto: a promise and a dispute',
+     text:()=>`Patil promised RTGS today, in Marathi, so the rules forbid a reminder today. Their debit note rejects 120 bushes: Tagada matched the lot to our own final-inspection log, checked the 15-day objection clock, and asks only for the undisputed amount. Every number in the draft is checked against the books.`},
+    {view:'sharma', sel:'.chat .row', title:'A buyer replies, in any language',
+     prep:()=>{const r=document.getElementById('reply'); if(r && !S.replied) r.value=SAMPLE_REPLY;},
+     text:()=> S.replied ? `Done: small models on SIE read the Hinglish reply, the promise book now has a new promise for 10 December, and the plan changed on its own to wait, with no nagging.`
+                         : `Sharma Engineering answers in Hinglish. The reply is filled in: press <b>Buyer replied</b>. Small models read it, the promise book updates, and the plan changes on its own.`},
+    {view:'how', sel:'#panel .card:nth-child(1), #panel .card:nth-child(2)', title:'How Tagada decided',
+     text:()=>{const c=S.data.usage.sie.calls, n=Object.values(c).reduce((a,v)=>a+v,0), l=S.data.usage.llm; return `Small models on the Superlinked Inference Engine did the reading: GLiNER extracts, GLiClass classifies intent and tone, a multilingual reranker matches bank lines (${n} reads). The LLM made ${l.live+l.cached} calls. Below: the same paper given to a plain LLM wrapper.`}},
+  ],
+  go(i){
+    this.i = Math.max(0, Math.min(this.steps.length-1, i)); const st=this.steps[this.i];
+    if (S.sel!==st.view) pick(st.view);
+    if (st.prep) st.prep();
+    this.draw(); this.mark(st.sel);
+  },
+  mark(sel){
+    document.querySelectorAll('.hl').forEach(e=>e.classList.remove('hl'));
+    const els=[...document.querySelectorAll(sel)]; els.forEach(e=>e.classList.add('hl'));
+    if (els[0]) { const y = els[0].getBoundingClientRect().top + window.scrollY - (document.getElementById('guide').offsetHeight + 16); window.scrollTo({top:Math.max(0,y), behavior:'smooth'}); }
+  },
+  afterReply(){ if (this.i===3) { this.draw(); this.mark('#panel .card:nth-child(2)'); } },
+  draw(){
+    const st=this.steps[this.i], n=this.steps.length;
+    document.getElementById('guide').className = 'guide' + (this.min?' min':'');
+    document.getElementById('guide').innerHTML =
+      `<span class="gl">Guided demo</span>
+       <div class="steps">${this.steps.map((s,k)=>`<button class="st ${k===this.i?'on':''}" onclick="G.go(${k})">${k+1}. ${esc(s.title)}</button>`).join('')}</div>
+       <div class="nav"><button class="btn ghost nb" onclick="G.go(G.i-1)" ${this.i===0?'disabled':''}>Back</button>
+       <button class="btn nb" onclick="G.go(G.i+1)" ${this.i===n-1?'disabled':''}>Next</button>
+       <button class="btn ghost" onclick="G.min=!G.min;G.draw()">${this.min?'Show guide':'Hide guide'}</button></div>
+       <div class="cap"><b>Step ${this.i+1} of ${n}: ${esc(st.title)}.</b> ${st.text()}<br><small>Sample business: all names, numbers and messages are invented demo data.${S.static?' This online demo replays the recorded run; the live app runs the same models on a laptop.':''}</small></div>`;
+  }
+};
+document.addEventListener('keydown', e => { if (e.target.tagName==='INPUT') return; if (e.key==='ArrowRight') G.go(G.i+1); if (e.key==='ArrowLeft') G.go(G.i-1); });
 load();
 </script>
 </body>
