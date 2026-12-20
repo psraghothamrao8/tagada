@@ -1,0 +1,43 @@
+{
+ "_note": "Plans for the two decision prompts that have no recorded Gemini answer (owner answers 'no' on the Rao IMPS line, and the Sharma reply after 'no' on the Sharma UPI line). Written for the static online demo from the same facts and the single action the rules engine allowed; the Rao message reuses the wording of the recorded Gemini draft. Used only by web/build_static.py when the LLM cache has no entry.",
+ "plans": {
+  "5a7fea490d9f82bc": {
+   "summary": "Courteous pre-due reminder for invoice KPC/26-27/1049 (₹84,960, due 10 Dec).",
+   "risk": "low",
+   "actions": [
+    {
+     "action": "pre_due_reminder",
+     "invoices": [
+      "KPC/26-27/1049"
+     ],
+     "why": "Invoice KPC/26-27/1049 for ₹84,960 falls due in 3 days, on 10 December. A short, courteous heads-up before the due date. No advance is acknowledged, because the 5 December IMPS of ₹25,000 is not matched to Rao Fabricators.",
+     "send": true,
+     "channel": "whatsapp",
+     "message": "ನಮಸ್ಕಾರ ವೆಂಕಟೇಶ್ ಜಿ, ನಮ್ಮ ಇನ್‌ವಾಯ್ಸ್ KPC/26-27/1049 ಮೊತ್ತ ₹84,960 ದಿನಾಂಕ 10-12-2026 ರಂದು ಬರಬೇಕಿದೆ. ಅನುಕೂಲವಾದಾಗ ಪಾವತಿ ಪ್ರಕ್ರಿಯೆ ಮಾಡಿಸಿಕೊಡಿ. ನಮಸ್ಕಾರ, ಅನಿಲ್ ಕುಲಕರ್ಣಿ.",
+     "english": "Namaskara Venkatesh ji, our invoice KPC/26-27/1049 for ₹84,960 is due on 10-12-2026. Please arrange the payment when convenient. Regards, Anil Kulkarni.",
+     "next_check": "2026-12-11",
+     "owner_note": "Venkateshji wrote on 5 Dec that he sent a ₹25,000 advance for RF-0915, but the 5 Dec IMPS is not matched to him; ask him which transfer it was."
+    }
+   ]
+  },
+  "7023b13b7ca267f5": {
+   "summary": "Rakesh Sharma promised ₹1,27,000 by RTGS on 10 December; the books show ₹1,77,000 due.",
+   "risk": "medium",
+   "actions": [
+    {
+     "action": "wait_for_promise",
+     "invoices": [
+      "KPC/26-27/1038"
+     ],
+     "why": "Rakeshji wrote today, 7 December, that he will pay ₹1,27,000 by RTGS on 10 December. The promise date is still ahead, so no reminder goes today; we check the bank after 10 December.",
+     "send": false,
+     "channel": "whatsapp",
+     "message": "",
+     "english": "",
+     "next_check": "2026-12-11",
+     "owner_note": "He is promising ₹1,27,000, but the books show ₹1,77,000 due because the ₹50,000 UPI of 25 Nov is not matched to him; confirm that payment with him before the 10th."
+    }
+   ]
+  }
+ }
+}

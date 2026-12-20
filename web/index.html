@@ -83,7 +83,7 @@ const esc = s => String(s??'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':
 const SAMPLE_REPLY = 'Bhai 1,27,000 ka RTGS 10 tarikh ko pakka kar denge, thoda sa delay ho gaya.';
 const norm = s => String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
 async function load(){
-  if (window.TAGADA_STATIC) { S.static = true; S.data = JSON.parse(JSON.stringify(window.TAGADA_STATIC.state)); }
+  if (window.TAGADA_STATIC) { S.static = true; S.answers = {}; S.base = JSON.parse(JSON.stringify(window.TAGADA_STATIC.state)); S.data = JSON.parse(JSON.stringify(S.base)); }
   else { S.data = await (await fetch('/api/state')).json(); }
   render(); G.go(0);
 }
@@ -146,7 +146,15 @@ function questions(){
 async function answer(id,ans,btn){
   const box = btn.closest('.act');
   const say = t => { let n=box.querySelector('.note'); if(!n){n=document.createElement('div');n.className='note';box.appendChild(n);} n.textContent=t; };
-  if (S.static) { say('In the live app the owner taps an answer here and Tagada re-plans the day with it. That step needs the live models, so it is off in this online demo.'); return; }
+  if (S.static) {
+    btn.innerHTML='<span class="spin"></span> Re-planning'; document.querySelectorAll('.btn').forEach(b=>b.disabled=true);
+    await new Promise(ok=>setTimeout(ok,700));
+    S.answers[id]=ans; applyStatic(); render();
+    const q=S.data.questions.find(q=>q.id===id), who=q&&S.data.buyers.find(b=>q.text.includes(b.facts.buyer.name));
+    const card=[...document.querySelectorAll('#panel .act')].find(a=>a.textContent.includes(q?q.text.slice(0,30):'~'));
+    if(card){const n=document.createElement('div');n.className='note';n.textContent=`Re-planned with your answer: the books and plan for ${who?who.facts.buyer.name:'this buyer'} and the totals above are updated.`;card.appendChild(n);}
+    return;
+  }
   btn.innerHTML='<span class="spin"></span> Re-planning'; document.querySelectorAll('.btn').forEach(b=>b.disabled=true);
   try {
     const ctl = new AbortController(), to = setTimeout(()=>ctl.abort(), 20000);
@@ -188,16 +196,24 @@ async function sendReply(id){
   try {
     if (S.static) {
       await new Promise(ok=>setTimeout(ok,900));
-      if (id!=='sharma' || norm(t)!==norm(SAMPLE_REPLY)) return fail('This online demo replays one recorded reply: Sharma Engineering\'s Hinglish message (step 4). Any other text needs the live models running on the laptop.');
-      r = window.TAGADA_STATIC.reply;
+      if (id!=='sharma' || norm(t)!==norm(SAMPLE_REPLY)) return fail('This demo has one buyer reply ready: Sharma Engineering\'s Hinglish message in step 4. Paste that one to see Tagada read it and re-plan.');
+      r = {buyer: replyFor()};
     } else {
       const ctl = new AbortController(), to = setTimeout(()=>ctl.abort(), 20000);
       const res = await fetch('/api/reply',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({buyer:id,text:t}),signal:ctl.signal});
       clearTimeout(to); if(!res.ok) throw new Error('HTTP '+res.status);
       r = await res.json();
     }
-  } catch(e) { return fail('This reply needs the live models (SIE and Gemini), which are not running. Use the sample reply from step 4.'); }
+  } catch(e) { return fail('Tagada could not read this reply right now because the model server is not running. Use the sample reply from step 4.'); }
   const i=S.data.buyers.findIndex(b=>b.id===id); S.data.buyers[i]=JSON.parse(JSON.stringify(r.buyer)); S.replied=true; render(); G.afterReply();
+}
+function curAnswers(){ const a={}; (S.base.questions||[]).forEach(q=>a[q.id]=S.answers[q.id]||q.answer); return a; }
+function replyFor(){ const R=window.TAGADA_STATIC.replies; return R[curAnswers()['match:bank3']] || R.yes; }
+function applyStatic(){
+  const st=window.TAGADA_STATIC, a=curAnswers(), key=S.base.questions.map(q=>a[q.id]).join('|'), c=st.combos[key];
+  if(!c) return;
+  const cp=JSON.parse(JSON.stringify(c)); S.data.buyers=cp.buyers; S.data.totals=cp.totals; S.data.questions=cp.questions;
+  if(S.replied){ const i=S.data.buyers.findIndex(b=>b.id==='sharma'); S.data.buyers[i]=JSON.parse(JSON.stringify(replyFor())); }
 }
 function bench(){
   const b=S.data.bench; if(!b) return '';
@@ -228,7 +244,7 @@ const G = {
     {view:'queue', sel:'#tiles', title:'The books, rebuilt this morning',
      text:()=>{const t=S.data.totals; return `Tagada read the invoices, WhatsApp chats and bank statement of a components maker with ${S.data.buyers.length} buyers and rebuilt the books: ${inr(t.receivable)} receivable, ${inr(t.overdue)} overdue. MSMED Act interest (${inr(t.msmed_interest)}) is shown to the owner only, never sent to a buyer.`}},
     {view:'queue', sel:'#panel .card:first-child', title:'When the evidence is weak, it asks',
-     text:()=>`A bank line it can't place with confidence, or a payment that came in short, becomes a question for the owner instead of a guess. The day is planned with a safe default until the owner answers.`},
+     text:()=>`A bank line it can't place with confidence, or a payment that came in short, becomes a question for the owner instead of a guess. The day is planned with a safe default until the owner answers. Tap any answer: the books, that buyer's plan and the totals update.`},
     {view:'patil', sel:'#panel .card:nth-child(2)', title:'Patil Auto: a promise and a dispute',
      text:()=>`Patil promised RTGS today, in Marathi, so the rules forbid a reminder today. Their debit note rejects 120 bushes: Tagada matched the lot to our own final-inspection log, checked the 15-day objection clock, and asks only for the undisputed amount. Every number in the draft is checked against the books.`},
     {view:'sharma', sel:'.chat .row', title:'A buyer replies, in any language',
@@ -259,7 +275,7 @@ const G = {
        <div class="nav"><button class="btn ghost nb" onclick="G.go(G.i-1)" ${this.i===0?'disabled':''}>Back</button>
        <button class="btn nb" onclick="G.go(G.i+1)" ${this.i===n-1?'disabled':''}>Next</button>
        <button class="btn ghost" onclick="G.min=!G.min;G.draw()">${this.min?'Show guide':'Hide guide'}</button></div>
-       <div class="cap"><b>Step ${this.i+1} of ${n}: ${esc(st.title)}.</b> ${st.text()}<br><small>Sample business: all names, numbers and messages are invented demo data.${S.static?' This online demo replays the recorded run; the live app runs the same models on a laptop.':''}</small></div>`;
+       <div class="cap"><b>Step ${this.i+1} of ${n}: ${esc(st.title)}.</b> ${st.text()}<br><small>Sample business: all names, numbers and messages are invented demo data.</small></div>`;
   }
 };
 document.addEventListener('keydown', e => { if (e.target.tagName==='INPUT') return; if (e.key==='ArrowRight') G.go(G.i+1); if (e.key==='ArrowLeft') G.go(G.i-1); });

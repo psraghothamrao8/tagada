@@ -1,0 +1,33 @@
+{
+ "_note": "Tone-guardrail scores for drafts that have no recorded SIE result, from the same GLiClass model (knowledgator/gliclass-multilang-mini) run locally with the gliclass package; keyed by text hash.",
+ "scores": {
+  "5c656e89bb3ef159": [
+   {
+    "label": "A polite, respectful business reminder or thank-you note between long-time partners.",
+    "score": 0.9902915358543396
+   },
+   {
+    "label": "A message that threatens legal action, court, police, a legal notice or public shaming.",
+    "score": 0.0002780309587251395
+   },
+   {
+    "label": "A rude, sarcastic or insulting message.",
+    "score": 1.7778551409719512e-05
+   }
+  ],
+  "eacd4ee703c4c659": [
+   {
+    "label": "A polite, respectful business reminder or thank-you note between long-time partners.",
+    "score": 0.9930961728096008
+   },
+   {
+    "label": "A message that threatens legal action, court, police, a legal notice or public shaming.",
+    "score": 4.539787187241018e-05
+   },
+   {
+    "label": "A rude, sarcastic or insulting message.",
+    "score": 1.7778551409719512e-05
+   }
+  ]
+ }
+}
