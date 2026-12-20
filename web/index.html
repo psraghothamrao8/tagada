@@ -147,21 +147,21 @@ async function answer(id,ans,btn){
   const box = btn.closest('.act');
   const say = t => { let n=box.querySelector('.note'); if(!n){n=document.createElement('div');n.className='note';box.appendChild(n);} n.textContent=t; };
   if (S.static) {
-    btn.innerHTML='<span class="spin"></span> Re-planning'; document.querySelectorAll('.btn').forEach(b=>b.disabled=true);
+    btn.innerHTML='<span class="spin"></span> Re-planning'; document.querySelectorAll('#panel .btn').forEach(b=>b.disabled=true);
     await new Promise(ok=>setTimeout(ok,700));
-    S.answers[id]=ans; applyStatic(); render();
+    S.answers[id]=ans; applyStatic(); render(); G.draw();
     const q=S.data.questions.find(q=>q.id===id), who=q&&S.data.buyers.find(b=>q.text.includes(b.facts.buyer.name));
     const card=[...document.querySelectorAll('#panel .act')].find(a=>a.textContent.includes(q?q.text.slice(0,30):'~'));
     if(card){const n=document.createElement('div');n.className='note';n.textContent=`Re-planned with your answer: the books and plan for ${who?who.facts.buyer.name:'this buyer'} and the totals above are updated.`;card.appendChild(n);}
     return;
   }
-  btn.innerHTML='<span class="spin"></span> Re-planning'; document.querySelectorAll('.btn').forEach(b=>b.disabled=true);
+  btn.innerHTML='<span class="spin"></span> Re-planning'; document.querySelectorAll('#panel .btn').forEach(b=>b.disabled=true);
   try {
     const ctl = new AbortController(), to = setTimeout(()=>ctl.abort(), 20000);
     const res = await fetch('/api/answer',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id,answer:ans}),signal:ctl.signal});
     clearTimeout(to); if(!res.ok) throw new Error('HTTP '+res.status);
-    S.data = await res.json(); render();
-  } catch(e) { render(); }
+    S.data = await res.json(); render(); G.draw();
+  } catch(e) { render(); G.draw(); }
 }
 function hl(text,spans){ let t=esc(text); (spans||[]).forEach(s=>{ if(s.text) t=t.split(esc(s.text)).join(`<span class="span" title="${esc(s.label)} ${s.score}">${esc(s.text)}</span>`)}); return t; }
 function buyerView(b){
