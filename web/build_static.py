@@ -91,6 +91,11 @@ try:
             replies[b3] = next(b for b in o["buyers"] if b["id"] == "sharma")
         print("|".join(combo), out["totals"]["receivable"],
               {b["id"]: [a.get("action") for a in b["plan"].get("actions", [])] for b in out["buyers"] if b["id"] in ("sharma", "deshmukh", "rao")})
+    # Base view: the same code and caches with no owner answers yet, so only the answered buyer changes on a click.
+    ANS.unlink(missing_ok=True)
+    fresh = agent.run(save=False)
+    for k in ("buyers", "totals", "questions", "invoices", "bank", "trace"):
+        state[k] = fresh[k]
 finally:
     if had is None:
         ANS.unlink(missing_ok=True)
